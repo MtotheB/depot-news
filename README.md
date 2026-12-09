@@ -50,5 +50,7 @@ Git-Historie.
 - `meldungen[].isin`: ISIN des Wertpapiers, damit die App die Meldung der
   Position zuordnet; leer (`""`) für allgemeine Markt-Meldungen.
 - `stimmung`: `positiv`, `negativ` oder `neutral`.
+- Reihenfolge der `meldungen` = Wichtigkeit: Die App zeigt die ersten drei
+  über der Depotliste, die ganze Ausgabe (`news.html`) auf einer eigenen Seite.
 - `url`, `zeit` und `isin` dürfen leer sein; alle anderen Felder sind Pflicht.
 - Nur reiner Text, kein HTML in den Feldern.

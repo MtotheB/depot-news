@@ -1,8 +1,58 @@
 {
   "v": 1,
-  "datum": "",
-  "erstellt": "",
-  "zusammenfassung": "Noch keine Ausgabe.",
-  "meldungen": [],
-  "termine": []
+  "datum": "2026-12-09",
+  "erstellt": "2026-12-09T11:20:00+01:00",
+  "zusammenfassung": "Am Tag des Fed-Entscheids laufen Aktien, Gold und Krypto auseinander: Eine Zinserhöhung um 0,25 Prozentpunkte gilt als so gut wie sicher, Gold notiert trotzdem nahe Rekord, Bitcoin erholt sich. Direkt im Depot: Coinbase investiert in quantensichere Bitcoin-Forschung, Honeywell Aerospace bringt Satelliten-Internet in Regierungsjets.",
+  "meldungen": [
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Coinbase steckt Geld in die Bitcoin-Verteidigung gegen Quantencomputer",
+      "text": "Coinbase spendet 1 Mio. Dollar an die Forschungsorganisation Localhost Research, die Bitcoin gegen künftige Angriffe durch Quantencomputer härten will, und unterstützt Bitcoin-Core-Entwickler bei entsprechenden Vorarbeiten. Zahlt sich erst mittel- bis langfristig aus.",
+      "quelle": "Coinbase-Blog",
+      "url": "https://www.coinbase.com/blog/moving-bitcoins-post-quantum-readiness-forward",
+      "zeit": "2026-12-09T00:00:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "",
+      "name": "Honeywell Aerospace",
+      "titel": "Honeywell Aerospace bringt Satelliten-Internet in Regierungsjets",
+      "text": "Vereinbarung mit Eutelsat Network Solutions: Militär-, Behörden- und VVIP-Flugzeuge erhalten Zugang zum OneWeb-Netz im niedrigen Erdorbit mit bis zu 195 Mbit/s. Ergänzt das Ka-Band-Produkt JetWave X; kein Auftragswert genannt.",
+      "quelle": "Runway Girl Network",
+      "url": "https://runwaygirlnetwork.com/2026/12/honeywell-aerospace-expands-defense-connectivity-portfolio-with-low-earth-orbit-satellite-capability/",
+      "zeit": "2026-12-08T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "",
+      "name": "Markt",
+      "titel": "Heute entscheidet die Fed über die Zinsen",
+      "text": "Eine Erhöhung um 0,25 Prozentpunkte gilt laut Kalshi und Polymarket mit im Schnitt 98 % als so gut wie sicher. Gold steht mit 3.783,30 $ je Feinunze nahe Rekord, Bitcoin legte um 2,47 % auf 48.460,50 $ zu.",
+      "quelle": "defirate.com, Trading Economics, Kraken",
+      "url": "https://defirate.com/odds/fed-decision/snapshot/latest/",
+      "zeit": "2026-12-09T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "titel": "US-Gesetz „MATCH Act“ könnte sich auf 2027 verschieben",
+      "text": "Laut ioplus.nl unter Berufung auf Politico könnte sich die geplante US-Exportverschärfung verschieben, falls der Entwurf nicht rechtzeitig nachgebessert wird. Unbestätigt, Einzelquelle.",
+      "quelle": "ioplus.nl / Politico",
+      "url": "",
+      "zeit": "2026-12-08T00:00:00+01:00",
+      "stimmung": "positiv"
+    }
+  ],
+  "termine": [
+    { "datum": "2026-12-09", "isin": "", "name": "Fed", "ereignis": "Zinsentscheid (FOMC)" },
+    { "datum": "2026-12-09", "isin": "US19260Q1076", "name": "Coinbase", "ereignis": "Nasdaq London Investor Conference, Fireside Chat CFO, 13:00 GMT" },
+    { "datum": "2026-12-09", "isin": "US90364P1057", "name": "UiPath", "ereignis": "Barclays Global Technology Conference, 12:20 Uhr ET" },
+    { "datum": "2026-12-10", "isin": "US5324571083", "name": "Eli Lilly", "ereignis": "Dividendenzahlung 1,73 $ je Aktie" },
+    { "datum": "2026-12-10", "isin": "DE000SHL1006", "name": "Siemens Healthineers", "ereignis": "CEO Calls by Bank of America (virtuell)" },
+    { "datum": "2026-12-10", "isin": "US8190471016", "name": "Shake Shack", "ereignis": "KeyBanc Consumer Virtual Conference" },
+    { "datum": "2026-12-14", "isin": "US8190471016", "name": "Shake Shack", "ereignis": "Mizuho Restaurant Summit" },
+    { "datum": "2026-12-15", "isin": "US1912161007", "name": "Coca-Cola", "ereignis": "Dividendenzahlung 0,53 $ je Aktie" }
+  ]
 }

@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Portfolio News — 09.12.2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --leinen:#E8E6E1;
+  --leinen-2:#DEDBD4;
+  --tinte:#1B2A2A;
+  --tinte-60:rgba(27,42,42,.62);
+  --tinte-30:rgba(27,42,42,.26);
+  --oxblut:#7B2D26;
+  --derivat:#B5651D;
+  --etf:#2F5D50;
+  --interesse:#5C6B73;
+  --gruen:#2F6B4F;
+  --blau:#35485E;
+  --linie:rgba(27,42,42,.14);
+  --radius:2px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--leinen);
+  color:var(--tinte);
+  font-family:'Source Sans 3',system-ui,sans-serif;
+  font-size:15.5px;line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:900px;margin:0 auto;padding:30px 20px 70px}
+
+header.kopf{border-bottom:3px double var(--tinte);padding-bottom:16px;margin-bottom:22px}
+.eyebrow{
+  font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--tinte-60);margin-bottom:6px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;
+}
+h1.titel{
+  font-family:'Bricolage Grotesque',sans-serif;font-weight:800;
+  font-size:clamp(34px,7vw,58px);line-height:.96;letter-spacing:-.02em;margin:2px 0 10px;
+}
+.untertitel{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--tinte-60);letter-spacing:.02em}
+
+/* Leitartikel */
+.leitartikel{margin-bottom:10px}
+.leitartikel .kicker{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblut);margin-bottom:6px;font-weight:600}
+.leitartikel h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(22px,4vw,30px);line-height:1.08;margin:0 0 12px;letter-spacing:-.01em}
+.leitartikel p{margin:0 0 12px}
+.leitartikel p:first-of-type{font-family:'Source Sans 3',system-ui,sans-serif;font-size:17px;font-weight:500}
+
+/* Kachel-Panel */
+.kacheln{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--tinte);border:1px solid var(--tinte);margin:18px 0 6px}
+.kachel{background:var(--leinen-2);padding:12px 10px 10px;display:flex;flex-direction:column}
+.kachel .label{order:1;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:16px;line-height:1.15;letter-spacing:-.005em;color:var(--tinte);margin-bottom:4px}
+.kachel .veraenderung{order:2;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;line-height:1.05;letter-spacing:-.01em}
+.kachel .veraenderung.gruen{color:var(--gruen)}
+.kachel .veraenderung.rot{color:var(--oxblut)}
+.kachel .veraenderung.grau{color:var(--tinte-60);font-size:17px}
+.kachel .wert{order:3;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12.5px;color:var(--tinte-60);margin-top:5px}
+.kachel.quote .wert{order:2;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:24px;line-height:1.05;color:var(--tinte);margin-top:0}
+.kachel.quote .veraenderung{order:3;font-family:'IBM Plex Mono',monospace;font-weight:500;font-size:12.5px;margin-top:5px}
+.kachel .datum{order:4;font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--tinte-60);margin-top:2px}
+.fussnote{font-style:italic;font-size:12.5px;color:var(--tinte-60);margin:8px 0 30px;line-height:1.5}
+
+/* Rubrik-Banner */
+.rubrik{margin:36px 0 18px}
+.rubrik-banner{
+  display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+  background:var(--tinte);color:var(--leinen);padding:11px 16px;border-left:6px solid var(--gruen);
+}
+.rubrik-banner.teilweise{border-left-color:var(--blau)}
+.rubrik-banner.ausfall{border-left-color:var(--oxblut)}
+.rubrik-banner .name{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:19px;letter-spacing:-.01em}
+.rubrik-banner .status{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.status-dot{width:8px;height:8px;border-radius:50%;background:var(--gruen);flex:none}
+.rubrik-banner.teilweise .status-dot{background:var(--blau)}
+.rubrik-banner.ausfall .status-dot{background:var(--oxblut)}
+
+/* Artikel (details/summary) */
+.stueck{border-bottom:1px solid var(--linie);padding:14px 0}
+.stueck summary{list-style:none;cursor:pointer;display:block;outline:none}
+.stueck summary::-webkit-details-marker{display:none}
+.stueck summary .kickerzeile{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:.06em;text-transform:uppercase;color:#fff;padding:2px 6px;white-space:nowrap}
+.badge.direkt{background:var(--oxblut)}
+.badge.derivat{background:var(--derivat)}
+.badge.etf{background:var(--etf)}
+.badge.interesse{background:var(--interesse)}
+.branche{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--tinte-60)}
+.mehr-hinweis{margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--oxblut);white-space:nowrap}
+.mehr-hinweis::after{content:"+ mehr"}
+.stueck[open] .mehr-hinweis::after{content:"− einklappen"}
+.stueck h3{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:20px;line-height:1.14;margin:2px 0 8px;letter-spacing:-.01em}
+.vorschau{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;color:var(--tinte);margin:0}
+.stueck[open] .vorschau{display:none}
+.volltext{display:none;margin-top:4px}
+.stueck[open] .volltext{display:block}
+.volltext p{margin:0 0 10px}
+.quelle{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--tinte-60);margin-top:8px}
+.quelle a{color:var(--oxblut);text-decoration:none;border-bottom:1px dotted var(--oxblut)}
+.hinweis-einzeln{font-style:italic;font-size:13px;color:var(--tinte-60);margin-top:6px}
+
+/* Kurz notiert */
+.kurz{margin-top:10px;font-size:14.5px;line-height:1.65}
+.kurz p{margin:0 0 7px}
+.kurz b{font-weight:700}
+
+/* Terminkasten */
+.terminkasten{border:1px solid var(--tinte);padding:16px 18px;margin:36px 0}
+.terminkasten h3{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tinte-60);margin:0 0 10px}
+.terminkasten ul{margin:0;padding:0;list-style:none}
+.terminkasten li{display:flex;gap:12px;padding:5px 0;border-bottom:1px solid var(--linie);font-size:14px}
+.terminkasten li:last-child{border-bottom:0}
+.terminkasten .tdat{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--oxblut);white-space:nowrap;min-width:92px}
+
+/* Hinweiskasten (genau einer, am Ende) */
+.hinweiskasten{border:2px dashed var(--oxblut);padding:20px 20px 18px;margin:36px 0 30px;background:rgba(123,45,38,.04)}
+.hinweiskasten h3{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--oxblut);margin:0 0 14px}
+.hinweiskasten .punkt{margin-bottom:12px;font-size:13.5px;line-height:1.6}
+.hinweiskasten .punkt:last-child{margin-bottom:0}
+.hinweiskasten .punkt b{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--tinte);margin-bottom:3px}
+.hinweiskasten ul{margin:4px 0 0;padding-left:18px}
+.hinweiskasten li{margin-bottom:4px}
+
+footer.fuss{margin-top:30px;padding-top:14px;border-top:1px solid var(--linie);font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--tinte-60);line-height:1.7}
+
+.motiv-halbleiter{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='288' y='18' width='44' height='44' rx='3'/%3E%3Crect x='300' y='30' width='20' height='20' fill='%232F6B4F' fill-opacity='.5'/%3E%3Cpath d='M280 24H288M332 24H340M294 10V18M294 62V70'/%3E%3Cpath d='M280 32H288M332 32H340M302 10V18M302 62V70'/%3E%3Cpath d='M280 40H288M332 40H340M310 10V18M310 62V70'/%3E%3Cpath d='M280 48H288M332 48H340M318 10V18M318 62V70'/%3E%3Cpath d='M280 56H288M332 56H340M326 10V18M326 62V70'/%3E%3Cpath d='M280 24H240L228 12H170'/%3E%3Ccircle cx='170' cy='12' r='2.5' fill='%23E8E6E1' fill-opacity='.6'/%3E%3Cpath d='M280 32H220'/%3E%3Ccircle cx='220' cy='32' r='2.5' fill='%23E8E6E1' fill-opacity='.6'/%3E%3Cpath d='M280 40H200L190 50H140'/%3E%3Ccircle cx='140' cy='50' r='2.5' fill='%23E8E6E1' fill-opacity='.6'/%3E%3Cpath d='M280 48H250L240 58H210'/%3E%3Ccircle cx='210' cy='58' r='2.5' fill='%23E8E6E1' fill-opacity='.6'/%3E%3Cpath d='M280 56H260L250 70H180'/%3E%3Ccircle cx='180' cy='70' r='2.5' fill='%23E8E6E1' fill-opacity='.6'/%3E%3Cpath d='M340 24H360L372 12H400'/%3E%3Cpath d='M340 40H400'/%3E%3Cpath d='M340 56H370L380 66H400'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-technologie{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M120 55L150 20' stroke-opacity='.35'/%3E%3Cpath d='M150 20L190 50' stroke-opacity='.35'/%3E%3Cpath d='M190 50L230 18' stroke-opacity='.35'/%3E%3Cpath d='M190 50L210 72' stroke-opacity='.35'/%3E%3Cpath d='M230 18L290 30' stroke-opacity='.35'/%3E%3Cpath d='M210 72L260 60' stroke-opacity='.35'/%3E%3Cpath d='M260 60L290 30' stroke-opacity='.35'/%3E%3Cpath d='M290 30L330 55' stroke-opacity='.35'/%3E%3Cpath d='M290 30L320 10' stroke-opacity='.35'/%3E%3Cpath d='M320 10L360 20' stroke-opacity='.35'/%3E%3Cpath d='M330 55L360 20' stroke-opacity='.35'/%3E%3Cpath d='M360 20L390 45' stroke-opacity='.35'/%3E%3Cpath d='M330 55L390 45' stroke-opacity='.35'/%3E%3Cpath d='M150 20L230 18' stroke-opacity='.35'/%3E%3Cpath d='M260 60L330 55' stroke-opacity='.35'/%3E%3Ccircle cx='120' cy='55' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='150' cy='20' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='190' cy='50' r='6' fill='%2335485E' fill-opacity='.8'/%3E%3Ccircle cx='230' cy='18' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='210' cy='72' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='260' cy='60' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='290' cy='30' r='6' fill='%2335485E' fill-opacity='.8'/%3E%3Ccircle cx='330' cy='55' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='320' cy='10' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3Ccircle cx='360' cy='20' r='6' fill='%2335485E' fill-opacity='.8'/%3E%3Ccircle cx='390' cy='45' r='3' fill='%23E8E6E1' fill-opacity='.8'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-banken{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M136 30L170 12L204 30Z'/%3E%3Cpath d='M136 66H204M140 70H200'/%3E%3Cpath d='M146 34V62'/%3E%3Cpath d='M160 34V62'/%3E%3Cpath d='M180 34V62'/%3E%3Cpath d='M194 34V62'/%3E%3Cpath d='M230 47V65'/%3E%3Crect x='226' y='52' width='8' height='8' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M246 43V61'/%3E%3Crect x='242' y='48' width='8' height='8' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M262 39V55'/%3E%3Crect x='258' y='44' width='8' height='6' fill='%232F6B4F' fill-opacity='.8'/%3E%3Cpath d='M278 37V55'/%3E%3Crect x='274' y='42' width='8' height='8' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M294 29V45'/%3E%3Crect x='290' y='34' width='8' height='6' fill='%232F6B4F' fill-opacity='.8'/%3E%3Cpath d='M310 31V47'/%3E%3Crect x='306' y='36' width='8' height='6' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M326 25V43'/%3E%3Crect x='322' y='30' width='8' height='8' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M342 19V37'/%3E%3Crect x='338' y='24' width='8' height='8' fill='%232F6B4F' fill-opacity='.8'/%3E%3Cpath d='M358 17V33'/%3E%3Crect x='354' y='22' width='8' height='6' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M374 13V31'/%3E%3Crect x='370' y='18' width='8' height='8' fill='%237B2D26' fill-opacity='.8'/%3E%3Cpath d='M226 62L270 50L310 40L350 30L398 14' stroke-dasharray='3 4' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-krypto{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='140' y='22' width='30' height='30' rx='2'/%3E%3Cpath d='M146 30H164M146 37H158M146 44H162' stroke-opacity='.35'/%3E%3Cpath d='M170 37H190' stroke-dasharray='2 3'/%3E%3Crect x='190' y='22' width='30' height='30' rx='2'/%3E%3Cpath d='M196 30H214M196 37H208M196 44H212' stroke-opacity='.35'/%3E%3Cpath d='M220 37H240' stroke-dasharray='2 3'/%3E%3Crect x='240' y='22' width='30' height='30' rx='2'/%3E%3Cpath d='M246 30H264M246 37H258M246 44H262' stroke-opacity='.35'/%3E%3Cpath d='M300 70H340L334 58H306Z' fill='%23C9A44C' fill-opacity='.55' stroke='%23C9A44C' stroke-opacity='.9'/%3E%3Cpath d='M342 70H382L376 58H348Z' fill='%23C9A44C' fill-opacity='.55' stroke='%23C9A44C' stroke-opacity='.9'/%3E%3Cpath d='M321 58H361L355 46H327Z' fill='%23C9A44C' fill-opacity='.55' stroke='%23C9A44C' stroke-opacity='.9'/%3E%3Cpath d='M286 30l3-8 3 8-8-5h10z' stroke='%23C9A44C' stroke-opacity='.8'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-pharma{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M172.1 37.0L160.0 44.0L147.9 37.0L147.9 23.0L160.0 16.0L172.1 23.0Z'/%3E%3Ccircle cx='160' cy='30' r='7' stroke-opacity='.4'/%3E%3Cpath d='M216.1 55.0L204.0 62.0L191.9 55.0L191.9 41.0L204.0 34.0L216.1 41.0Z'/%3E%3Ccircle cx='204' cy='48' r='7' stroke-opacity='.4'/%3E%3Cpath d='M260.1 37.0L248.0 44.0L235.9 37.0L235.9 23.0L248.0 16.0L260.1 23.0Z'/%3E%3Ccircle cx='248' cy='30' r='7' stroke-opacity='.4'/%3E%3Cpath d='M172 37L192 41M216 41L236 37M260 23L274 15'/%3E%3Ccircle cx='276' cy='14' r='3' fill='%23E8E6E1' fill-opacity='.6'/%3E%3Cg transform='rotate%28-30 345 44%29'%3E%3Crect x='318' y='34' width='54' height='20' rx='10'/%3E%3Cpath d='M345 34V54'/%3E%3Cpath d='M345 34H362A10 10 0 0 1 362 54H345Z' fill='%237B2D26' fill-opacity='.8'/%3E%3C/g%3E%3Cpath d='M120 60v10M115 65h10M390 14v8M386 18h8' stroke-opacity='.5'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-konsum{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='170' y='32' width='36' height='38' rx='2'/%3E%3Cpath d='M180 32Q188 14 196 32'/%3E%3Cpath d='M240 34H274L270 70H244Z'/%3E%3Cpath d='M274 42Q286 44 272 58'/%3E%3Cpath d='M248 26Q252 20 248 14M257 26Q261 20 257 14M266 26Q270 20 266 14' stroke-opacity='.45'/%3E%3Cpath d='M312 70V40Q312 32 318 28V14H326V28Q332 32 332 40V70Z'/%3E%3Crect x='312' y='44' width='20' height='12' fill='%237B2D26' fill-opacity='.7'/%3E%3Cpath d='M356 24H378L392 38L374 56L352 38Z'/%3E%3Ccircle cx='364' cy='32' r='2.5'/%3E%3Cpath d='M120 70H400' stroke-opacity='.3'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-energie{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='176' cy='40' r='10'/%3E%3Ccircle cx='204' cy='40' r='10'/%3E%3Cpath d='M186 40H194'/%3E%3Ctext x='176' y='44' font-size='11' font-family='sans-serif' fill='%23E8E6E1' fill-opacity='.7' stroke='none' text-anchor='middle'%3EH%3C/text%3E%3Ctext x='204' y='44' font-size='11' font-family='sans-serif' fill='%23E8E6E1' fill-opacity='.7' stroke='none' text-anchor='middle'%3EH%3C/text%3E%3Cpath d='M260 72C244 60 252 44 260 28C262 42 278 50 273 63C270 71 265 73 260 72Z' fill='%23B5651D' fill-opacity='.7'/%3E%3Cpath d='M330 34L327 78H333Z'/%3E%3Cpath d='M330 34L330.0 6.0'/%3E%3Cpath d='M330 34L354.2 48.0'/%3E%3Cpath d='M330 34L305.8 48.0'/%3E%3Ccircle cx='330' cy='34' r='2.5' fill='%23E8E6E1'/%3E%3Cpath d='M380 46L377.9 78H382.1Z'/%3E%3Cpath d='M380 46L380.0 26.4'/%3E%3Cpath d='M380 46L397.0 55.8'/%3E%3Cpath d='M380 46L363.0 55.8'/%3E%3Ccircle cx='380' cy='46' r='2.5' fill='%23E8E6E1'/%3E%3Cpath d='M120 74Q135 68 150 74T180 74T210 74' stroke-opacity='.4'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-ruestung{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M180 78A20 20 0 0 1 220 78' stroke-dasharray='3 4' stroke-opacity='.5'/%3E%3Cpath d='M162 78A38 38 0 0 1 238 78' stroke-dasharray='3 4' stroke-opacity='.5'/%3E%3Cpath d='M144 78A56 56 0 0 1 256 78' stroke-dasharray='3 4' stroke-opacity='.5'/%3E%3Cpath d='M200 78L236 40' /%3E%3Ccircle cx='224' cy='52' r='2.5' fill='%237B2D26'/%3E%3Cpath d='M320 8L326 28L358 44V50L326 45L324 62L336 70V74L320 70L304 74V70L316 62L314 45L282 50V44L314 28Z' fill='%23E8E6E1' fill-opacity='.25'/%3E%3Cpath d='M372 18L376 26L392 34V37L376 34L375 44L382 48V50L372 48L362 50V48L369 44L368 34L352 37V34L368 26Z' fill='%23E8E6E1' fill-opacity='.2'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-versicherung{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M200 10L224 18V38Q224 60 200 72Q176 60 176 38V18Z'/%3E%3Cpath d='M190 40L198 48L212 32'/%3E%3Cpath d='M262 44Q300 2 338 44Q329 38 319 44Q309 38 300 44Q291 38 281 44Q271 38 262 44Z' fill='%234A6FA5' fill-opacity='.55'/%3E%3Cpath d='M300 44V68Q300 75 292 73'/%3E%3Cpath d='M256 58l-3 7' stroke-opacity='.45'/%3E%3Cpath d='M350 56l-3 7' stroke-opacity='.45'/%3E%3Cpath d='M366 22l-3 7' stroke-opacity='.45'/%3E%3Cpath d='M244 24l-3 7' stroke-opacity='.45'/%3E%3Cpath d='M380 62l-3 7' stroke-opacity='.45'/%3E%3Cpath d='M140 30l-3 7' stroke-opacity='.45'/%3E%3Cpath d='M150 60l-3 7' stroke-opacity='.45'/%3E%3C/g%3E%3C/svg%3E")}
+.motiv-uran{--motiv:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 80' preserveAspectRatio='xMaxYMid slice'%3E%3Cg fill='none' stroke='%23E8E6E1' stroke-opacity='.6' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='310' cy='40' rx='34' ry='11' transform='rotate%280 310 40%29'/%3E%3Cellipse cx='310' cy='40' rx='34' ry='11' transform='rotate%2860 310 40%29'/%3E%3Cellipse cx='310' cy='40' rx='34' ry='11' transform='rotate%28120 310 40%29'/%3E%3Ccircle cx='310' cy='40' r='5' fill='%23C9B35A' fill-opacity='.9'/%3E%3Cpath d='M197.0 34.8L189.0 20.9A22 22 0 0 1 211.0 20.9L203.0 34.8A6 6 0 0 0 197.0 34.8Z' fill='%23C9B35A' fill-opacity='.6' stroke='none'/%3E%3Cpath d='M206.0 40.0L222.0 40.0A22 22 0 0 1 211.0 59.1L203.0 45.2A6 6 0 0 0 206.0 40.0Z' fill='%23C9B35A' fill-opacity='.6' stroke='none'/%3E%3Cpath d='M197.0 45.2L189.0 59.1A22 22 0 0 1 178.0 40.0L194.0 40.0A6 6 0 0 0 197.0 45.2Z' fill='%23C9B35A' fill-opacity='.6' stroke='none'/%3E%3Ccircle cx='200' cy='40' r='3' fill='%23C9B35A' stroke='none'/%3E%3Ccircle cx='200' cy='40' r='27' stroke-opacity='.4'/%3E%3Ccircle cx='370' cy='16' r='2' fill='%23E8E6E1'/%3E%3Ccircle cx='252' cy='66' r='2' fill='%23E8E6E1'/%3E%3Ccircle cx='140' cy='22' r='2' fill='%23E8E6E1'/%3E%3C/g%3E%3C/svg%3E")}
+
+.rubrik-banner{min-height:78px;align-items:flex-end;padding:16px 16px 12px;
+  background-color:var(--tinte);
+  background-image:linear-gradient(90deg,rgba(27,42,42,.97) 0%,rgba(27,42,42,.85) 38%,rgba(27,42,42,.25) 100%),var(--motiv,none);
+  background-size:100% 100%,auto 100%;background-position:0 0,right center;background-repeat:no-repeat}
+.rubrik-banner .name{text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.rubrik-banner .status{background:rgba(27,42,42,.7);padding:3px 7px;white-space:normal}
+
+.firma{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:26px;line-height:1.1;letter-spacing:-.015em;margin:2px 0 4px;color:var(--tinte)}
+.vorschau-box{position:relative}
+.mehr-link{position:absolute;right:0;bottom:0;padding-left:2.6em;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.55em;color:var(--oxblut);
+  background:linear-gradient(90deg,rgba(232,230,225,0),var(--leinen) 2.2em)}
+.mehr-link .pkt{font-family:"Source Sans 3",sans-serif;font-size:15.5px;color:var(--tinte)}
+.stueck summary:hover .mehr-link{text-decoration:underline}
+.stueck[open] .vorschau-box{display:none}
+.weniger{display:block;margin:6px 0 0 auto;background:none;border:0;padding:0;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--oxblut)}
+.logo-banner{position:relative;width:100%;aspect-ratio:2.25/1;background:#0d2a26  center/cover no-repeat;margin:0;display:flex;align-items:center;justify-content:center}
+.logo-banner .platzhalter{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.45)}
+.logo-banner .ausgabe{position:absolute;left:0;right:0;bottom:0;padding:10px 16px;font-family:'IBM Plex Mono',monospace;font-size:clamp(11px,2.2vw,14px);font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--leinen);background:linear-gradient(0deg,rgba(0,0,0,.65),rgba(0,0,0,0))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Ohne-News-Liste, eingeklappt */
+.ohne-news{margin-top:10px;border-top:1px dotted var(--tinte-30);padding-top:8px}
+.ohne-news summary{list-style:none;cursor:pointer;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.04em;color:var(--tinte-60);display:flex;gap:8px;align-items:center}
+.ohne-news summary::-webkit-details-marker{display:none}
+.ohne-news summary::after{content:"+ anzeigen";margin-left:auto;color:var(--oxblut);font-size:10.5px}
+.ohne-news[open] summary::after{content:"− einklappen"}
+.ohne-news p{margin:8px 0 0;font-size:14px;color:var(--tinte-60)}
+
+@media (max-width:600px){
+  .kacheln{grid-template-columns:repeat(2,1fr)}
+  .kachel:last-child:nth-child(odd){grid-column:1/-1}
+  .stueck h3{font-size:18px}
+  .firma{font-size:23px}
+}
+
+/* ===== Ergänzung Layoutstand 28.11.2026 ===== */
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:14px}
+.marker{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:600;color:var(--blau);margin-right:4px}
+.marker.meinung{color:var(--oxblut)}
+
+/* Das Wichtigste in drei Punkten */
+.wichtigste{background:var(--leinen-2);border-top:3px solid var(--tinte);padding:16px 18px 14px;margin:0 0 26px}
+.wichtigste .kopfzeile{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.wichtigste h2{font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--oxblut);margin:0;font-weight:600}
+.lesezeit{font-family:'IBM Plex Mono',monospace;font-size:11px;color:var(--tinte-60)}
+.wichtigste ol{margin:0;padding:0;list-style:none;counter-reset:w}
+.wichtigste li{counter-increment:w;display:grid;grid-template-columns:34px 1fr;gap:4px 10px;padding:9px 0;border-bottom:1px solid var(--linie)}
+.wichtigste li:last-child{border-bottom:0}
+.wichtigste li::before{content:counter(w);font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px;line-height:.9;color:var(--tinte);grid-row:1/3}
+.wichtigste .zeile1{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.wichtigste .zeile1 b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:17.5px;line-height:1.2;letter-spacing:-.005em}
+.wichtigste .zeile2{font-size:14.5px;line-height:1.5;color:var(--tinte)}
+.wichtigste a.sprung{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--oxblut);text-decoration:none;white-space:nowrap;border-bottom:1px dotted var(--oxblut)}
+.badge.markt{background:var(--blau)}
+
+/* Zahl der Woche (wechselndes Element) */
+.zahl-woche{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:center;border-top:1px solid var(--tinte);border-bottom:1px solid var(--tinte);padding:18px 2px;margin:38px 0}
+.zahl-woche .etikett{grid-column:1/-1;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tinte-60)}
+.zahl-woche .zahl{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(46px,10vw,72px);line-height:.95;letter-spacing:-.03em;color:var(--oxblut);white-space:nowrap}
+.zahl-woche p{margin:0;font-size:15px}
+.zahl-woche .quelle{grid-column:1/-1;margin-top:2px}
+
+/* Laufende Geschichten */
+.laufend{border:1px solid var(--tinte);padding:16px 18px 10px;margin:36px 0}
+.laufend h3,.woche h3,.abschnitt-titel{font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--tinte-60);margin:0 0 10px;font-weight:600}
+.laufend .faden{display:grid;grid-template-columns:minmax(150px,30%) 1fr;gap:4px 16px;padding:9px 0;border-bottom:1px solid var(--linie);font-size:14px;line-height:1.5}
+.laufend .faden:last-of-type{border-bottom:0}
+.laufend .thema{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:15.5px;line-height:1.25}
+.laufend .thema .badge{display:inline-block;margin-bottom:4px}
+.laufend .naechst{display:block;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--oxblut);margin-top:3px}
+.laufend .fussnote{margin:8px 0 4px}
+
+/* Die Woche in fünf Sätzen */
+.woche{margin:36px 0}
+.woche ol{margin:0;padding:0 0 0 22px}
+.woche li{margin:0 0 8px;padding-left:4px;font-size:15px}
+.woche li::marker{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;color:var(--oxblut)}
+.woche .bilanz{font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--tinte-60);margin-top:6px}
+
+/* Kurz notiert mit Badges */
+.kurz-abschnitt{margin:36px 0 10px}
+.kurz-abschnitt .abschnitt-titel{border-bottom:1px solid var(--tinte);padding-bottom:6px}
+.kurz p .badge{margin-right:6px;position:relative;top:-1px}
+.ohne-news p b{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--tinte);font-weight:600}
+
+@media (max-width:600px){
+  .laufend .faden{grid-template-columns:1fr}
+  .zahl-woche{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<!-- Vorlage Daily Portfolio News, Layoutstand 29.11.2026. Nur Hülle: Kopf mit CSS und Skript.
+     Den Seiteninhalt erzeugt der Lauf als eigene Datei; werkzeug.py setzt ihn an der Stelle INHALT ein.
+     Regeln und Bausteine stehen in claude/daily-portfolio-news-anleitung.md. -->
+<div class="wrap">
+<header class="kopf">
+  <h1 class="titel sr">Daily Portfolio News</h1>
+  <div class="logo-banner" role="img" aria-label="Daily Portfolio News — Ausgabe vom 09.12.2026">
+    <span class="ausgabe">Ausgabe vom 09.12.2026</span>
+  </div>
+</header>
+
+<section class="wichtigste" aria-label="Das Wichtigste in drei Punkten">
+  <div class="kopfzeile"><h2>Das Wichtigste in drei Punkten</h2><span class="lesezeit">Lesezeit ca. 7 Min.</span></div>
+  <ol>
+    <li>
+      <div class="zeile1"><span class="badge direkt">Direkt</span><b>Coinbase steckt Geld in die Bitcoin-Verteidigung gegen Quantencomputer</b></div>
+      <div class="zeile2">1&nbsp;Mio. Dollar für die Forschungsorganisation Localhost Research, während Analysten die Aktie unterschiedlich einschätzen. <a class="sprung" href="#coinbase-quanten">zum Artikel ↓</a></div>
+    </li>
+    <li>
+      <div class="zeile1"><span class="badge direkt">Direkt</span><b>Honeywell Aerospace bringt Satelliten-Internet in Regierungsjets</b></div>
+      <div class="zeile2">Kooperation mit Eutelsat soll Militär- und VVIP-Flugzeuge ans OneWeb-Netz anbinden. <a class="sprung" href="#honeywell-satcom">zum Artikel ↓</a></div>
+    </li>
+    <li>
+      <div class="zeile1"><span class="badge markt">Markt</span><b>Heute entscheidet die Fed über die Zinsen</b></div>
+      <div class="zeile2">Eine Erhöhung gilt laut Prognosemärkten als so gut wie sicher — während Gold nahe Rekordniveau bleibt. <a class="sprung" href="#leitartikel">zum Leitartikel ↓</a></div>
+    </li>
+  </ol>
+</section>
+
+<section class="leitartikel" id="leitartikel">
+  <div class="kicker">Leitartikel · Fed-Entscheid</div>
+  <h2>Am Tag der Zinsentscheidung zieht das Depot in drei Richtungen auseinander</h2>
+  <p>Der Dax schloss am 08.12. bei 25.759&nbsp;Punkten und damit leicht im Minus (Handelsblatt), nachdem er zuvor kurzzeitig an der 26.000-Punkte-Marke abgeprallt war. An der Wall Street ging es dagegen nach oben: Dow Jones (+0,6&nbsp;% auf 50.738,80&nbsp;Punkte), S&P 500 (+0,5&nbsp;% auf 7.257&nbsp;Punkte) und Nasdaq Composite (+0,8&nbsp;% auf 24.026,11&nbsp;Punkte) legten zu, während Tesla laut Handelsblatt erneut nachgab.</p>
+  <p>Heute, am 09.12., entscheidet die Fed über die Zinsen; eine Erhöhung um 0,25 Prozentpunkte gilt laut den Prognosemärkten Kalshi und Polymarket mit im Schnitt 98&nbsp;% als so gut wie sicher (Stand 08.12., 7:00 Uhr ET, defirate.com). Zugleich notiert Gold bei 3.783,30 Dollar je Feinunze und damit 0,64&nbsp;% höher als am Vortag (Trading Economics, 09.12.) — nahe seinem Rekordniveau, obwohl eine Zinserhöhung Gold als zinslosem Anlagegut eigentlich eher belasten sollte. Bitcoin wiederum erholte sich von der Vortagesschwäche und legte seit 0 Uhr UTC um 2,47&nbsp;% auf 48.460,50 Dollar zu (Kraken).</p>
+  <p><span class="marker">Einschätzung</span>Dass Gold trotz einer nahezu sicheren Zinserhöhung in Rekordnähe bleibt, spricht dafür, dass Anleger die Fed-Entscheidung als Formsache abgehakt haben und sich stattdessen auf andere Risiken konzentrieren — etwa die anhaltende Inflation, die laut Handelsblatt auch Fed-Chef Kevin Warsh unter Druck setzt. Für das breit gestreute Depot bedeutet der heutige Tag vor allem eines: Aktien, Gold und Krypto laufen gerade in unterschiedliche Richtungen, was die Streuung über mehrere Anlageklassen hinweg an einem ereignisarmen, aber nervösen Tag auszahlt.</p>
+  <p class="quelle">Quellen: Handelsblatt, 08./09.12.2026 · defirate.com (Kalshi/Polymarket), Stand 08.12.2026 · Trading Economics, 09.12.2026 · Kraken, 09.12.2026</p>
+</section>
+
+<div class="kacheln">
+  <div class="kachel"><div class="label">DAX</div><div class="wert">25.759</div><div class="veraenderung rot">-0,2&nbsp;%</div><div class="datum">Schluss 08.12.</div></div>
+  <div class="kachel"><div class="label">Dow Jones</div><div class="wert">50.738,80</div><div class="veraenderung gruen">+0,6&nbsp;%</div><div class="datum">Schluss 08.12.</div></div>
+  <div class="kachel"><div class="label">S&amp;P 500</div><div class="wert">7.257</div><div class="veraenderung gruen">+0,5&nbsp;%</div><div class="datum">Schluss 08.12.</div></div>
+  <div class="kachel"><div class="label">Nasdaq Comp.</div><div class="wert">24.026,11</div><div class="veraenderung gruen">+0,8&nbsp;%</div><div class="datum">Schluss 08.12.</div></div>
+  <div class="kachel"><div class="label">Brent</div><div class="wert">90,32&nbsp;$</div><div class="veraenderung rot">-0,5&nbsp;%</div><div class="datum">Trading Economics, 09.12.</div></div>
+  <div class="kachel"><div class="label">WTI</div><div class="wert">81,94&nbsp;$</div><div class="veraenderung rot">-0,4&nbsp;%</div><div class="datum">Trading Economics, 09.12.</div></div>
+  <div class="kachel"><div class="label">Gold</div><div class="wert">3.783,30&nbsp;$</div><div class="veraenderung gruen">+0,6&nbsp;%</div><div class="datum">Trading Economics, 09.12.</div></div>
+  <div class="kachel"><div class="label">Bitcoin</div><div class="wert">48.460,50&nbsp;$</div><div class="veraenderung gruen">+2,5&nbsp;%</div><div class="datum">Kraken, 09.12.</div></div>
+  <div class="kachel"><div class="label">EUR/USD</div><div class="wert">1,0864</div><div class="veraenderung grau">+0,03&nbsp;%</div><div class="datum">Kraken, 09.12.</div></div>
+  <div class="kachel"><div class="label">Bund 10J</div><div class="wert">3,17&nbsp;%</div><div class="veraenderung rot">-0,01&nbsp;Pkt.</div><div class="datum">Trading Economics, 09.12.</div></div>
+  <div class="kachel quote"><div class="label">Fed: Erhöhung 09./10.12.</div><div class="wert">98&nbsp;%</div><div class="veraenderung grau">Kalshi/Polymarket</div><div class="datum">Abruf 08.12.</div></div>
+</div>
+<div class="fussnote">Dax und US-Indizes: Handelsblatt-Marktberichte, Schlussstände 08.12.2026. Brent, WTI, Gold und Bund 10J: Trading Economics, Stand 09.12.2026. Bitcoin und EUR/USD: Kraken, seit 0 Uhr UTC. Fed-Wahrscheinlichkeit: Kalshi/Polymarket-Durchschnitt laut defirate.com, Stand 08.12.2026, 7:00 Uhr ET.</div>
+
+<div class="rubrik">
+  <div class="rubrik-banner motiv-krypto">
+    <span class="name">Krypto &amp; Digital Assets</span>
+    <span class="status"><span class="status-dot"></span>Sweep + Nachrecherche</span>
+  </div>
+  <details class="stueck" id="coinbase-quanten">
+    <summary>
+      <div class="kickerzeile"><span class="badge direkt">Direkt</span><span class="branche">Krypto · Sicherheit</span></div>
+      <div class="firma">Coinbase</div>
+      <h3>Coinbase rüstet Bitcoin gegen den Quantencomputer</h3>
+      <div class="vorschau-box"><p class="vorschau">Coinbase hat laut eigenem Blogbeitrag eine Spende von 1&nbsp;Mio. Dollar an die gemeinnützige Forschungsorganisation Localhost Research angekündigt, die daran arbeitet, Bitcoin gegen künftige Angriffe durch Quantencomputer zu härten. Zusätzlich unterstützt das Unternehmen Entwickler des Bitcoin-Core-Projekts bei entsprechenden Vorarbeiten.</p><span class="mehr-link"><span class="pkt">…</span>&nbsp;+&nbsp;mehr</span></div>
+    </summary>
+    <div class="volltext">
+      <p>Coinbase hat laut eigenem Blogbeitrag eine Spende von 1&nbsp;Mio. Dollar an die gemeinnützige Forschungsorganisation Localhost Research angekündigt, die daran arbeitet, Bitcoin gegen künftige Angriffe durch Quantencomputer zu härten. Zusätzlich unterstützt das Unternehmen Entwickler des Bitcoin-Core-Projekts bei entsprechenden Vorarbeiten.</p>
+      <p>Hintergrund ist eine seit Monaten laufende Debatte in der Kryptobranche, wie dringend eine Umstellung auf quantensichere Verschlüsselung ist, nachdem Coinbase bereits Anfang des Jahres ein Expertengremium zu dem Thema eingerichtet hatte. Parallel bewegt sich die Coinbase-Aktie unter Druck mehrerer Analysten-Neueinschätzungen, die sich allerdings nicht eindeutig datieren ließen und hier deshalb als <span class="marker meinung">Meinung</span>der jeweiligen Häuser und nicht als eigenständiger Fakt gelten.</p>
+      <p><span class="marker">Einschätzung</span>Für eine Depotposition, die sowohl die Coinbase-Aktie als auch mehrere Kryptowährungen direkt hält, ist das eine zweischneidige Meldung: Die Investition in Quantensicherheit adressiert ein reales, wenn auch noch nicht akutes Risiko für den gesamten Bitcoin-Bestand im Depot — zahlt sich aber erst mittel- bis langfristig aus und ändert kurzfristig nichts an der Unsicherheit um die Coinbase-Aktie selbst.</p>
+      <p class="quelle">Quellen: <a href="https://www.coinbase.com/blog/moving-bitcoins-post-quantum-readiness-forward">Coinbase-Blog, 09.12.2026</a> · <a href="https://cryptobriefing.com/coinbase-donates-1m-localhost-research-bitcoin/">CryptoBriefing, 09.12.2026</a></p>
+      <button type="button" class="weniger">−&nbsp;einklappen</button>
+    </div>
+  </details>
+</div>
+
+<div class="rubrik">
+  <div class="rubrik-banner motiv-ruestung">
+    <span class="name">Rüstung &amp; Verteidigung</span>
+    <span class="status"><span class="status-dot"></span>Sweep + Nachrecherche</span>
+  </div>
+  <details class="stueck" id="honeywell-satcom">
+    <summary>
+      <div class="kickerzeile"><span class="badge direkt">Direkt</span><span class="branche">Luftfahrt · Satellitenkommunikation</span></div>
+      <div class="firma">Honeywell Aerospace</div>
+      <h3>Satelliten-Internet für Regierungs- und Militärjets</h3>
+      <div class="vorschau-box"><p class="vorschau">Honeywell Aerospace hat laut eigener Pressemitteilung vom 08.12. eine Vereinbarung mit Eutelsat Network Solutions geschlossen, um Zugang zum OneWeb-Satellitennetz im niedrigen Erdorbit mit bis zu 195 Mbit/s anzubieten. Zielgruppe sind Betreiber von Militär-, Behörden- und VVIP-Flugzeugen.</p><span class="mehr-link"><span class="pkt">…</span>&nbsp;+&nbsp;mehr</span></div>
+    </summary>
+    <div class="volltext">
+      <p>Honeywell Aerospace hat laut eigener Pressemitteilung vom 08.12. eine Vereinbarung mit Eutelsat Network Solutions geschlossen, um Zugang zum OneWeb-Satellitennetz im niedrigen Erdorbit mit bis zu 195 Mbit/s anzubieten. Zielgruppe sind Betreiber von Militär-, Behörden- und VVIP-Flugzeugen.</p>
+      <p>Das LEO-Angebot ergänzt das bestehende Ka-Band-Produkt JetWave X des Unternehmens und erweitert damit das Portfolio an Konnektivitätslösungen für besonders anspruchsvolle Kunden, die auf hohe Bandbreite auch in entlegenen Regionen angewiesen sind.</p>
+      <p><span class="marker">Einschätzung</span>Eine reine Produkterweiterung ohne bezifferten Auftragswert — für das Depot vor allem als ein weiterer Beleg dafür lesbar, dass sich Honeywell Aerospace nach der Abspaltung von Honeywell Technologies gezielt im lukrativen Nischenmarkt der Regierungs- und Militärluftfahrt positioniert.</p>
+      <p class="quelle">Quellen: <a href="https://runwaygirlnetwork.com/2026/12/honeywell-aerospace-expands-defense-connectivity-portfolio-with-low-earth-orbit-satellite-capability/">Runway Girl Network, 08.12.2026</a></p>
+      <button type="button" class="weniger">−&nbsp;einklappen</button>
+    </div>
+  </details>
+</div>
+
+<section class="zahl-woche" aria-label="Termin des Tages">
+  <div class="etikett">Termin des Tages</div>
+  <div class="zahl">09./10.12.</div>
+  <p>Die Fed entscheidet über die Leitzinsen; eine Erhöhung um 0,25 Prozentpunkte gilt laut Kalshi und Polymarket im Schnitt zu 98&nbsp;% als sicher. Betroffen sind <b>Bitcoin</b>, <b>Ether</b>, <b>XRP</b>, <b>Chainlink</b>, <b>Hedera</b> und <b>Solana</b> sowie alle zinssensitiven Depotwerte.</p>
+  <p class="quelle">Quelle: <a href="https://defirate.com/odds/fed-decision/snapshot/latest/">defirate.com (Kalshi/Polymarket), Stand 08.12.2026, 7:00 Uhr ET</a></p>
+</section>
+
+<section class="laufend" id="laufend" aria-label="Laufende Geschichten">
+  <h3>Laufende Geschichten</h3>
+  <div class="faden">
+    <div class="thema"><span class="badge direkt">Direkt</span><br>Commerzbank / UniCredit</div>
+    <div>Zu allen drei Strängen (Stimmrechtsanteil 49,65&nbsp;%, Vertrauensfrage-Konflikt, „Acting in Concert"-Prüfung) kein neuer datierter Fakt seit 07./08.12.2026.<span class="naechst">→ 04.02.2027 HV zur Vertrauensfrage; Zuteilungstermin weiter unklar</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge markt">Markt</span><br>Fed</div>
+    <div>Zinserhöhung am 09./10.12. gilt laut Kalshi/Polymarket (Stand 08.12.) mit im Schnitt 98&nbsp;% als so gut wie sicher.<span class="naechst">→ 09./10.12. FOMC-Entscheid</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge etf">ETF · VWCE</span><br>Nvidia / Huang</div>
+    <div>Kein neuer Fakt seit der DOJ-Stellungnahme vom 06.12. (keine Beweise für Straftaten von Nvidia/Huang); Aktie legte am 08.12. im nachbörslichen Handel zu (WSJ).<span class="naechst">→ 10.12. vertrauliche Anhörung Geheimdienstausschuss</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge direkt">Direkt</span><br>Siemens Energy → „Omterra"</div>
+    <div>Weiterhin kein bestätigter HV-Termin zur Umbenennung gefunden (Stand 09.12.).<span class="naechst">→ HV-Bestätigung weiter offen</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge etf">ETF · EUDF</span><br>Rheinmetall / Arminius</div>
+    <div>Boxer-Vertragsstreit mit dem Bund weiterhin ohne neuen Fakt seit 07./08.12.<span class="naechst">→ Vertragsabschluss im Dezember angepeilt, Termin offen</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge etf">ETF · URNM</span><br>Kazatomprom</div>
+    <div>Aktionärsabstimmung zum Uranliefervertrag mit Uranium One (Rosatom) endet planmäßig heute, 09.12.<span class="naechst">→ Ergebnis ab 10.12. erwartet</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge direkt">Direkt</span><br>BYD / Land Rover &amp; Hambach</div>
+    <div>Beide Stränge ohne neuen Fakt seit 08.12.: eine Berufung gegen das EU-Verkaufsverbot für den Ti7 ist weiterhin nicht bestätigt eingereicht, der Ineos-Deal zur Hybridproduktion in Hambach weiterhin nicht unterschrieben.<span class="naechst">→ Berufungsfrist offen; 18.01.2027 „Choose France"-Gipfel</span></div>
+  </div>
+  <div class="faden">
+    <div class="thema"><span class="badge derivat">Derivat</span><br>ASML / US-Exportstreit</div>
+    <div>Laut Einzelquelle (ioplus.nl unter Berufung auf Politico, 08.12.) könnte sich das geplante US-Gesetz „MATCH Act" auf 2027 verschieben; der niederländische Außenhandelsminister reiste laut nltimes.nl (07.12.) deswegen nach Washington.<span class="naechst">→ Ausgang der Verhandlungen offen</span></div>
+  </div>
+  <div class="fussnote">Stände ohne neue Quelle stammen aus den Vorausgaben.</div>
+</section>
+
+<div class="terminkasten">
+  <h3>Termine im Blick</h3>
+  <ul>
+    <li><span class="tdat">09.12.2026</span><span><span class="badge markt">Markt</span> Fed-Zinsentscheid</span></li>
+    <li><span class="tdat">09.12.2026</span><span><span class="badge direkt">Direkt</span> Coinbase: 55. Nasdaq London Investor Conference, Fireside Chat CFO Alesia Haas, 13:00 GMT</span></li>
+    <li><span class="tdat">09.12.2026</span><span><span class="badge direkt">Direkt</span> UiPath: Barclays 2026 Global Technology Conference, 12:20 Uhr ET</span></li>
+    <li><span class="tdat">08.–11.12.2026</span><span><span class="badge direkt">Direkt</span> Amprius: K-DEX-Messe Südkorea, Stand 7-C10</span></li>
+    <li><span class="tdat">10.12.2026</span><span><span class="badge derivat">Derivat</span> Eli Lilly: Dividendenzahlung 1,73&nbsp;$/Aktie (Record Date 13.11.)</span></li>
+    <li><span class="tdat">10.12.2026</span><span><span class="badge direkt">Direkt</span> Siemens Healthineers: „CEO Calls by Bank of America" (virtuell)</span></li>
+    <li><span class="tdat">10.12.2026</span><span><span class="badge direkt">Direkt</span> Shake Shack: KeyBanc Consumer Virtual Conference</span></li>
+    <li><span class="tdat">14.12.2026</span><span><span class="badge direkt">Direkt</span> Shake Shack: Mizuho Inaugural Restaurant Summit</span></li>
+    <li><span class="tdat">15.12.2026</span><span><span class="badge direkt">Direkt</span> Coca-Cola: Dividendenzahlung 0,53&nbsp;$/Aktie (Record Date 01.12.)</span></li>
+    <li><span class="tdat">15.12.2026</span><span><span class="badge direkt">Direkt</span> Amprius: Ribbon-Cutting-Event Fremont (nur auf Einladung)</span></li>
+  </ul>
+</div>
+
+<section class="kurz-abschnitt" aria-label="Kurz notiert">
+  <div class="abschnitt-titel">Kurz notiert</div>
+  <div class="kurz">
+    <p><span class="badge derivat">Derivat</span><b>ASML:</b> Laut Einzelquelle (ioplus.nl unter Berufung auf Politico, 08.12.) könnte die geplante US-Gesetzesverschärfung „MATCH Act" sich auf 2027 verschieben, falls der Entwurf nicht rechtzeitig nachgebessert wird (unbestätigt, Einzelquelle).</p>
+    <p><span class="badge direkt">Direkt</span><b>Krypto:</b> Bitcoin 48.460,50&nbsp;$ (+2,47&nbsp;%), Ether 1.441,60&nbsp;$ (+0,93&nbsp;%), Solana 60,34&nbsp;$ (+1,11&nbsp;%), XRP 0,799&nbsp;$ (+1,32&nbsp;%), Chainlink 7,298&nbsp;$ (+0,44&nbsp;%), Hedera 0,0472&nbsp;$ (-0,86&nbsp;%), jeweils Kraken am 09.12., Veränderung seit 0 Uhr UTC.</p>
+<details class="ohne-news"><summary>Ohne Meldung · 106 Werte</summary>
+<p><b>Direkt (23) · einzeln geprüft</b><br>D-Wave Quantum, Micron, Amazon, Siemens Healthineers, Coca-Cola, IonQ, DHL Group, FormFactor, DocMorris, Deutsche Bank, Shake Shack, IBM, Block, Shopify, NIO, Lattice Semiconductor, Cava, Chipotle, UiPath, Amprius, Redcare Pharmacy, Alphabet, Apple</p>
+<p><b>Derivate (7) · einzeln geprüft</b><br>SLB, Monster Beverage, LVMH, Nemetschek, Adyen, Novo Nordisk, Eli Lilly</p>
+<p><b>Nur über ETFs (73) · im Schlagzeilen-Sweep</b><br>JPMorgan, Exxon Mobil, Johnson &amp; Johnson, Cisco, AbbVie, UnitedHealth, Chevron, Procter &amp; Gamble, HSBC, Bank of America, Walmart, Costco, Philip Morris, Nestlé, PepsiCo, Unilever, Altria, British American Tobacco, Merck &amp; Co., Roche, Novartis, AstraZeneca, Amgen, Thermo Fisher, FuelCell Energy, Kyocera, Nippon Sanso, Iberdrola, Linde, Air Liquide, Atlas Copco, Toyota, Air Products, Doosan Fuel Cell, Microsoft, Broadcom, TSMC, Meta, Thales, BAE Systems, Airbus, Rolls-Royce, Safran, Leonardo, Saab, Dassault Aviation, Kongsberg, Allianz, Zurich Insurance, AXA, Münchener Rück, Swiss Re, Generali, Prudential, Swiss Life, Sampo, Aviva, Cameco, Oklo, Sprott Physical Uranium Trust, NexGen Energy, IHI, AtkinsRéalis, Samsung C&amp;T, Mitsubishi Heavy Industries, Fuji Electric, Hitachi, Energy Fuels, Uranium Energy, Denison Mines, Deep Yellow, Paladin Energy, Yellow Cake</p>
+<p><b>Sonstige (3)</b><br>Gold · aus Interesse: Roblox, Ceres Power</p>
+</details>
+  </div>
+</section>
+
+<div class="hinweiskasten">
+  <h3>Hinweise zu dieser Ausgabe</h3>
+  <div class="punkt"><b>Methodik</b>Schlagzeilen-Sweep über elf Finanz- und Branchenfeeds, Nachrecherche zu den Treffern, Einzelprüfung aller Direkt- und Derivatwerte. Berichtszeitraum 08.12.2026, 12:00 Uhr bis 09.12.2026.</div>
+  <div class="punkt"><b>Technischer Hinweis</b>CoinDesk-Feed im Schlagzeilen-Sweep nicht erreichbar (Abruffehler, wie bereits in Vorausgaben). Der World-Nuclear-News-Feed enthielt im abrufbaren Teil keine Einträge zu Uran-/Kernkraft-Depotwerten im Berichtszeitraum, ein vollständiger Ausschluss ist wegen der Feed-Größe aber nicht möglich. Banner-Bild in dieser Lauf-Umgebung nicht auffindbar; Ausgabe ohne Banner-Hintergrund veröffentlicht.</div>
+  <div class="punkt"><b>Kennzeichnung</b>Fakten stehen mit Quelle im Text. <span class="marker">Einschätzung</span>markiert unsere Bewertung.</div>
+  <div class="punkt"><b>Keine Anlageberatung.</b></div>
+</div>
+
+<footer class="fuss">
+  Daily Portfolio News — Ausgabe vom 09.12.2026 (Mittwoch; letzter Handelstag 08.12.2026).<br>
+  Grundlage: Handelsblatt, WSJ/MarketWatch, wallstreet-online, Seeking Alpha, Defense News, BiopharmaDive, World Nuclear News, Kraken, Trading Economics, defirate.com (Kalshi/Polymarket), Coinbase-Blog, Runway Girl Network und weitere im Text genannte Quellen.
+</footer>
+</div>
+<script>
+document.addEventListener('click',function(e){
+  var b=e.target.closest('.weniger');
+  if(b){
+    var d=b.closest('details'); if(!d) return;
+    d.open=false;
+    var r=d.getBoundingClientRect(); if(r.top<0) d.scrollIntoView({block:'start'});
+    return;
+  }
+  var a=e.target.closest('a[href^="#"]');
+  if(a){
+    var t=document.getElementById(a.getAttribute('href').slice(1));
+    if(t && t.tagName==='DETAILS') t.open=true;
+  }
+});
+if(location.hash){var z=document.getElementById(location.hash.slice(1)); if(z && z.tagName==='DETAILS') z.open=true;}
+</script>
+</body>
+</html>

@@ -13,3 +13,6 @@ Ablage der täglichen „Daily Portfolio News“ für die App „Depots“
 - `news.json` muss gültiges JSON nach Version 1 sein (vor dem Commit mit
   `python3 -m json.tool news.json` prüfen). Aufbau nur zusammen mit der App
   ändern und dann `v` anheben.
+- `news.html`: alle Farben nur über CSS-Variablen in `:root` (`--leinen`,
+  `--leinen-2`, `--tinte`, `--tinte-60`, `--linie` …); die App überschreibt sie im
+  dunklen Design. Namen der Variablen nicht ändern.

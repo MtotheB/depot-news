@@ -1,58 +1,101 @@
 {
   "v": 1,
-  "datum": "2026-12-09",
-  "erstellt": "2026-12-09T11:20:00+01:00",
-  "zusammenfassung": "Am Tag des Fed-Entscheids laufen Aktien, Gold und Krypto auseinander: Eine Zinserhöhung um 0,25 Prozentpunkte gilt als so gut wie sicher, Gold notiert trotzdem nahe Rekord, Bitcoin erholt sich. Direkt im Depot: Coinbase investiert in quantensichere Bitcoin-Forschung, Honeywell Aerospace bringt Satelliten-Internet in Regierungsjets.",
+  "datum": "2026-12-10",
+  "erstellt": "2026-12-10T11:21:00+01:00",
+  "zusammenfassung": "Die Fed hebt die Zinsen einstimmig auf 4,00–4,25 % an und deutet für 2027 weitere Schritte an; die Börsen reagieren verhalten. Direkt im Depot: Michael Diederich kehrt als Deutschlandchef in den Vorstand der Deutschen Bank zurück. Bitcoin ist mit −5 % Tagesverlierer.",
   "meldungen": [
     {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Coinbase steckt Geld in die Bitcoin-Verteidigung gegen Quantencomputer",
-      "text": "Coinbase spendet 1 Mio. Dollar an die Forschungsorganisation Localhost Research, die Bitcoin gegen künftige Angriffe durch Quantencomputer härten will, und unterstützt Bitcoin-Core-Entwickler bei entsprechenden Vorarbeiten. Zahlt sich erst mittel- bis langfristig aus.",
-      "quelle": "Coinbase-Blog",
-      "url": "https://www.coinbase.com/blog/moving-bitcoins-post-quantum-readiness-forward",
+      "isin": "DE0005140008",
+      "name": "Deutsche Bank",
+      "titel": "Diederich kehrt in den Deutsche-Bank-Vorstand zurück",
+      "text": "Der frühere HVB-Chef übernimmt ab 01.02.2027 als Deutschlandchef den Heimatmarkt. Zuletzt war er als möglicher Commerzbank-Chef gehandelt worden; diese Option dürfte sich damit erledigt haben.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
       "zeit": "2026-12-09T00:00:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "",
-      "name": "Honeywell Aerospace",
-      "titel": "Honeywell Aerospace bringt Satelliten-Internet in Regierungsjets",
-      "text": "Vereinbarung mit Eutelsat Network Solutions: Militär-, Behörden- und VVIP-Flugzeuge erhalten Zugang zum OneWeb-Netz im niedrigen Erdorbit mit bis zu 195 Mbit/s. Ergänzt das Ka-Band-Produkt JetWave X; kein Auftragswert genannt.",
-      "quelle": "Runway Girl Network",
-      "url": "https://runwaygirlnetwork.com/2026/12/honeywell-aerospace-expands-defense-connectivity-portfolio-with-low-earth-orbit-satellite-capability/",
-      "zeit": "2026-12-08T00:00:00+01:00",
       "stimmung": "neutral"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Heute entscheidet die Fed über die Zinsen",
-      "text": "Eine Erhöhung um 0,25 Prozentpunkte gilt laut Kalshi und Polymarket mit im Schnitt 98 % als so gut wie sicher. Gold steht mit 3.783,30 $ je Feinunze nahe Rekord, Bitcoin legte um 2,47 % auf 48.460,50 $ zu.",
-      "quelle": "defirate.com, Trading Economics, Kraken",
-      "url": "https://defirate.com/odds/fed-decision/snapshot/latest/",
+      "titel": "Fed erhöht Zinsen und stellt 2027 weitere Schritte in Aussicht",
+      "text": "Einstimmiger Beschluss, neuer Korridor 4,00–4,25 %. Laut Dot Plot erwarten neun Notenbanker zwei, acht sogar drei weitere Erhöhungen 2027. Dow und S&P 500 kaum verändert, Nasdaq +0,2 %.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/us-notenbank-fed-hebt-zinsen-um-025-prozentpunkte-an/100275829.html",
       "zeit": "2026-12-09T00:00:00+01:00",
       "stimmung": "neutral"
     },
     {
-      "isin": "NL0010273215",
-      "name": "ASML",
-      "titel": "US-Gesetz „MATCH Act“ könnte sich auf 2027 verschieben",
-      "text": "Laut ioplus.nl unter Berufung auf Politico könnte sich die geplante US-Exportverschärfung verschieben, falls der Entwurf nicht rechtzeitig nachgebessert wird. Unbestätigt, Einzelquelle.",
-      "quelle": "ioplus.nl / Politico",
+      "isin": "US67066G1040",
+      "name": "Nvidia",
+      "titel": "Wirtschaftsprüfer PwC entscheidet faktisch über Huangs Rückkehr",
+      "text": "Laut WSJ hält PwC nach der eingeräumten Bilanzkontrollschwäche die Kontrolle darüber, ob Jensen Huang operativ zurückkehren kann. Der verspätete Quartalsbericht steht weiter aus.",
+      "quelle": "WSJ",
       "url": "",
-      "zeit": "2026-12-08T00:00:00+01:00",
+      "zeit": "2026-12-09T00:00:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "",
+      "name": "Bitcoin",
+      "titel": "Bitcoin fällt um 5 % auf 47.902 $",
+      "text": "Größte Bewegung im Depot: Bitcoin verliert seit 0 Uhr UTC 5,01 %, deutlich mehr als Ether (−2,9 %), Solana (−4,2 %) oder XRP (−1,8 %).",
+      "quelle": "Kraken",
+      "url": "",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "US11135F1012",
+      "name": "Broadcom",
+      "titel": "Broadcom verdoppelt den Quartalsgewinn",
+      "text": "Der Chiphersteller hat seinen Quartalsgewinn mehr als verdoppelt und stellt weiteres starkes Umsatzwachstum in Aussicht.",
+      "quelle": "wallstreet-online",
+      "url": "",
+      "zeit": "2026-12-09T00:00:00+01:00",
       "stimmung": "positiv"
+    },
+    {
+      "isin": "US30303M1027",
+      "name": "Meta",
+      "titel": "Meta verliert vor EU-Gericht",
+      "text": "Richter prüfen, ob personalisierte Werbung ohne gesonderte Einwilligung der Nutzer zulässig ist.",
+      "quelle": "Handelsblatt",
+      "url": "",
+      "zeit": "2026-12-09T00:00:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "DE000SHL1006",
+      "name": "Siemens Healthineers",
+      "titel": "Spaltungsbericht zur Abspaltung von Siemens erwartet",
+      "text": "Die Siemens AG will laut Fahrplan am 10.12. den Spaltungsbericht veröffentlichen (1 Healthineers-Aktie je 2 Siemens-Aktien). Ob er erschienen ist, war noch nicht bestätigt.",
+      "quelle": "Börsen-Zeitung",
+      "url": "",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "",
+      "name": "D-Wave Quantum",
+      "titel": "Frist in Sammelklage läuft am 15.12. ab",
+      "text": "Frist für den Antrag auf Hauptkläger-Status in einer Sammelklage wegen angeblich irreführender Aussagen. Unbestätigt, Einzelquelle.",
+      "quelle": "finanztrends.de",
+      "url": "",
+      "zeit": "2026-12-09T00:00:00+01:00",
+      "stimmung": "negativ"
     }
   ],
   "termine": [
-    { "datum": "2026-12-09", "isin": "", "name": "Fed", "ereignis": "Zinsentscheid (FOMC)" },
-    { "datum": "2026-12-09", "isin": "US19260Q1076", "name": "Coinbase", "ereignis": "Nasdaq London Investor Conference, Fireside Chat CFO, 13:00 GMT" },
-    { "datum": "2026-12-09", "isin": "US90364P1057", "name": "UiPath", "ereignis": "Barclays Global Technology Conference, 12:20 Uhr ET" },
-    { "datum": "2026-12-10", "isin": "US5324571083", "name": "Eli Lilly", "ereignis": "Dividendenzahlung 1,73 $ je Aktie" },
+    { "datum": "2026-12-10", "isin": "DE000SHL1006", "name": "Siemens Healthineers", "ereignis": "Spaltungsbericht zur Siemens-Abspaltung (voraussichtlich)" },
     { "datum": "2026-12-10", "isin": "DE000SHL1006", "name": "Siemens Healthineers", "ereignis": "CEO Calls by Bank of America (virtuell)" },
     { "datum": "2026-12-10", "isin": "US8190471016", "name": "Shake Shack", "ereignis": "KeyBanc Consumer Virtual Conference" },
+    { "datum": "2026-12-10", "isin": "US4592001014", "name": "IBM", "ereignis": "IBM Quantum Day" },
+    { "datum": "2026-12-10", "isin": "US5324571083", "name": "Eli Lilly", "ereignis": "Dividendenzahlung 1,73 $ je Aktie" },
+    { "datum": "2026-12-10", "isin": "", "name": "Kazatomprom", "ereignis": "Ergebnis der Aktionärsabstimmung (voraussichtlich)" },
+    { "datum": "2026-12-10", "isin": "US22160K1051", "name": "Costco", "ereignis": "Quartalszahlen (voraussichtlich)" },
     { "datum": "2026-12-14", "isin": "US8190471016", "name": "Shake Shack", "ereignis": "Mizuho Restaurant Summit" },
-    { "datum": "2026-12-15", "isin": "US1912161007", "name": "Coca-Cola", "ereignis": "Dividendenzahlung 0,53 $ je Aktie" }
+    { "datum": "2026-12-14", "isin": "NL0010273215", "name": "ASML", "ereignis": "G20-Gipfel Miami, Exportstreit soll angesprochen werden (voraussichtlich)" },
+    { "datum": "2026-12-15", "isin": "", "name": "FormFactor", "ereignis": "15th Annual NYC Summit (Investorenkonferenz)" },
+    { "datum": "2026-12-17", "isin": "US5951121038", "name": "Micron", "ereignis": "Zahlen zum Geschäftsquartal Q1" }
   ]
 }

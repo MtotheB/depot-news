@@ -1,101 +1,115 @@
 {
   "v": 1,
-  "datum": "2026-12-10",
-  "erstellt": "2026-12-10T11:21:00+01:00",
-  "zusammenfassung": "Die Fed hebt die Zinsen einstimmig auf 4,00–4,25 % an und deutet für 2027 weitere Schritte an; die Börsen reagieren verhalten. Direkt im Depot: Michael Diederich kehrt als Deutschlandchef in den Vorstand der Deutschen Bank zurück. Bitcoin ist mit −5 % Tagesverlierer.",
+  "datum": "2026-12-11",
+  "erstellt": "2026-12-11T11:00:00+01:00",
+  "zusammenfassung": "Ein ruhiger Tag für Einzelwerte, aber ein lauter Markttag: Nach der Fed-Erhöhung bleiben Dax und Wall Street unter Druck, Asiens Börsen fallen weiter, und der Ölpreis bricht um mehr als 5 Prozent ein. Nestlé bestätigt einen Hackerangriff, Nvidia will Chips künftig vermieten statt verkaufen, um Schmuggel zu erschweren.",
   "meldungen": [
     {
-      "isin": "DE0005140008",
-      "name": "Deutsche Bank",
-      "titel": "Diederich kehrt in den Deutsche-Bank-Vorstand zurück",
-      "text": "Der frühere HVB-Chef übernimmt ab 01.02.2027 als Deutschlandchef den Heimatmarkt. Zuletzt war er als möglicher Commerzbank-Chef gehandelt worden; diese Option dürfte sich damit erledigt haben.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-diederich-rueckt-in-deutsche-bank-vorstand-auf/100276522.html",
-      "zeit": "2026-12-09T00:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
       "isin": "",
-      "name": "Markt",
-      "titel": "Fed erhöht Zinsen und stellt 2027 weitere Schritte in Aussicht",
-      "text": "Einstimmiger Beschluss, neuer Korridor 4,00–4,25 %. Laut Dot Plot erwarten neun Notenbanker zwei, acht sogar drei weitere Erhöhungen 2027. Dow und S&P 500 kaum verändert, Nasdaq +0,2 %.",
+      "name": "Nestlé",
+      "titel": "Nestlé im Visier von Hackern – und bestätigt es diesmal selbst",
+      "text": "Nestlé hat einen Hackerangriff auf Firmendaten bestätigt; Unbefugte erhielten Zugriff auf Mitarbeiter-, Verbraucher- und Partnerdaten, auch aus Deutschland. Eine Lösegeldforderung über 80 Mio. $ ist bislang nur über eine Einzelquelle belegt, der Geschäftsbetrieb sei laut Unternehmen nicht beeinträchtigt.",
       "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/us-notenbank-fed-hebt-zinsen-um-025-prozentpunkte-an/100275829.html",
-      "zeit": "2026-12-09T00:00:00+01:00",
-      "stimmung": "neutral"
+      "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nestle-konsumgueterkonzern-bestaetigt-cyberangriff-mit-zugriff-auf-daten/100276721.html",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "US67066G1040",
       "name": "Nvidia",
-      "titel": "Wirtschaftsprüfer PwC entscheidet faktisch über Huangs Rückkehr",
-      "text": "Laut WSJ hält PwC nach der eingeräumten Bilanzkontrollschwäche die Kontrolle darüber, ob Jensen Huang operativ zurückkehren kann. Der verspätete Quartalsbericht steht weiter aus.",
-      "quelle": "WSJ",
-      "url": "",
-      "zeit": "2026-12-09T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "",
-      "name": "Bitcoin",
-      "titel": "Bitcoin fällt um 5 % auf 47.902 $",
-      "text": "Größte Bewegung im Depot: Bitcoin verliert seit 0 Uhr UTC 5,01 %, deutlich mehr als Ether (−2,9 %), Solana (−4,2 %) oder XRP (−1,8 %).",
-      "quelle": "Kraken",
-      "url": "",
-      "zeit": "2026-12-10T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US11135F1012",
-      "name": "Broadcom",
-      "titel": "Broadcom verdoppelt den Quartalsgewinn",
-      "text": "Der Chiphersteller hat seinen Quartalsgewinn mehr als verdoppelt und stellt weiteres starkes Umsatzwachstum in Aussicht.",
-      "quelle": "wallstreet-online",
-      "url": "",
-      "zeit": "2026-12-09T00:00:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US30303M1027",
-      "name": "Meta",
-      "titel": "Meta verliert vor EU-Gericht",
-      "text": "Richter prüfen, ob personalisierte Werbung ohne gesonderte Einwilligung der Nutzer zulässig ist.",
-      "quelle": "Handelsblatt",
-      "url": "",
-      "zeit": "2026-12-09T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "DE000SHL1006",
-      "name": "Siemens Healthineers",
-      "titel": "Spaltungsbericht zur Abspaltung von Siemens erwartet",
-      "text": "Die Siemens AG will laut Fahrplan am 10.12. den Spaltungsbericht veröffentlichen (1 Healthineers-Aktie je 2 Siemens-Aktien). Ob er erschienen ist, war noch nicht bestätigt.",
-      "quelle": "Börsen-Zeitung",
-      "url": "",
+      "titel": "Statt Kontrolle zu verlieren, behält Nvidia sie gleich selbst",
+      "text": "Als Reaktion auf den Schmuggel-Skandal um nach China umgeleitete Chips will Nvidia-Chef Jensen Huang künftig stärker auf Vermietung statt Verkauf setzen und das Eigentum an ausgelieferten Systemen behalten. Parallel tagte am 10.12. eine nichtöffentliche Anhörung des Geheimdienstausschusses im US-Repräsentantenhaus, Ergebnisse wurden nicht veröffentlicht.",
+      "quelle": "Seeking Alpha / wallstreet-online",
+      "url": "https://www.wallstreet-online.de/nachricht/21823079-auftragsbuch-platzt-vermieten-verkaufen-nvidias-antwort-megaspeed-skandal",
       "zeit": "2026-12-10T00:00:00+01:00",
       "stimmung": "neutral"
     },
     {
       "isin": "",
-      "name": "D-Wave Quantum",
-      "titel": "Frist in Sammelklage läuft am 15.12. ab",
-      "text": "Frist für den Antrag auf Hauptkläger-Status in einer Sammelklage wegen angeblich irreführender Aussagen. Unbestätigt, Einzelquelle.",
-      "quelle": "finanztrends.de",
+      "name": "Markt (Fed, Dax, Ölpreis)",
+      "titel": "Die Zinserhöhung ist durchverdaut, die Nervosität nicht",
+      "text": "Nach der Fed-Zinserhöhung um 25 Basispunkte fiel der Dax am 10.12. um 1,4 Prozent auf 25.605 Punkte, die US-Indizes verloren zwischen 2,9 und 3,1 Prozent. Am 11.12. setzte sich die Schwäche in Asien fort, zusätzlich brachen Brent und WTI um über 5 Prozent ein.",
+      "quelle": "Handelsblatt / Trading Economics",
       "url": "",
-      "zeit": "2026-12-09T00:00:00+01:00",
+      "zeit": "2026-12-11T00:00:00+01:00",
       "stimmung": "negativ"
+    },
+    {
+      "isin": "GB0002634946",
+      "name": "BAE Systems",
+      "titel": "BAE Systems sichert sich 10-Jahres-Wartungsvertrag für RAF-Eurofighter",
+      "text": "BAE Systems erhält einen Zehn-Jahres-Vertrag zur Wartung der britischen Eurofighter-Typhoon-Flotte im Volumen von 3,85 Mrd. Pfund. Der Auftrag sichert laut Unternehmen rund 1.200 Arbeitsplätze in Großbritannien.",
+      "quelle": "DefenseNews",
+      "url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
+      "zeit": "2026-12-11T00:01:00Z",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "DE000ENER6Y0",
+      "name": "Siemens Energy",
+      "titel": "CEO Bruch verdoppelt Vergütung im Rekordjahr",
+      "text": "Der Vorstandsvorsitzende von Siemens Energy hat im laufenden Rekordjahr deutlich mehr verdient, teils wegen einer Sonderregelung.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/omterra-siemens-energy-chef-bruch-verdoppelt-einkommen-im-rekordjahr/100276649.html",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "DE0008404005",
+      "name": "Allianz",
+      "titel": "Allianz bekommt neuen Finanzvorstand",
+      "text": "Holger Tewes-Kampelmann rückt zum 1. Mai 2027 in den Konzernvorstand auf; die Aufgaben im Vorstand werden neu verteilt.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherer-allianz-bekommt-neuen-finanzvorstand/100276487.html",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "US46625H1005",
+      "name": "JPMorgan",
+      "titel": "Langjähriger Banker verlässt JPMorgan mit 115-Mio.-Dollar-Bonus",
+      "text": "Daniel Pinto verlässt JPMorgan im Einvernehmen mit einem Bonus von 115 Mio. $, nach einem früheren Zerwürfnis mit CEO Jamie Dimon.",
+      "quelle": "WSJ",
+      "url": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "US22160K1051",
+      "name": "Costco",
+      "titel": "Costco übertrifft Erwartungen und senkt Preise mit Zollgeld",
+      "text": "Costco meldet bessere Zahlen als erwartet und gibt rund eine halbe Milliarde Dollar an Zollentlastung über Preissenkungen an Kunden weiter.",
+      "quelle": "wallstreet-online",
+      "url": "https://www.wallstreet-online.de/nachricht/21824366-halbe-milliarde-rabatte-costco-trumps-zollgeld-preise",
+      "zeit": "2026-12-11T00:00:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "",
+      "name": "Uran-Sektor (NUKL/URNM)",
+      "titel": "KI-Ausverkauf eröffnet Chancen bei Uran-Aktien",
+      "text": "Der durch KI-Finanzierungssorgen ausgelöste Kursrutsch bei Techwerten hat auch Uranwerte erfasst, obwohl die langfristige Nachfrage robust bleibt – eine allgemeine Markteinschätzung ohne unternehmensspezifisches Ereignis.",
+      "quelle": "WSJ",
+      "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19",
+      "zeit": "2026-12-10T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "",
+      "name": "Krypto (Bitcoin, Ether, Solana, XRP, Chainlink, Hedera)",
+      "titel": "Kryptomarkt uneinheitlich",
+      "text": "Bitcoin und Solana gaben seit Mitternacht UTC leicht nach, Ether und Hedera legten zu, Chainlink und XRP schwächer. Keine einheitliche Tendenz im Kryptosegment.",
+      "quelle": "Kraken",
+      "url": "",
+      "zeit": "2026-12-11T00:00:00Z",
+      "stimmung": "neutral"
     }
   ],
   "termine": [
-    { "datum": "2026-12-10", "isin": "DE000SHL1006", "name": "Siemens Healthineers", "ereignis": "Spaltungsbericht zur Siemens-Abspaltung (voraussichtlich)" },
-    { "datum": "2026-12-10", "isin": "DE000SHL1006", "name": "Siemens Healthineers", "ereignis": "CEO Calls by Bank of America (virtuell)" },
-    { "datum": "2026-12-10", "isin": "US8190471016", "name": "Shake Shack", "ereignis": "KeyBanc Consumer Virtual Conference" },
-    { "datum": "2026-12-10", "isin": "US4592001014", "name": "IBM", "ereignis": "IBM Quantum Day" },
-    { "datum": "2026-12-10", "isin": "US5324571083", "name": "Eli Lilly", "ereignis": "Dividendenzahlung 1,73 $ je Aktie" },
-    { "datum": "2026-12-10", "isin": "", "name": "Kazatomprom", "ereignis": "Ergebnis der Aktionärsabstimmung (voraussichtlich)" },
-    { "datum": "2026-12-10", "isin": "US22160K1051", "name": "Costco", "ereignis": "Quartalszahlen (voraussichtlich)" },
-    { "datum": "2026-12-14", "isin": "US8190471016", "name": "Shake Shack", "ereignis": "Mizuho Restaurant Summit" },
-    { "datum": "2026-12-14", "isin": "NL0010273215", "name": "ASML", "ereignis": "G20-Gipfel Miami, Exportstreit soll angesprochen werden (voraussichtlich)" },
-    { "datum": "2026-12-15", "isin": "", "name": "FormFactor", "ereignis": "15th Annual NYC Summit (Investorenkonferenz)" },
-    { "datum": "2026-12-17", "isin": "US5951121038", "name": "Micron", "ereignis": "Zahlen zum Geschäftsquartal Q1" }
+    { "datum": "2026-12-14", "isin": "US81893E1053", "name": "Shake Shack", "ereignis": "Mizuho Inaugural Restaurant Summit" },
+    { "datum": "2026-12-14", "isin": "NL0010273215", "name": "ASML", "ereignis": "G20-Gipfel Miami (Exportstreit-Thema, voraussichtlich)" },
+    { "datum": "2026-12-15", "isin": "US3465341003", "name": "FormFactor", "ereignis": "Teilnahme 15th Annual NYC Summit" },
+    { "datum": "2026-12-15", "isin": "US03215R1055", "name": "Amprius", "ereignis": "Ribbon-Cutting-Event Fremont (nur auf Einladung)" },
+    { "datum": "2026-12-17", "isin": "US5951121038", "name": "Micron", "ereignis": "Fiscal-Q1-2026-Zahlen" }
   ]
 }

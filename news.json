@@ -1,115 +1,76 @@
 {
   "v": 1,
-  "datum": "2026-12-11",
-  "erstellt": "2026-12-11T11:00:00+01:00",
-  "zusammenfassung": "Ein ruhiger Tag für Einzelwerte, aber ein lauter Markttag: Nach der Fed-Erhöhung bleiben Dax und Wall Street unter Druck, Asiens Börsen fallen weiter, und der Ölpreis bricht um mehr als 5 Prozent ein. Nestlé bestätigt einen Hackerangriff, Nvidia will Chips künftig vermieten statt verkaufen, um Schmuggel zu erschweren.",
+  "datum": "2026-12-13",
+  "erstellt": "2026-12-13T17:40:17+01:00",
+  "zusammenfassung": "Kompakte Sonntagsausgabe. AstraZeneca steht laut Reuters, Handelsblatt und Börsen-Zeitung vor der Übernahme von Rhythm für über zehn Milliarden Dollar, Exxon will laut FT 45 Milliarden Dollar in Flüssiggas investieren. Marktseitig belasten Dollar-Rally, Bärenmarkt-Warnsignale und der Chipstreit vor dem Trump-Xi-Treffen in Miami; am 17.12. legt Micron Zahlen vor.",
   "meldungen": [
     {
-      "isin": "",
-      "name": "Nestlé",
-      "titel": "Nestlé im Visier von Hackern – und bestätigt es diesmal selbst",
-      "text": "Nestlé hat einen Hackerangriff auf Firmendaten bestätigt; Unbefugte erhielten Zugriff auf Mitarbeiter-, Verbraucher- und Partnerdaten, auch aus Deutschland. Eine Lösegeldforderung über 80 Mio. $ ist bislang nur über eine Einzelquelle belegt, der Geschäftsbetrieb sei laut Unternehmen nicht beeinträchtigt.",
+      "isin": "GB0009895292",
+      "name": "AstraZeneca",
+      "titel": "AstraZeneca steht vor dem Kauf von Rhythm für über zehn Milliarden Dollar",
+      "text": "Reuters meldet am 13.12. unter Berufung auf die FT, AstraZeneca stehe kurz vor einer Einigung zur Übernahme von Rhythm Pharmaceuticals. Börsen-Zeitung und Handelsblatt nennen einen Preis von mehr als zehn Milliarden Dollar. Eine offizielle Bestätigung liegt nicht vor.",
       "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nestle-konsumgueterkonzern-bestaetigt-cyberangriff-mit-zugriff-auf-daten/100276721.html",
-      "zeit": "2026-12-10T00:00:00+01:00",
+      "url": "https://www.handelsblatt.com/unternehmen/industrie/pharma-astrazeneca-bereitet-milliarden-uebernahme-von-rhythm-vor/100277361.html",
+      "zeit": "2026-12-13T09:22:57+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "US30231G1022",
+      "name": "Exxon Mobil",
+      "titel": "Exxon will 45 Milliarden Dollar in Flüssiggas investieren",
+      "text": "Laut FT will Exxon neue LNG-Anlagen in Mosambik und Papua-Neuguinea beschließen, um die Produktion weg vom Nahen Osten zu diversifizieren. Reuters bestätigt den Bericht am 13.12. mit Bezug auf die FT. Endgültige Entscheidungen stehen noch aus.",
+      "quelle": "Financial Times",
+      "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf",
+      "zeit": "2026-12-13T13:00:08+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "",
+      "name": "Markt",
+      "titel": "Dollar-Rally und Chipstreit prägen die Woche",
+      "text": "Der Handelsblatt-Devisenbericht vom 13.12. beschreibt eine anhaltende Dollar-Rally, die Marktexperten Sorgen bereitet. Die FT meldet, dass die KI-Gespräche zwischen den USA und China vor dem Xi-Trump-Treffen in Miami stocken. Am 17.12. legt Micron Quartalszahlen vor.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/devisenmarkt-anhaltende-dollar-rally-loest-sorgen-unter-marktexperten-aus/100277003.html",
+      "zeit": "2026-12-13T14:22:03+01:00",
       "stimmung": "negativ"
-    },
-    {
-      "isin": "US67066G1040",
-      "name": "Nvidia",
-      "titel": "Statt Kontrolle zu verlieren, behält Nvidia sie gleich selbst",
-      "text": "Als Reaktion auf den Schmuggel-Skandal um nach China umgeleitete Chips will Nvidia-Chef Jensen Huang künftig stärker auf Vermietung statt Verkauf setzen und das Eigentum an ausgelieferten Systemen behalten. Parallel tagte am 10.12. eine nichtöffentliche Anhörung des Geheimdienstausschusses im US-Repräsentantenhaus, Ergebnisse wurden nicht veröffentlicht.",
-      "quelle": "Seeking Alpha / wallstreet-online",
-      "url": "https://www.wallstreet-online.de/nachricht/21823079-auftragsbuch-platzt-vermieten-verkaufen-nvidias-antwort-megaspeed-skandal",
-      "zeit": "2026-12-10T00:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "",
-      "name": "Markt (Fed, Dax, Ölpreis)",
-      "titel": "Die Zinserhöhung ist durchverdaut, die Nervosität nicht",
-      "text": "Nach der Fed-Zinserhöhung um 25 Basispunkte fiel der Dax am 10.12. um 1,4 Prozent auf 25.605 Punkte, die US-Indizes verloren zwischen 2,9 und 3,1 Prozent. Am 11.12. setzte sich die Schwäche in Asien fort, zusätzlich brachen Brent und WTI um über 5 Prozent ein.",
-      "quelle": "Handelsblatt / Trading Economics",
-      "url": "",
-      "zeit": "2026-12-11T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "GB0002634946",
-      "name": "BAE Systems",
-      "titel": "BAE Systems sichert sich 10-Jahres-Wartungsvertrag für RAF-Eurofighter",
-      "text": "BAE Systems erhält einen Zehn-Jahres-Vertrag zur Wartung der britischen Eurofighter-Typhoon-Flotte im Volumen von 3,85 Mrd. Pfund. Der Auftrag sichert laut Unternehmen rund 1.200 Arbeitsplätze in Großbritannien.",
-      "quelle": "DefenseNews",
-      "url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
-      "zeit": "2026-12-11T00:01:00Z",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "DE000ENER6Y0",
-      "name": "Siemens Energy",
-      "titel": "CEO Bruch verdoppelt Vergütung im Rekordjahr",
-      "text": "Der Vorstandsvorsitzende von Siemens Energy hat im laufenden Rekordjahr deutlich mehr verdient, teils wegen einer Sonderregelung.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/unternehmen/industrie/omterra-siemens-energy-chef-bruch-verdoppelt-einkommen-im-rekordjahr/100276649.html",
-      "zeit": "2026-12-10T00:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "DE0008404005",
-      "name": "Allianz",
-      "titel": "Allianz bekommt neuen Finanzvorstand",
-      "text": "Holger Tewes-Kampelmann rückt zum 1. Mai 2027 in den Konzernvorstand auf; die Aufgaben im Vorstand werden neu verteilt.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherer-allianz-bekommt-neuen-finanzvorstand/100276487.html",
-      "zeit": "2026-12-10T00:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "US46625H1005",
-      "name": "JPMorgan",
-      "titel": "Langjähriger Banker verlässt JPMorgan mit 115-Mio.-Dollar-Bonus",
-      "text": "Daniel Pinto verlässt JPMorgan im Einvernehmen mit einem Bonus von 115 Mio. $, nach einem früheren Zerwürfnis mit CEO Jamie Dimon.",
-      "quelle": "WSJ",
-      "url": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a",
-      "zeit": "2026-12-10T00:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "US22160K1051",
-      "name": "Costco",
-      "titel": "Costco übertrifft Erwartungen und senkt Preise mit Zollgeld",
-      "text": "Costco meldet bessere Zahlen als erwartet und gibt rund eine halbe Milliarde Dollar an Zollentlastung über Preissenkungen an Kunden weiter.",
-      "quelle": "wallstreet-online",
-      "url": "https://www.wallstreet-online.de/nachricht/21824366-halbe-milliarde-rabatte-costco-trumps-zollgeld-preise",
-      "zeit": "2026-12-11T00:00:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "",
-      "name": "Uran-Sektor (NUKL/URNM)",
-      "titel": "KI-Ausverkauf eröffnet Chancen bei Uran-Aktien",
-      "text": "Der durch KI-Finanzierungssorgen ausgelöste Kursrutsch bei Techwerten hat auch Uranwerte erfasst, obwohl die langfristige Nachfrage robust bleibt – eine allgemeine Markteinschätzung ohne unternehmensspezifisches Ereignis.",
-      "quelle": "WSJ",
-      "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19",
-      "zeit": "2026-12-10T00:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "",
-      "name": "Krypto (Bitcoin, Ether, Solana, XRP, Chainlink, Hedera)",
-      "titel": "Kryptomarkt uneinheitlich",
-      "text": "Bitcoin und Solana gaben seit Mitternacht UTC leicht nach, Ether und Hedera legten zu, Chainlink und XRP schwächer. Keine einheitliche Tendenz im Kryptosegment.",
-      "quelle": "Kraken",
-      "url": "",
-      "zeit": "2026-12-11T00:00:00Z",
-      "stimmung": "neutral"
     }
   ],
   "termine": [
-    { "datum": "2026-12-14", "isin": "US81893E1053", "name": "Shake Shack", "ereignis": "Mizuho Inaugural Restaurant Summit" },
-    { "datum": "2026-12-14", "isin": "NL0010273215", "name": "ASML", "ereignis": "G20-Gipfel Miami (Exportstreit-Thema, voraussichtlich)" },
-    { "datum": "2026-12-15", "isin": "US3465341003", "name": "FormFactor", "ereignis": "Teilnahme 15th Annual NYC Summit" },
-    { "datum": "2026-12-15", "isin": "US03215R1055", "name": "Amprius", "ereignis": "Ribbon-Cutting-Event Fremont (nur auf Einladung)" },
-    { "datum": "2026-12-17", "isin": "US5951121038", "name": "Micron", "ereignis": "Fiscal-Q1-2026-Zahlen" }
+    {
+      "datum": "2026-12-14",
+      "isin": "US81893E1053",
+      "name": "Shake Shack",
+      "ereignis": "Mizuho Restaurant Summit"
+    },
+    {
+      "datum": "2026-12-15",
+      "isin": "US3465341003",
+      "name": "FormFactor",
+      "ereignis": "15th Annual NYC Summit"
+    },
+    {
+      "datum": "2026-12-15",
+      "isin": "US03215R1055",
+      "name": "Amprius",
+      "ereignis": "Eröffnung der erweiterten SiCore-Pilotlinie"
+    },
+    {
+      "datum": "2026-12-16",
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "ereignis": "Marktstart Qin Plus EV (voraussichtlich)"
+    },
+    {
+      "datum": "2026-12-17",
+      "isin": "US5951121038",
+      "name": "Micron",
+      "ereignis": "Quartalszahlen"
+    },
+    {
+      "datum": "2026-12-19",
+      "isin": "US62914V1061",
+      "name": "NIO",
+      "ereignis": "NIO Day 2026"
+    }
   ]
 }

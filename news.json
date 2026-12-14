@@ -1,14 +1,24 @@
 {
   "v": 1,
   "datum": "2026-12-14",
-  "erstellt": "2026-12-14T12:12:56+01:00",
-  "zusammenfassung": "Ruhiger Wochenstart ohne neuen Artikel zu Direkt- oder Derivatwerten. Iran meldet fünf Tanker auf Minen in der Straße von Hormus, die USA bestreiten das. Oracle legt heute Abend Zahlen vor, Micron am 17.12. – die KI-Finanzierungsfrage bestimmt die Stimmung am Chipmarkt.",
+  "erstellt": "2026-12-14T13:39:06+01:00",
+  "zusammenfassung": "Update 13:37 Uhr. Neu: Ein Richter in Washington hat entschieden, dass Coinbases Staking-Angebot kein Wertpapier ist; die Strafe von 4 Mio. $ entfällt, die Entscheidung ist nicht rechtskräftig. Iran meldet weiter fünf Tanker auf Minen in Hormus (USA bestreiten), Öl erholt sich vom Viermonatstief. Oracle legt heute Abend Zahlen vor, Micron am 17.12.",
   "meldungen": [
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Coinbase gewinnt gegen Washington: Staking ist laut Richter kein Wertpapier",
+      "text": "Ein Richter der Washingtoner Finanzaufsicht hat am 10.12. entschieden, dass Coinbases Staking-Angebot kein Wertpapier ist, und die geforderte Strafe von 4 Mio. $ verworfen. Fortune und The Block berichteten am 11.12. Die Entscheidung ist erstinstanzlich und lässt sich anfechten.",
+      "quelle": "The Block",
+      "url": "https://theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
+      "zeit": "2026-12-11T00:00:00+01:00",
+      "stimmung": "positiv"
+    },
     {
       "isin": "",
       "name": "Markt",
       "titel": "Iran meldet fünf Tanker auf Minen in Hormus, USA widersprechen",
-      "text": "Die Iranischen Revolutionsgarden meldeten am 13.12., fünf Öltanker seien in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Die USA bestreiten das laut CNBC. Unabhängig bestätigt ist der Vorfall bislang nicht; bei einer Bestätigung wären Ölwerte begünstigt.",
+      "text": "Die Iranischen Revolutionsgarden meldeten am 13.12., fünf Öltanker seien in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Die USA bestreiten das laut CNBC. Reuters meldet am 14.12., Öl erhole sich vom Viermonatstief.",
       "quelle": "CNBC",
       "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
       "zeit": "2026-12-13T22:13:06+01:00",
@@ -18,7 +28,7 @@
       "isin": "",
       "name": "Markt",
       "titel": "Oracle-Zahlen heute, Micron am 17.12.: KI-Finanzierung im Fokus",
-      "text": "Oracle legt am 14.12. nach US-Börsenschluss Quartalszahlen vor, Micron folgt am 17.12. Finanznachrichten.de beschreibt am 13.12., die KI-Börse verliere ihre Unbeschwertheit, weil die Finanzierung zunehmend infrage stehe. Für Micron und die ETF-Werte Nvidia und Broadcom ist das der Maßstab der Woche.",
+      "text": "Oracle legt am 14.12. nach US-Börsenschluss Quartalszahlen vor, Micron folgt am 17.12. Finanznachrichten.de beschreibt am 13.12., die KI-Börse verliere ihre Unbeschwertheit, weil die Finanzierung zunehmend infrage stehe.",
       "quelle": "finanznachrichten.de",
       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70373744-die-ki-boerse-verliert-ihre-unbeschwertheit-665.htm",
       "zeit": "2026-12-13T18:50:00+01:00",

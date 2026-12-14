@@ -1,9 +1,19 @@
 {
   "v": 1,
   "datum": "2026-12-14",
-  "erstellt": "2026-12-14T13:39:06+01:00",
-  "zusammenfassung": "Update 13:37 Uhr. Neu: Ein Richter in Washington hat entschieden, dass Coinbases Staking-Angebot kein Wertpapier ist; die Strafe von 4 Mio. $ entfällt, die Entscheidung ist nicht rechtskräftig. Iran meldet weiter fünf Tanker auf Minen in Hormus (USA bestreiten), Öl erholt sich vom Viermonatstief. Oracle legt heute Abend Zahlen vor, Micron am 17.12.",
+  "erstellt": "2026-12-14T19:38:47+01:00",
+  "zusammenfassung": "Update 19:37 Uhr. Neu: CNBC bestätigt den Streit um geplante US-Exportbeschränkungen gegen ASML, der Niederländische Premier will Trump beim G20 in Miami darauf ansprechen. Coinbase gewinnt in Washington ein Verfahren zum Staking (nicht rechtskräftig). Der DAX schloss am 14.12. bei +0,2 %, die US-Indizes gaben nach; Oracle legt heute Abend Zahlen vor, Micron am 17.12.",
   "meldungen": [
+    {
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "titel": "Niederländischer Premier will Trump beim G20 wegen ASML und US-Exportbeschränkungen stellen",
+      "text": "Der niederländische Ministerpräsident Rob Jetten will nach einem CNBC-Bericht vom 14.12. beim G20-Gipfel in Miami bei Trump vorsprechen. Es geht um geplante US-Beschränkungen, die ASMLs China-Geschäft treffen würden. Von dem Bericht liegen nur Titel und Anriss vor, Einzelheiten und eine Reaktion des Weißen Hauses sind nicht bekannt.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+      "zeit": "2026-12-14T15:32:45+01:00",
+      "stimmung": "negativ"
+    },
     {
       "isin": "US19260Q1076",
       "name": "Coinbase",
@@ -17,8 +27,8 @@
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Iran meldet fünf Tanker auf Minen in Hormus, USA widersprechen",
-      "text": "Die Iranischen Revolutionsgarden meldeten am 13.12., fünf Öltanker seien in der Straße von Hormus auf Seeminen gelaufen und in Brand geraten. Die USA bestreiten das laut CNBC. Reuters meldet am 14.12., Öl erhole sich vom Viermonatstief.",
+      "titel": "Hormus-Meldungen und KI-Zweifel prägen den Wochenstart",
+      "text": "Die Revolutionsgarden meldeten am 13.12., fünf Tanker seien in Hormus auf Minen gelaufen; die USA bestreiten das laut CNBC, Reuters berichtet am 14.12. erneut über den Vorwurf. Der DAX schloss am 14.12. bei +0,2 %, die US-Indizes gaben nach. Oracle legt heute Abend Zahlen vor, Micron am 17.12.",
       "quelle": "CNBC",
       "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
       "zeit": "2026-12-13T22:13:06+01:00",

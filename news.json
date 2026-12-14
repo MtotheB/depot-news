@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-14",
-  "erstellt": "2026-12-14T19:38:47+01:00",
-  "zusammenfassung": "Update 19:37 Uhr. Neu: CNBC bestätigt den Streit um geplante US-Exportbeschränkungen gegen ASML, der Niederländische Premier will Trump beim G20 in Miami darauf ansprechen. Coinbase gewinnt in Washington ein Verfahren zum Staking (nicht rechtskräftig). Der DAX schloss am 14.12. bei +0,2 %, die US-Indizes gaben nach; Oracle legt heute Abend Zahlen vor, Micron am 17.12.",
+  "erstellt": "2026-12-14T22:45:25+01:00",
+  "zusammenfassung": "Update 22:37 Uhr. Oracle übertraf am Abend die Erwartungen (Umsatz rund 22,09 Mrd. $, Cloud-Umsatz +80 %), die US-Indizes schlossen dennoch mehr als 1 % im Minus. Neu außerdem: Chipotle nimmt Antihaft-Kochflächen nach Online-Protest aus den Restaurants, CNBC bestätigt den US-Streit um ASMLs China-Geschäft, Coinbase gewinnt in Washington ein Staking-Verfahren (nicht rechtskräftig).",
   "meldungen": [
     {
       "isin": "NL0010273215",
@@ -25,14 +25,24 @@
       "stimmung": "positiv"
     },
     {
+      "isin": "US1696561059",
+      "name": "Chipotle",
+      "titel": "Chipotle nimmt nach Online-Protest die Antihaft-Kochflächen aus den Restaurants",
+      "text": "Chipotle will laut Reuters und Bloomberg am 14.12. Antihaft-Kochflächen entfernen, nachdem es im Netz Protest gegeben hatte. Barron's berichtet am selben Tag, die Aktie sei gefallen. Von den Agenturmeldungen liegen nur die Titel vor, Umfang und Zeitplan sind nicht bekannt.",
+      "quelle": "Reuters",
+      "url": "",
+      "zeit": "2026-12-14T22:19:37+01:00",
+      "stimmung": "neutral"
+    },
+    {
       "isin": "",
       "name": "Markt",
-      "titel": "Hormus-Meldungen und KI-Zweifel prägen den Wochenstart",
-      "text": "Die Revolutionsgarden meldeten am 13.12., fünf Tanker seien in Hormus auf Minen gelaufen; die USA bestreiten das laut CNBC, Reuters berichtet am 14.12. erneut über den Vorwurf. Der DAX schloss am 14.12. bei +0,2 %, die US-Indizes gaben nach. Oracle legt heute Abend Zahlen vor, Micron am 17.12.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
-      "zeit": "2026-12-13T22:13:06+01:00",
-      "stimmung": "neutral"
+      "titel": "Oracle übertrifft die Erwartungen, die US-Indizes schließen im Minus",
+      "text": "Oracle übertraf am 14.12. nach US-Börsenschluss die Erwartungen, mit rund 22,09 Mrd. $ Umsatz und 80 % mehr Cloud-Umsatz (Benzinga); die Aktie legte nachbörslich zu (MarketWatch). Die US-Indizes gaben am 14.12. um mehr als 1 % nach, der DAX schloss bei +0,2 %. Micron berichtet am 17.12.",
+      "quelle": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb9",
+      "zeit": "2026-12-14T22:30:00+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "",

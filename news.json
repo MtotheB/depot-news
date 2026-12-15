@@ -1,67 +1,51 @@
 {
   "v": 1,
-  "datum": "2026-12-14",
-  "erstellt": "2026-12-14T22:45:25+01:00",
-  "zusammenfassung": "Update 22:37 Uhr. Oracle übertraf am Abend die Erwartungen (Umsatz rund 22,09 Mrd. $, Cloud-Umsatz +80 %), die US-Indizes schlossen dennoch mehr als 1 % im Minus. Neu außerdem: Chipotle nimmt Antihaft-Kochflächen nach Online-Protest aus den Restaurants, CNBC bestätigt den US-Streit um ASMLs China-Geschäft, Coinbase gewinnt in Washington ein Staking-Verfahren (nicht rechtskräftig).",
+  "datum": "2026-12-15",
+  "erstellt": "2026-12-15T12:19:59+01:00",
+  "zusammenfassung": "Nvidia räumt Amazon laut FT und Reuters bis zu ein Jahr Zahlungsziel für KI-Chips ein, AstraZeneca kauft Rhythm für bis zu 11,2 Mrd. $ (Bloomberg, Reuters), und S&P stuft UniCredit mit Verweis auf die Commerzbank-Übernahme hoch. Gute Oracle-Zahlen beruhigen die KI-Skeptiker nicht, der DAX gibt nach; am 17.12. entscheiden EZB und Micron.",
   "meldungen": [
     {
-      "isin": "NL0010273215",
-      "name": "ASML",
-      "titel": "Niederländischer Premier will Trump beim G20 wegen ASML und US-Exportbeschränkungen stellen",
-      "text": "Der niederländische Ministerpräsident Rob Jetten will nach einem CNBC-Bericht vom 14.12. beim G20-Gipfel in Miami bei Trump vorsprechen. Es geht um geplante US-Beschränkungen, die ASMLs China-Geschäft treffen würden. Von dem Bericht liegen nur Titel und Anriss vor, Einzelheiten und eine Reaktion des Weißen Hauses sind nicht bekannt.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-      "zeit": "2026-12-14T15:32:45+01:00",
-      "stimmung": "negativ"
+      "isin": "US0231351067",
+      "name": "Amazon",
+      "titel": "Nvidia gibt Amazon bis zu ein Jahr Zeit, um KI-Chips zu bezahlen",
+      "text": "Nvidia räumt Amazon laut FT am 15.12. einen Kaufe-jetzt-zahle-später-Deal für KI-Chips ein, laut Reuters mit bis zu einem Jahr Zahlungsziel. Auch Meta bekam demnach großzügige Konditionen. Volumen und Konditionen sind nicht bekannt, die Unternehmen haben sich nach den vorliegenden Meldungen nicht geäußert.",
+      "quelle": "Financial Times",
+      "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
+      "zeit": "2026-12-15T06:00:17+01:00",
+      "stimmung": "neutral"
     },
     {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Coinbase gewinnt gegen Washington: Staking ist laut Richter kein Wertpapier",
-      "text": "Ein Richter der Washingtoner Finanzaufsicht hat am 10.12. entschieden, dass Coinbases Staking-Angebot kein Wertpapier ist, und die geforderte Strafe von 4 Mio. $ verworfen. Fortune und The Block berichteten am 11.12. Die Entscheidung ist erstinstanzlich und lässt sich anfechten.",
-      "quelle": "The Block",
-      "url": "https://theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-      "zeit": "2026-12-11T00:00:00+01:00",
-      "stimmung": "positiv"
+      "isin": "DE000CBK1001",
+      "name": "Commerzbank",
+      "titel": "S&P stuft UniCredit hoch und verweist auf den Kauf der Commerzbank",
+      "text": "S&P Global Ratings hat UniCredit am 15.12. hochgestuft, meldet Bloomberg. Die Agentur argumentiert, die Übernahme der Commerzbank streue das Geschäft der Mailänder Bank stärker weg von Italien. Die Höhe der neuen Note und die Folgen für die Commerzbank selbst liegen nur im Anriss vor.",
+      "quelle": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
+      "zeit": "2026-12-15T09:04:45+01:00",
+      "stimmung": "neutral"
     },
     {
-      "isin": "US1696561059",
-      "name": "Chipotle",
-      "titel": "Chipotle nimmt nach Online-Protest die Antihaft-Kochflächen aus den Restaurants",
-      "text": "Chipotle will laut Reuters und Bloomberg am 14.12. Antihaft-Kochflächen entfernen, nachdem es im Netz Protest gegeben hatte. Barron's berichtet am selben Tag, die Aktie sei gefallen. Von den Agenturmeldungen liegen nur die Titel vor, Umfang und Zeitplan sind nicht bekannt.",
-      "quelle": "Reuters",
-      "url": "",
-      "zeit": "2026-12-14T22:19:37+01:00",
+      "isin": "GB0009895292",
+      "name": "AstraZeneca",
+      "titel": "AstraZeneca kauft Rhythm für bis zu 11,2 Milliarden Dollar",
+      "text": "AstraZeneca hat sich laut Bloomberg und Reuters am 15.12. auf die Übernahme des US-Biotechunternehmens Rhythm Pharmaceuticals geeinigt, für bis zu 11,2 Mrd. $. Am 13.12. hatten Berichte noch von mehr als 10 Mrd. $ gesprochen. Ob die Summe Erfolgszahlungen enthält, geht aus den Titeln nicht hervor.",
+      "quelle": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
+      "zeit": "2026-12-15T08:08:05+01:00",
       "stimmung": "neutral"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Oracle übertrifft die Erwartungen, die US-Indizes schließen im Minus",
-      "text": "Oracle übertraf am 14.12. nach US-Börsenschluss die Erwartungen, mit rund 22,09 Mrd. $ Umsatz und 80 % mehr Cloud-Umsatz (Benzinga); die Aktie legte nachbörslich zu (MarketWatch). Die US-Indizes gaben am 14.12. um mehr als 1 % nach, der DAX schloss bei +0,2 %. Micron berichtet am 17.12.",
-      "quelle": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb9",
-      "zeit": "2026-12-14T22:30:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "",
-      "name": "Markt",
-      "titel": "Oracle-Zahlen heute, Micron am 17.12.: KI-Finanzierung im Fokus",
-      "text": "Oracle legt am 14.12. nach US-Börsenschluss Quartalszahlen vor, Micron folgt am 17.12. Finanznachrichten.de beschreibt am 13.12., die KI-Börse verliere ihre Unbeschwertheit, weil die Finanzierung zunehmend infrage stehe.",
-      "quelle": "finanznachrichten.de",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70373744-die-ki-boerse-verliert-ihre-unbeschwertheit-665.htm",
-      "zeit": "2026-12-13T18:50:00+01:00",
+      "titel": "Gute Oracle-Zahlen beruhigen die KI-Skeptiker nicht",
+      "text": "Oracle übertraf am 14.12. die Erwartungen, doch Asiens Börsen fielen laut Business Times am 15.12. auf ein Dreiwochentief, und europäische Aktien gaben nach (Investing.com). JPMorgan und Jefferies kürzen laut MarketWatch ihre S&P-500-Ziele für 2027. Am 17.12. entscheiden EZB und Micron.",
+      "quelle": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587",
+      "zeit": "2026-12-15T11:53:42+01:00",
       "stimmung": "negativ"
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-14",
-      "isin": "US81893E1053",
-      "name": "Shake Shack",
-      "ereignis": "Mizuho Restaurant Summit"
-    },
     {
       "datum": "2026-12-15",
       "isin": "US3465341003",

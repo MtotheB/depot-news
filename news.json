@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-15",
-  "erstellt": "2026-12-15T12:19:59+01:00",
-  "zusammenfassung": "Nvidia räumt Amazon laut FT und Reuters bis zu ein Jahr Zahlungsziel für KI-Chips ein, AstraZeneca kauft Rhythm für bis zu 11,2 Mrd. $ (Bloomberg, Reuters), und S&P stuft UniCredit mit Verweis auf die Commerzbank-Übernahme hoch. Gute Oracle-Zahlen beruhigen die KI-Skeptiker nicht, der DAX gibt nach; am 17.12. entscheiden EZB und Micron.",
+  "erstellt": "2026-12-15T22:45:10+01:00",
+  "zusammenfassung": "Update 22:37 Uhr. Neu: Coinbase startet Aktien-Perpetuals für US-Kunden (CNBC), die Aktie fällt laut Seeking Alpha unter ihr Jahrestief. Dazu bleibt: Nvidia gibt Amazon bis zu ein Jahr Zahlungsziel, AstraZeneca kauft Rhythm für bis zu 11,2 Mrd. $, S&P stuft UniCredit hoch. US-Indizes schließen im Minus, am 17.12. entscheiden EZB und Micron.",
   "meldungen": [
     {
       "isin": "US0231351067",
@@ -12,6 +12,16 @@
       "quelle": "Financial Times",
       "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
       "zeit": "2026-12-15T06:00:17+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Coinbase startet Aktien-Perpetuals für US-Kunden, die Aktie fällt",
+      "text": "Coinbase hat am 15.12. für US-Kunden Perpetual Futures auf Aktien gestartet, laut CNBC auf 55 Titel, darunter JPMorgan, Nvidia und Apple. Die Aktie sank laut Seeking Alpha um 6 % und unter ihr 52-Wochen-Tief; Ursache und Schlusskurs sind nicht bekannt.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+      "zeit": "2026-12-15T21:25:57+01:00",
       "stimmung": "neutral"
     },
     {
@@ -38,7 +48,7 @@
       "isin": "",
       "name": "Markt",
       "titel": "Gute Oracle-Zahlen beruhigen die KI-Skeptiker nicht",
-      "text": "Oracle übertraf am 14.12. die Erwartungen, doch Asiens Börsen fielen laut Business Times am 15.12. auf ein Dreiwochentief, und europäische Aktien gaben nach (Investing.com). JPMorgan und Jefferies kürzen laut MarketWatch ihre S&P-500-Ziele für 2027. Am 17.12. entscheiden EZB und Micron.",
+      "text": "Oracle übertraf am 14.12. die Erwartungen, doch Asiens Börsen fielen laut Business Times am 15.12. auf ein Dreiwochentief. Die US-Indizes gaben am 15.12. nach (Dow Jones -1,6 %, S&P 500 -1,3 %, CNBC). Am 17.12. entscheiden EZB und Micron.",
       "quelle": "Investing.com",
       "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587",
       "zeit": "2026-12-15T11:53:42+01:00",

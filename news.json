@@ -1,73 +1,41 @@
 {
   "v": 1,
-  "datum": "2026-12-15",
-  "erstellt": "2026-12-15T22:45:10+01:00",
-  "zusammenfassung": "Update 22:37 Uhr. Neu: Coinbase startet Aktien-Perpetuals für US-Kunden (CNBC), die Aktie fällt laut Seeking Alpha unter ihr Jahrestief. Dazu bleibt: Nvidia gibt Amazon bis zu ein Jahr Zahlungsziel, AstraZeneca kauft Rhythm für bis zu 11,2 Mrd. $, S&P stuft UniCredit hoch. US-Indizes schließen im Minus, am 17.12. entscheiden EZB und Micron.",
+  "datum": "2026-12-16",
+  "erstellt": "2026-12-16T12:19:01+01:00",
+  "zusammenfassung": "DocMorris nominiert nach dem Machtkampf mit dem Großaktionär eine neue Kandidatin für die Nachfolge von Oberhänsli, und BYD warnt vor höheren britischen Zöllen auf chinesische Elektroautos. Der KI-Ausverkauf flammt wieder auf, der DAX fällt unter 25.000 Punkte; am 17.12. entscheiden EZB und Micron.",
   "meldungen": [
     {
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "titel": "Nvidia gibt Amazon bis zu ein Jahr Zeit, um KI-Chips zu bezahlen",
-      "text": "Nvidia räumt Amazon laut FT am 15.12. einen Kaufe-jetzt-zahle-später-Deal für KI-Chips ein, laut Reuters mit bis zu einem Jahr Zahlungsziel. Auch Meta bekam demnach großzügige Konditionen. Volumen und Konditionen sind nicht bekannt, die Unternehmen haben sich nach den vorliegenden Meldungen nicht geäußert.",
-      "quelle": "Financial Times",
-      "url": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d",
-      "zeit": "2026-12-15T06:00:17+01:00",
+      "isin": "CH0042833547",
+      "name": "DocMorris",
+      "titel": "DocMorris nominiert eine neue Kandidatin für die Nachfolge von Oberhänsli",
+      "text": "DocMorris hat am 16.12. per EQS-Mitteilung Dr. Claudia Süssmuth Dyckerhoff nominiert. Finanz und Wirtschaft berichtet, sie solle nach dem Machtkampf bei der Online-Apotheke die Nachfolge von Oberhänsli antreten. Funktion, Zeitplan und Wahltermin sind aus den Titeln nicht ersichtlich.",
+      "quelle": "Finanz und Wirtschaft",
+      "url": "",
+      "zeit": "2026-12-16T07:00:13+01:00",
       "stimmung": "neutral"
     },
     {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Coinbase startet Aktien-Perpetuals für US-Kunden, die Aktie fällt",
-      "text": "Coinbase hat am 15.12. für US-Kunden Perpetual Futures auf Aktien gestartet, laut CNBC auf 55 Titel, darunter JPMorgan, Nvidia und Apple. Die Aktie sank laut Seeking Alpha um 6 % und unter ihr 52-Wochen-Tief; Ursache und Schlusskurs sind nicht bekannt.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "zeit": "2026-12-15T21:25:57+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "DE000CBK1001",
-      "name": "Commerzbank",
-      "titel": "S&P stuft UniCredit hoch und verweist auf den Kauf der Commerzbank",
-      "text": "S&P Global Ratings hat UniCredit am 15.12. hochgestuft, meldet Bloomberg. Die Agentur argumentiert, die Übernahme der Commerzbank streue das Geschäft der Mailänder Bank stärker weg von Italien. Die Höhe der neuen Note und die Folgen für die Commerzbank selbst liegen nur im Anriss vor.",
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "BYD warnt vor höheren britischen Zöllen auf chinesische Elektroautos",
+      "text": "BYD hat laut Bloomberg am 16.12. vor den Folgen höherer britischer Zölle auf chinesische Elektroautos gewarnt. Die britische Regierung erwägt demnach zusätzliche Abgaben. Höhe, Zeitplan und mögliche Einbußen sind nicht bekannt.",
       "quelle": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/unicredit-upgraded-by-s-p-as-commerzbank-to-lower-italy-exposure",
-      "zeit": "2026-12-15T09:04:45+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "GB0009895292",
-      "name": "AstraZeneca",
-      "titel": "AstraZeneca kauft Rhythm für bis zu 11,2 Milliarden Dollar",
-      "text": "AstraZeneca hat sich laut Bloomberg und Reuters am 15.12. auf die Übernahme des US-Biotechunternehmens Rhythm Pharmaceuticals geeinigt, für bis zu 11,2 Mrd. $. Am 13.12. hatten Berichte noch von mehr als 10 Mrd. $ gesprochen. Ob die Summe Erfolgszahlungen enthält, geht aus den Titeln nicht hervor.",
-      "quelle": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion",
-      "zeit": "2026-12-15T08:08:05+01:00",
-      "stimmung": "neutral"
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs",
+      "zeit": "2026-12-16T10:47:40+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Gute Oracle-Zahlen beruhigen die KI-Skeptiker nicht",
-      "text": "Oracle übertraf am 14.12. die Erwartungen, doch Asiens Börsen fielen laut Business Times am 15.12. auf ein Dreiwochentief. Die US-Indizes gaben am 15.12. nach (Dow Jones -1,6 %, S&P 500 -1,3 %, CNBC). Am 17.12. entscheiden EZB und Micron.",
-      "quelle": "Investing.com",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587",
-      "zeit": "2026-12-15T11:53:42+01:00",
+      "titel": "KI-Ausverkauf kehrt zurück, DAX fällt unter 25.000 Punkte",
+      "text": "Der DAX fiel am 16.12. laut Börsen-Zeitung zeitweise unter 25.000 Punkte, City A.M. schreibt von einem wieder aufflammenden KI-Ausverkauf. Gold gab um 1,8 % nach, Bitcoin auf 43.745 $. Am 17.12. entscheiden EZB und Micron.",
+      "quelle": "City A.M.",
+      "url": "https://www.cityam.com/ftse-100-live-stocks-set-to-drop-as-ai-sell-off-reignites/",
+      "zeit": "2026-12-16T07:27:46+01:00",
       "stimmung": "negativ"
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-15",
-      "isin": "US3465341003",
-      "name": "FormFactor",
-      "ereignis": "15th Annual NYC Summit"
-    },
-    {
-      "datum": "2026-12-15",
-      "isin": "US03215R1055",
-      "name": "Amprius",
-      "ereignis": "Eröffnung der erweiterten SiCore-Pilotlinie"
-    },
     {
       "datum": "2026-12-16",
       "isin": "CNE100000296",

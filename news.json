@@ -1,9 +1,19 @@
 {
   "v": 1,
   "datum": "2026-12-16",
-  "erstellt": "2026-12-16T12:19:01+01:00",
-  "zusammenfassung": "DocMorris nominiert nach dem Machtkampf mit dem Großaktionär eine neue Kandidatin für die Nachfolge von Oberhänsli, und BYD warnt vor höheren britischen Zöllen auf chinesische Elektroautos. Der KI-Ausverkauf flammt wieder auf, der DAX fällt unter 25.000 Punkte; am 17.12. entscheiden EZB und Micron.",
+  "erstellt": "2026-12-16T16:46:21+01:00",
+  "zusammenfassung": "Update 16:37 Uhr. Neu: Micron und Apple schließen laut Reuters einen 8,5-Mrd.-$-Vertrag über in den USA gefertigte Speicherchips, die Micron-Aktie steigt vor den Zahlen vom 17.12. DocMorris nominiert eine Nachfolgekandidatin für Oberhänsli, BYD warnt vor britischen Zöllen. Der KI-Ausverkauf flammt auf, Gold und Bitcoin fallen deutlich.",
   "meldungen": [
+    {
+      "isin": "US5951121038",
+      "name": "Micron",
+      "titel": "Micron und Apple schließen 8,5-Milliarden-Dollar-Deal über Speicherchips aus den USA",
+      "text": "Micron und Apple haben laut Reuters am 16.12. einen Vertrag über 8,5 Mrd. $ für in den USA gefertigte Speicherchips unterzeichnet. Die Micron-Aktie legte laut MarketWatch und Barron's daraufhin zu. Laufzeit und Liefermengen sind nicht bekannt; Micron berichtet am 17.12. nach US-Börsenschluss.",
+      "quelle": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a",
+      "zeit": "2026-12-16T15:43:00+01:00",
+      "stimmung": "positiv"
+    },
     {
       "isin": "CH0042833547",
       "name": "DocMorris",
@@ -28,7 +38,7 @@
       "isin": "",
       "name": "Markt",
       "titel": "KI-Ausverkauf kehrt zurück, DAX fällt unter 25.000 Punkte",
-      "text": "Der DAX fiel am 16.12. laut Börsen-Zeitung zeitweise unter 25.000 Punkte, City A.M. schreibt von einem wieder aufflammenden KI-Ausverkauf. Gold gab um 1,8 % nach, Bitcoin auf 43.745 $. Am 17.12. entscheiden EZB und Micron.",
+      "text": "Der DAX fiel am 16.12. laut Börsen-Zeitung zeitweise unter 25.000 Punkte, City A.M. schreibt von einem wieder aufflammenden KI-Ausverkauf. Gold gab um 2,3 % nach, Bitcoin um 3,3 % auf 42.770 $. Am 17.12. entscheiden EZB und Micron.",
       "quelle": "City A.M.",
       "url": "https://www.cityam.com/ftse-100-live-stocks-set-to-drop-as-ai-sell-off-reignites/",
       "zeit": "2026-12-16T07:27:46+01:00",

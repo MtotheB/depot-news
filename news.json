@@ -1,14 +1,24 @@
 {
   "v": 1,
   "datum": "2026-12-17",
-  "erstellt": "2026-12-17T16:45:28+01:00",
-  "zusammenfassung": "Update 16:37 Uhr. Die EZB hebt den Leitzins zum dritten Mal seit Juni auf 2,75 % und erhöht ihre Inflationsprognosen; die Bank of England hält überraschend still. S&P 500 und Nasdaq steigen um mehr als 2 %, der DAX liegt bei 25.132 Punkten. Am Abend folgen die Micron-Zahlen; New York stimmt über ein Liefergesetz ab, das Amazon trifft.",
+  "erstellt": "2026-12-17T19:46:22+01:00",
+  "zusammenfassung": "Update 19:37 Uhr. Micron investiert vor seinen Zahlen 25 Mrd. $ in ein Packaging-Werk in New York. Ein US-Berufungsgericht hebt ein Patenturteil über 525 Mio. $ gegen Amazon auf. Die EZB hat auf 2,75 % erhöht; der Nasdaq steigt um fast 4 %, angeführt von Chipwerten. Micron berichtet nach US-Börsenschluss.",
   "meldungen": [
+    {
+      "isin": "US5951121038",
+      "name": "Micron",
+      "titel": "Micron investiert 25 Milliarden Dollar in ein Packaging-Werk in New York",
+      "text": "Micron investiert laut Wall Street Journal und Reuters 25 Mrd. $ in einen Standort für Advanced Packaging in Marcy, New York, mit Reinräumen für Entwicklung und Massenfertigung. Die Aktie war am Vortag nach dem Apple-Auftrag um 8 % gestiegen; die Quartalszahlen folgen am 17.12. nach US-Börsenschluss.",
+      "quelle": "Wall Street Journal",
+      "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
+      "zeit": "2026-12-17T15:57:00+01:00",
+      "stimmung": "positiv"
+    },
     {
       "isin": "US0231351067",
       "name": "Amazon",
       "titel": "New York stimmt über Regeln ab, die Amazons günstiges Liefermodell treffen könnten",
-      "text": "Ein Sicherheitsgesetz der Stadt New York könnte laut Reuters Amazons kostengünstiges Liefermodell stören; der Stadtrat stimmt am 17.12. über den Delivery Protection Act ab, der Zustellfirmen der letzten Meile lizenzieren würde. Amazon warnt vor bis zu 5 $ Mehrkosten je Bestellung. Zudem tritt Amazon dem freiwilligen KI-Sicherheitspakt des Weißen Hauses bei (CNBC).",
+      "text": "Ein Sicherheitsgesetz der Stadt New York könnte laut Reuters Amazons kostengünstiges Liefermodell stören; der Stadtrat stimmt am 17.12. über den Delivery Protection Act ab, der Zustellfirmen der letzten Meile lizenzieren würde. Amazon warnt vor bis zu 5 $ Mehrkosten je Bestellung. Zudem tritt Amazon dem freiwilligen KI-Sicherheitspakt des Weißen Hauses bei (CNBC). Am Abend hob ein US-Berufungsgericht laut Reuters ein Patenturteil über 525 Mio. $ gegen Amazon auf.",
       "quelle": "Reuters",
       "url": "https://nbcnewyork.com/news/local/nyc-council-speaker-challenges-amazons-5-delivery-warning-ahead-of-bill-vote/6584495/",
       "zeit": "2026-12-17T01:53:28+01:00",
@@ -25,20 +35,10 @@
       "stimmung": "negativ"
     },
     {
-      "isin": "US5951121038",
-      "name": "Micron",
-      "titel": "Micron steigt um 8 Prozent, heute Abend folgen die Quartalszahlen",
-      "text": "Die Micron-Aktie stieg am 16.12. laut Bloomberg um 8 % nach dem 8,5-Mrd.-$-Auftrag von Apple. MarketWatch erwartet starkes Wachstum, die Wall Street achte aber auf die Dauerhaftigkeit der Nachfrage. Die Zahlen kommen am 17.12. nach US-Börsenschluss.",
-      "quelle": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video",
-      "zeit": "2026-12-16T22:24:24+01:00",
-      "stimmung": "positiv"
-    },
-    {
       "isin": "",
       "name": "Markt",
-      "titel": "EZB erhöht auf 2,75 Prozent, US-Börsen steigen um mehr als 2 Prozent",
-      "text": "Die EZB hat den Leitzins am 17.12. auf 2,75 % angehoben und ihre Inflationsprognosen erhöht; die Bank of England ließ ihren Zins überraschend bei 4 %. S&P 500 und Nasdaq steigen laut Reuters um 2 %, weil die Chip-Rally weitergeht. Der DAX steht bei 25.132 Punkten.",
+      "titel": "EZB erhöht auf 2,75 Prozent, Nasdaq steigt um fast 4 Prozent",
+      "text": "Die EZB hat den Leitzins am 17.12. auf 2,75 % angehoben und ihre Inflationsprognosen erhöht; die Bank of England ließ ihren Zins überraschend bei 4 %. Der Nasdaq steigt angeführt von Nvidia um fast 4 %, der S&P 500 um 2,9 %. Der DAX steht bei 25.176 Punkten.",
       "quelle": "Handelsblatt",
       "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-leitzins-im-euro-raum-steigt-auf-275-prozent/100277855.html",
       "zeit": "2026-12-17T14:29:02+01:00",

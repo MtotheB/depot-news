@@ -1,27 +1,27 @@
 {
   "v": 1,
   "datum": "2026-12-17",
-  "erstellt": "2026-12-17T19:46:22+01:00",
-  "zusammenfassung": "Update 19:37 Uhr. Micron investiert vor seinen Zahlen 25 Mrd. $ in ein Packaging-Werk in New York. Ein US-Berufungsgericht hebt ein Patenturteil über 525 Mio. $ gegen Amazon auf. Die EZB hat auf 2,75 % erhöht; der Nasdaq steigt um fast 4 %, angeführt von Chipwerten. Micron berichtet nach US-Börsenschluss.",
+  "erstellt": "2026-12-17T22:45:29+01:00",
+  "zusammenfassung": "Update 22:37 Uhr. Micron übertrifft mit einem Rekordquartal und dem Ausblick die Erwartungen, die Aktie fällt nachbörslich dennoch um 5 %. New Yorks Stadtrat verabschiedet das Liefergesetz, das Amazon trifft. Der Nasdaq schließt mit +4,1 %, der S&P 500 mit +3,2 %; die EZB hatte auf 2,75 % erhöht.",
   "meldungen": [
     {
       "isin": "US5951121038",
       "name": "Micron",
-      "titel": "Micron investiert 25 Milliarden Dollar in ein Packaging-Werk in New York",
-      "text": "Micron investiert laut Wall Street Journal und Reuters 25 Mrd. $ in einen Standort für Advanced Packaging in Marcy, New York, mit Reinräumen für Entwicklung und Massenfertigung. Die Aktie war am Vortag nach dem Apple-Auftrag um 8 % gestiegen; die Quartalszahlen folgen am 17.12. nach US-Börsenschluss.",
-      "quelle": "Wall Street Journal",
-      "url": "https://www.wsj.com/tech/micron-to-invest-25b-in-advanced-packing-site-in-new-york-64348149",
-      "zeit": "2026-12-17T15:57:00+01:00",
-      "stimmung": "positiv"
+      "titel": "Micron übertrifft die Erwartungen, Aktie fällt nachbörslich um 5 Prozent",
+      "text": "Micron meldete für das erste Geschäftsquartal einen bereinigten Gewinn je Aktie von 39,93 $ bei erwarteten rund 38,30 bis 38,44 $ und einen Umsatzausblick über den Erwartungen; die Aktie fiel nachbörslich dennoch um 5 % (Reuters, Benzinga). Zuvor hatte Micron 25 Mrd. $ für ein Packaging-Werk in New York angekündigt.",
+      "quelle": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
+      "zeit": "2026-12-17T22:25:00+01:00",
+      "stimmung": "neutral"
     },
     {
       "isin": "US0231351067",
       "name": "Amazon",
-      "titel": "New York stimmt über Regeln ab, die Amazons günstiges Liefermodell treffen könnten",
-      "text": "Ein Sicherheitsgesetz der Stadt New York könnte laut Reuters Amazons kostengünstiges Liefermodell stören; der Stadtrat stimmt am 17.12. über den Delivery Protection Act ab, der Zustellfirmen der letzten Meile lizenzieren würde. Amazon warnt vor bis zu 5 $ Mehrkosten je Bestellung. Zudem tritt Amazon dem freiwilligen KI-Sicherheitspakt des Weißen Hauses bei (CNBC). Am Abend hob ein US-Berufungsgericht laut Reuters ein Patenturteil über 525 Mio. $ gegen Amazon auf.",
+      "titel": "New York verabschiedet Liefergesetz, das Amazons Modell trifft",
+      "text": "Der New Yorker Stadtrat hat am 17.12. das Sicherheitsgesetz zur Regulierung der Paketzustellung verabschiedet, das Zustellfirmen der letzten Meile lizenziert; Amazon hatte vor bis zu 5 $ Mehrkosten je Bestellung gewarnt. Am selben Tag hob ein US-Berufungsgericht ein Patenturteil über 525 Mio. $ gegen Amazon auf (Reuters).",
       "quelle": "Reuters",
-      "url": "https://nbcnewyork.com/news/local/nyc-council-speaker-challenges-amazons-5-delivery-warning-ahead-of-bill-vote/6584495/",
-      "zeit": "2026-12-17T01:53:28+01:00",
+      "url": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
+      "zeit": "2026-12-17T22:25:14+01:00",
       "stimmung": "negativ"
     },
     {
@@ -37,8 +37,8 @@
     {
       "isin": "",
       "name": "Markt",
-      "titel": "EZB erhöht auf 2,75 Prozent, Nasdaq steigt um fast 4 Prozent",
-      "text": "Die EZB hat den Leitzins am 17.12. auf 2,75 % angehoben und ihre Inflationsprognosen erhöht; die Bank of England ließ ihren Zins überraschend bei 4 %. Der Nasdaq steigt angeführt von Nvidia um fast 4 %, der S&P 500 um 2,9 %. Der DAX steht bei 25.176 Punkten.",
+      "titel": "EZB erhöht auf 2,75 Prozent, Nasdaq schließt mit plus 4,1 Prozent",
+      "text": "Die EZB hat den Leitzins am 17.12. auf 2,75 % angehoben; die Bank of England ließ ihren Zins überraschend bei 4 %. An der Wall Street schloss der Nasdaq mit +4,1 %, der S&P 500 mit +3,2 %, angeführt von Chipwerten wie Nvidia. Der DAX schloss bei 25.176 Punkten (+1,4 %).",
       "quelle": "Handelsblatt",
       "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-leitzins-im-euro-raum-steigt-auf-275-prozent/100277855.html",
       "zeit": "2026-12-17T14:29:02+01:00",
@@ -46,18 +46,6 @@
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-17",
-      "isin": "US5951121038",
-      "name": "Micron",
-      "ereignis": "Quartalszahlen"
-    },
-    {
-      "datum": "2026-12-17",
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "ereignis": "Abstimmung New Yorker Liefergesetz"
-    },
     {
       "datum": "2026-12-19",
       "isin": "US62914V1061",

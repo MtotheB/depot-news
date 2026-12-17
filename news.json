@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-17",
-  "erstellt": "2026-12-17T12:20:37+01:00",
-  "zusammenfassung": "Der KI-Handel kehrt zurück: Die Wall Street verbucht am 16.12. ihren besten Tag seit fast drei Wochen, Micron steigt nach dem Apple-Auftrag um 8 %, der DAX liegt wieder über 25.000 Punkten. Heute entscheidet die EZB um 14:15 Uhr, Micron legt abends Zahlen vor. New Yorks Stadtrat stimmt über ein Liefergesetz ab, das Amazon trifft; das WSJ bestätigt Googles 1-Mrd.-$-Vergleich.",
+  "erstellt": "2026-12-17T16:45:28+01:00",
+  "zusammenfassung": "Update 16:37 Uhr. Die EZB hebt den Leitzins zum dritten Mal seit Juni auf 2,75 % und erhöht ihre Inflationsprognosen; die Bank of England hält überraschend still. S&P 500 und Nasdaq steigen um mehr als 2 %, der DAX liegt bei 25.132 Punkten. Am Abend folgen die Micron-Zahlen; New York stimmt über ein Liefergesetz ab, das Amazon trifft.",
   "meldungen": [
     {
       "isin": "US0231351067",
@@ -37,11 +37,11 @@
     {
       "isin": "",
       "name": "Markt",
-      "titel": "KI-Handel kehrt zurück, DAX wieder über 25.000 Punkten vor dem EZB-Entscheid",
-      "text": "Die Wall Street verbuchte am 16.12. ihren besten Tag seit fast drei Wochen (S&P 500 +1,1 %, Nasdaq +1,5 %). Der DAX steht am 17.12. mittags bei 25.115 Punkten (+1,2 %). Die EZB entscheidet um 14:15 Uhr; Pablo Hernández de Cos wurde zum künftigen EZB-Präsidenten ernannt.",
-      "quelle": "Reuters",
-      "url": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795",
-      "zeit": "2026-12-17T11:38:09+01:00",
+      "titel": "EZB erhöht auf 2,75 Prozent, US-Börsen steigen um mehr als 2 Prozent",
+      "text": "Die EZB hat den Leitzins am 17.12. auf 2,75 % angehoben und ihre Inflationsprognosen erhöht; die Bank of England ließ ihren Zins überraschend bei 4 %. S&P 500 und Nasdaq steigen laut Reuters um 2 %, weil die Chip-Rally weitergeht. Der DAX steht bei 25.132 Punkten.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-leitzins-im-euro-raum-steigt-auf-275-prozent/100277855.html",
+      "zeit": "2026-12-17T14:29:02+01:00",
       "stimmung": "positiv"
     }
   ],

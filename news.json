@@ -1,72 +1,62 @@
 {
   "v": 1,
-  "datum": "2026-12-16",
-  "erstellt": "2026-12-16T19:45:40+01:00",
-  "zusammenfassung": "Update 19:37 Uhr. Neu: Google zahlt laut Reuters 1 Mrd. $ in einem FTC-Vergleich und lässt Schulen den KI-Modus abwählen; vier US-Bundesstaaten verklagen mehrere KI-Konzerne, darunter Alphabet. Micron und Apple schließen einen 8,5-Mrd.-$-Deal über US-Speicherchips. Gold fällt um 2,7 %, Öl steigt um 3,7 %; morgen entscheiden EZB und Micron.",
+  "datum": "2026-12-17",
+  "erstellt": "2026-12-17T12:20:37+01:00",
+  "zusammenfassung": "Der KI-Handel kehrt zurück: Die Wall Street verbucht am 16.12. ihren besten Tag seit fast drei Wochen, Micron steigt nach dem Apple-Auftrag um 8 %, der DAX liegt wieder über 25.000 Punkten. Heute entscheidet die EZB um 14:15 Uhr, Micron legt abends Zahlen vor. New Yorks Stadtrat stimmt über ein Liefergesetz ab, das Amazon trifft; das WSJ bestätigt Googles 1-Mrd.-$-Vergleich.",
   "meldungen": [
     {
-      "isin": "US5951121038",
-      "name": "Micron",
-      "titel": "Micron und Apple schließen 8,5-Milliarden-Dollar-Deal über Speicherchips aus den USA",
-      "text": "Micron und Apple haben laut Reuters am 16.12. einen Vertrag über 8,5 Mrd. $ für in den USA gefertigte Speicherchips unterzeichnet. Die Micron-Aktie legte laut MarketWatch und Barron's daraufhin zu. Laufzeit und Liefermengen sind nicht bekannt; Micron berichtet am 17.12. nach US-Börsenschluss.",
-      "quelle": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a",
-      "zeit": "2026-12-16T15:43:00+01:00",
-      "stimmung": "positiv"
+      "isin": "US0231351067",
+      "name": "Amazon",
+      "titel": "New York stimmt über Regeln ab, die Amazons günstiges Liefermodell treffen könnten",
+      "text": "Ein Sicherheitsgesetz der Stadt New York könnte laut Reuters Amazons kostengünstiges Liefermodell stören; der Stadtrat stimmt am 17.12. über den Delivery Protection Act ab, der Zustellfirmen der letzten Meile lizenzieren würde. Amazon warnt vor bis zu 5 $ Mehrkosten je Bestellung. Zudem tritt Amazon dem freiwilligen KI-Sicherheitspakt des Weißen Hauses bei (CNBC).",
+      "quelle": "Reuters",
+      "url": "https://nbcnewyork.com/news/local/nyc-council-speaker-challenges-amazons-5-delivery-warning-ahead-of-bill-vote/6584495/",
+      "zeit": "2026-12-17T01:53:28+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "US02079K3059",
       "name": "Alphabet",
-      "titel": "Google soll in einem FTC-Vergleich 1 Milliarde Dollar zahlen und Schulen den KI-Modus abwählen lassen",
-      "text": "Google zahlt laut einer Reuters-Exklusivmeldung vom 16.12. 1 Mrd. $ zur Beilegung eines FTC-Verfahrens und lässt Schulen den KI-Modus der Suche abwählen. Zugleich verklagen vier US-Bundesstaaten laut CNBC mehrere KI-Konzerne, darunter Alphabet, und fordern eine verpflichtende Sicherheitsaufsicht. Von der Reuters-Meldung liegt nur der Titel vor.",
-      "quelle": "Reuters",
-      "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "zeit": "2026-12-16T18:24:04+01:00",
+      "titel": "Wall Street Journal bestätigt 1-Milliarden-Dollar-Vergleich wegen KI für Kinder",
+      "text": "Google hat laut Wall Street Journal einem Rekordvergleich über 1 Mrd. $ wegen KI-Angeboten für Kinder zugestimmt. Damit ist die Reuters-Exklusivmeldung vom 16.12. von einer zweiten Quelle gedeckt. Eine Stellungnahme von Google oder der FTC ist nicht bekannt.",
+      "quelle": "Wall Street Journal",
+      "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c",
+      "zeit": "2026-12-16T23:28:00+01:00",
       "stimmung": "negativ"
     },
     {
-      "isin": "CH0042833547",
-      "name": "DocMorris",
-      "titel": "DocMorris nominiert eine neue Kandidatin für die Nachfolge von Oberhänsli",
-      "text": "DocMorris hat am 16.12. per EQS-Mitteilung Dr. Claudia Süssmuth Dyckerhoff nominiert. Finanz und Wirtschaft berichtet, sie solle nach dem Machtkampf bei der Online-Apotheke die Nachfolge von Oberhänsli antreten. Funktion, Zeitplan und Wahltermin sind aus den Titeln nicht ersichtlich.",
-      "quelle": "Finanz und Wirtschaft",
-      "url": "",
-      "zeit": "2026-12-16T07:00:13+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "BYD warnt vor höheren britischen Zöllen auf chinesische Elektroautos",
-      "text": "BYD hat laut Bloomberg am 16.12. vor den Folgen höherer britischer Zölle auf chinesische Elektroautos gewarnt. Die britische Regierung erwägt demnach zusätzliche Abgaben. Höhe, Zeitplan und mögliche Einbußen sind nicht bekannt.",
+      "isin": "US5951121038",
+      "name": "Micron",
+      "titel": "Micron steigt um 8 Prozent, heute Abend folgen die Quartalszahlen",
+      "text": "Die Micron-Aktie stieg am 16.12. laut Bloomberg um 8 % nach dem 8,5-Mrd.-$-Auftrag von Apple. MarketWatch erwartet starkes Wachstum, die Wall Street achte aber auf die Dauerhaftigkeit der Nachfrage. Die Zahlen kommen am 17.12. nach US-Börsenschluss.",
       "quelle": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs",
-      "zeit": "2026-12-16T10:47:40+01:00",
-      "stimmung": "negativ"
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/micron-jumps-on-8-5b-apple-deal-closing-bell-video",
+      "zeit": "2026-12-16T22:24:24+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "KI-Ausverkauf kehrt zurück, DAX fällt unter 25.000 Punkte",
-      "text": "Der DAX fiel am 16.12. laut Börsen-Zeitung zeitweise unter 25.000 Punkte, City A.M. schreibt von einem wieder aufflammenden KI-Ausverkauf. Gold gab um 2,7 % nach, Bitcoin um 2,9 % auf 42.975 $, Öl stieg um 3,7 %. Am 17.12. entscheiden EZB und Micron.",
-      "quelle": "City A.M.",
-      "url": "https://www.cityam.com/ftse-100-live-stocks-set-to-drop-as-ai-sell-off-reignites/",
-      "zeit": "2026-12-16T07:27:46+01:00",
-      "stimmung": "negativ"
+      "titel": "KI-Handel kehrt zurück, DAX wieder über 25.000 Punkten vor dem EZB-Entscheid",
+      "text": "Die Wall Street verbuchte am 16.12. ihren besten Tag seit fast drei Wochen (S&P 500 +1,1 %, Nasdaq +1,5 %). Der DAX steht am 17.12. mittags bei 25.115 Punkten (+1,2 %). Die EZB entscheidet um 14:15 Uhr; Pablo Hernández de Cos wurde zum künftigen EZB-Präsidenten ernannt.",
+      "quelle": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795",
+      "zeit": "2026-12-17T11:38:09+01:00",
+      "stimmung": "positiv"
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-16",
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "ereignis": "Marktstart Qin Plus EV (voraussichtlich)"
-    },
     {
       "datum": "2026-12-17",
       "isin": "US5951121038",
       "name": "Micron",
       "ereignis": "Quartalszahlen"
+    },
+    {
+      "datum": "2026-12-17",
+      "isin": "US0231351067",
+      "name": "Amazon",
+      "ereignis": "Abstimmung New Yorker Liefergesetz"
     },
     {
       "datum": "2026-12-19",

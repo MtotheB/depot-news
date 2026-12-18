@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-18",
-  "erstellt": "2026-12-18T12:19:11+01:00",
-  "zusammenfassung": "Block zahlt rund 1 Mrd. $ im US-Geldwäscheverfahren um Cash App und räumt laut FT kriminelles Fehlverhalten ein. Novo Nordisk erhält die US-Zulassung für die Abnehmspritze Glemway. Micron vervierfacht den Umsatz, die Aktie fällt nach einer Warnung zur Nachfrage. Die Bank of Japan hebt den Leitzins auf 1,5 %, heute ist großer Verfallstag.",
+  "erstellt": "2026-12-18T19:45:20+01:00",
+  "zusammenfassung": "Update 19:37 Uhr. Micron verliert im regulären Handel zweistellig, Reuters nennt einen schwachen Konsumentenmarkt und drohende Regeln für Rechenzentren. Block zahlt rund 1 Mrd. $ im US-Geldwäscheverfahren, Novo erhält die US-Zulassung für Glemway. Die US-Indizes steigen weiter, der DAX schließt bei 25.465 Punkten (+1,2 %).",
   "meldungen": [
     {
       "isin": "US8522341036",
@@ -27,18 +27,18 @@
     {
       "isin": "US5951121038",
       "name": "Micron",
-      "titel": "Micron vervierfacht den Umsatz, Aktie fällt nach Warnung zur Nachfrage",
-      "text": "Micron übertraf mit einem bereinigten Gewinn je Aktie von 39,93 $ die Erwartungen und mehr als vervierfachte den Umsatz (CNBC). Reuters zufolge warnt Micron jedoch vor Druck auf die Nachfrage; die Aktie fiel nachbörslich um 5 %.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "zeit": "2026-12-17T22:29:23+01:00",
-      "stimmung": "neutral"
+      "titel": "Micron vervierfacht den Umsatz, Aktie bricht trotzdem zweistellig ein",
+      "text": "Micron übertraf mit einem bereinigten Gewinn je Aktie von 39,93 $ die Erwartungen und mehr als vervierfachte den Umsatz (CNBC). Am 18.12. verlor die Aktie laut Handelsblatt zweistellig; Reuters nennt einen schwachen Konsumentenmarkt und drohende Regulierung von Rechenzentren.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-plus-micron-aktie-verliert-zweistellig/",
+      "zeit": "2026-12-18T18:24:35+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Bank of Japan hebt auf 1,5 Prozent, Techwerte nach Rekordtag unter Druck",
-      "text": "Die Bank of Japan hob den Leitzins auf 1,5 %, den höchsten Stand seit 1995 (Handelsblatt). Nach dem stärksten Tag seit Wochen an der Wall Street erwartet die FT fallende US-Techwerte. Der DAX steht mittags bei 25.298 Punkten (+0,5 %).",
+      "titel": "Bank of Japan hebt auf 1,5 Prozent, US-Börsen steigen weiter",
+      "text": "Die Bank of Japan hob den Leitzins auf 1,5 %, den höchsten Stand seit 1995 (Handelsblatt). Die US-Indizes legten am 18.12. weiter zu, nur Micron fiel deutlich. Der DAX schloss bei 25.465 Punkten (+1,2 %).",
       "quelle": "Handelsblatt",
       "url": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
       "zeit": "2026-12-18T09:12:28+01:00",

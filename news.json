@@ -1,48 +1,48 @@
 {
   "v": 1,
-  "datum": "2026-12-17",
-  "erstellt": "2026-12-17T22:45:29+01:00",
-  "zusammenfassung": "Update 22:37 Uhr. Micron übertrifft mit einem Rekordquartal und dem Ausblick die Erwartungen, die Aktie fällt nachbörslich dennoch um 5 %. New Yorks Stadtrat verabschiedet das Liefergesetz, das Amazon trifft. Der Nasdaq schließt mit +4,1 %, der S&P 500 mit +3,2 %; die EZB hatte auf 2,75 % erhöht.",
+  "datum": "2026-12-18",
+  "erstellt": "2026-12-18T12:19:11+01:00",
+  "zusammenfassung": "Block zahlt rund 1 Mrd. $ im US-Geldwäscheverfahren um Cash App und räumt laut FT kriminelles Fehlverhalten ein. Novo Nordisk erhält die US-Zulassung für die Abnehmspritze Glemway. Micron vervierfacht den Umsatz, die Aktie fällt nach einer Warnung zur Nachfrage. Die Bank of Japan hebt den Leitzins auf 1,5 %, heute ist großer Verfallstag.",
   "meldungen": [
+    {
+      "isin": "US8522341036",
+      "name": "Block",
+      "titel": "Block zahlt fast eine Milliarde Dollar im US-Geldwäscheverfahren",
+      "text": "Block, Betreiber von Cash App, zahlt laut FT fast 1 Mrd. $ (Reuters: 964 Mio. $), um eine US-Untersuchung wegen Geldwäsche beizulegen, und räumt kriminelles Fehlverhalten ein. Im November hatte Block netto rund 764 Mio. $ zurückgestellt.",
+      "quelle": "Financial Times",
+      "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c",
+      "zeit": "2026-12-17T22:08:37+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "DK0060534915",
+      "name": "Novo Nordisk",
+      "titel": "US-Zulassung für Novos Abnehmspritze Glemway",
+      "text": "Die FDA hat Novo Nordisks Glemway (CagriSema) zugelassen, das erste Mittel, das GLP-1 mit einem Amylin-Wirkstoff kombiniert (CNBC, Reuters). Preis und Markteinführung sind noch offen.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "zeit": "2026-12-18T00:15:12+01:00",
+      "stimmung": "positiv"
+    },
     {
       "isin": "US5951121038",
       "name": "Micron",
-      "titel": "Micron übertrifft die Erwartungen, Aktie fällt nachbörslich um 5 Prozent",
-      "text": "Micron meldete für das erste Geschäftsquartal einen bereinigten Gewinn je Aktie von 39,93 $ bei erwarteten rund 38,30 bis 38,44 $ und einen Umsatzausblick über den Erwartungen; die Aktie fiel nachbörslich dennoch um 5 % (Reuters, Benzinga). Zuvor hatte Micron 25 Mrd. $ für ein Packaging-Werk in New York angekündigt.",
-      "quelle": "Reuters",
-      "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542",
-      "zeit": "2026-12-17T22:25:00+01:00",
+      "titel": "Micron vervierfacht den Umsatz, Aktie fällt nach Warnung zur Nachfrage",
+      "text": "Micron übertraf mit einem bereinigten Gewinn je Aktie von 39,93 $ die Erwartungen und mehr als vervierfachte den Umsatz (CNBC). Reuters zufolge warnt Micron jedoch vor Druck auf die Nachfrage; die Aktie fiel nachbörslich um 5 %.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "zeit": "2026-12-17T22:29:23+01:00",
       "stimmung": "neutral"
-    },
-    {
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "titel": "New York verabschiedet Liefergesetz, das Amazons Modell trifft",
-      "text": "Der New Yorker Stadtrat hat am 17.12. das Sicherheitsgesetz zur Regulierung der Paketzustellung verabschiedet, das Zustellfirmen der letzten Meile lizenziert; Amazon hatte vor bis zu 5 $ Mehrkosten je Bestellung gewarnt. Am selben Tag hob ein US-Berufungsgericht ein Patenturteil über 525 Mio. $ gegen Amazon auf (Reuters).",
-      "quelle": "Reuters",
-      "url": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
-      "zeit": "2026-12-17T22:25:14+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US02079K3059",
-      "name": "Alphabet",
-      "titel": "Wall Street Journal bestätigt 1-Milliarden-Dollar-Vergleich wegen KI für Kinder",
-      "text": "Google hat laut Wall Street Journal einem Rekordvergleich über 1 Mrd. $ wegen KI-Angeboten für Kinder zugestimmt. Damit ist die Reuters-Exklusivmeldung vom 16.12. von einer zweiten Quelle gedeckt. Eine Stellungnahme von Google oder der FTC ist nicht bekannt.",
-      "quelle": "Wall Street Journal",
-      "url": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c",
-      "zeit": "2026-12-16T23:28:00+01:00",
-      "stimmung": "negativ"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "EZB erhöht auf 2,75 Prozent, Nasdaq schließt mit plus 4,1 Prozent",
-      "text": "Die EZB hat den Leitzins am 17.12. auf 2,75 % angehoben; die Bank of England ließ ihren Zins überraschend bei 4 %. An der Wall Street schloss der Nasdaq mit +4,1 %, der S&P 500 mit +3,2 %, angeführt von Chipwerten wie Nvidia. Der DAX schloss bei 25.176 Punkten (+1,4 %).",
+      "titel": "Bank of Japan hebt auf 1,5 Prozent, Techwerte nach Rekordtag unter Druck",
+      "text": "Die Bank of Japan hob den Leitzins auf 1,5 %, den höchsten Stand seit 1995 (Handelsblatt). Nach dem stärksten Tag seit Wochen an der Wall Street erwartet die FT fallende US-Techwerte. Der DAX steht mittags bei 25.298 Punkten (+0,5 %).",
       "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-leitzins-im-euro-raum-steigt-auf-275-prozent/100277855.html",
-      "zeit": "2026-12-17T14:29:02+01:00",
-      "stimmung": "positiv"
+      "url": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
+      "zeit": "2026-12-18T09:12:28+01:00",
+      "stimmung": "neutral"
     }
   ],
   "termine": [

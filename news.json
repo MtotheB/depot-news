@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-19",
-  "erstellt": "2026-12-19T12:18:46+01:00",
-  "zusammenfassung": "Wochenausgabe: Nach einem Ausverkauf bis Dienstag drehte der Markt am Donnerstag; der S&P 500 schaffte das erste Wochenplus im Dezember, der DAX schloss bei 25.465 Punkten. EZB und Bank of Japan erhöhten die Zinsen. Amazon holt sich den Drohnen-Rivalen Zipline als Zusteller, heute ist NIO Day in Wuhan.",
+  "erstellt": "2026-12-19T16:45:16+01:00",
+  "zusammenfassung": "Update 16:37 Uhr. NIO hat am NIO Day den neuen ET5 Touring vorgestellt; Auslieferungen sollen ab April 2027 folgen, der Preis ist erst aus einer Quelle bekannt. Davor: Nach einem Ausverkauf bis Dienstag drehte der Markt, der DAX gewann in der Woche 0,6 % auf 25.465 Punkte; Amazon holt sich Zipline als Drohnen-Zusteller.",
   "meldungen": [
     {
       "isin": "US0231351067",
@@ -35,12 +35,5 @@
       "stimmung": "negativ"
     }
   ],
-  "termine": [
-    {
-      "datum": "2026-12-19",
-      "isin": "US62914V1061",
-      "name": "NIO",
-      "ereignis": "NIO Day 2026"
-    }
-  ]
+  "termine": []
 }

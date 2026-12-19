@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-19",
-  "erstellt": "2026-12-19T16:45:16+01:00",
-  "zusammenfassung": "Update 16:37 Uhr. NIO hat am NIO Day den neuen ET5 Touring vorgestellt; Auslieferungen sollen ab April 2027 folgen, der Preis ist erst aus einer Quelle bekannt. Davor: Nach einem Ausverkauf bis Dienstag drehte der Markt, der DAX gewann in der Woche 0,6 % auf 25.465 Punkte; Amazon holt sich Zipline als Drohnen-Zusteller.",
+  "erstellt": "2026-12-19T19:45:38+01:00",
+  "zusammenfassung": "Update 19:37 Uhr. NIO hat am NIO Day den neuen ET5 Touring vorgestellt, das bestätigen NIO und CnEVPost; Auslieferungen sollen ab April 2027 folgen, der Preis ist weiter nur aus einer Quelle bekannt. Davor: Nach einem Ausverkauf bis Dienstag drehte der Markt, der DAX gewann in der Woche 0,6 % auf 25.465 Punkte; Amazon holt sich Zipline als Drohnen-Zusteller.",
   "meldungen": [
     {
       "isin": "US0231351067",
@@ -13,6 +13,16 @@
       "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
       "zeit": "2026-12-18T20:25:48+01:00",
       "stimmung": "neutral"
+    },
+    {
+      "isin": "US62914V1061",
+      "name": "NIO",
+      "titel": "NIO stellt den neuen ET5 Touring vor",
+      "text": "NIO hat am NIO Day 2026 in Wuhan den neuen ET5 Touring vorgestellt, bestätigt durch eine Mitteilung von NIO und CnEVPost. Auslieferungen sollen laut CnEVPost ab April 2027 beginnen; einen offiziellen Preis haben wir noch nicht bestätigt.",
+      "quelle": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/03/nio-new-et5-touring-begin-deliveries-april-2027-major-upgrades/",
+      "zeit": "2026-12-19T16:07:02+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "",

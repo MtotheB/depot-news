@@ -1,48 +1,38 @@
 {
   "v": 1,
-  "datum": "2026-12-18",
-  "erstellt": "2026-12-18T19:45:20+01:00",
-  "zusammenfassung": "Update 19:37 Uhr. Micron verliert im regulären Handel zweistellig, Reuters nennt einen schwachen Konsumentenmarkt und drohende Regeln für Rechenzentren. Block zahlt rund 1 Mrd. $ im US-Geldwäscheverfahren, Novo erhält die US-Zulassung für Glemway. Die US-Indizes steigen weiter, der DAX schließt bei 25.465 Punkten (+1,2 %).",
+  "datum": "2026-12-19",
+  "erstellt": "2026-12-19T12:18:46+01:00",
+  "zusammenfassung": "Wochenausgabe: Nach einem Ausverkauf bis Dienstag drehte der Markt am Donnerstag; der S&P 500 schaffte das erste Wochenplus im Dezember, der DAX schloss bei 25.465 Punkten. EZB und Bank of Japan erhöhten die Zinsen. Amazon holt sich den Drohnen-Rivalen Zipline als Zusteller, heute ist NIO Day in Wuhan.",
   "meldungen": [
     {
-      "isin": "US8522341036",
-      "name": "Block",
-      "titel": "Block zahlt fast eine Milliarde Dollar im US-Geldwäscheverfahren",
-      "text": "Block, Betreiber von Cash App, zahlt laut FT fast 1 Mrd. $ (Reuters: 964 Mio. $), um eine US-Untersuchung wegen Geldwäsche beizulegen, und räumt kriminelles Fehlverhalten ein. Im November hatte Block netto rund 764 Mio. $ zurückgestellt.",
-      "quelle": "Financial Times",
-      "url": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c",
-      "zeit": "2026-12-17T22:08:37+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "DK0060534915",
-      "name": "Novo Nordisk",
-      "titel": "US-Zulassung für Novos Abnehmspritze Glemway",
-      "text": "Die FDA hat Novo Nordisks Glemway (CagriSema) zugelassen, das erste Mittel, das GLP-1 mit einem Amylin-Wirkstoff kombiniert (CNBC, Reuters). Preis und Markteinführung sind noch offen.",
+      "isin": "US0231351067",
+      "name": "Amazon",
+      "titel": "Amazon lässt den Rivalen Zipline Pakete per Drohne zustellen",
+      "text": "Amazon hat laut CNBC einen Vertrag mit dem Drohnen-Lieferdienst Zipline geschlossen, der ab 2027 Lieferungen am selben Tag und Expresslieferungen in ausgewählten Gebieten übernehmen soll. Am Vortag hatte New York ein Gesetz verabschiedet, das Amazons Liefermodell trifft.",
       "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "zeit": "2026-12-18T00:15:12+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US5951121038",
-      "name": "Micron",
-      "titel": "Micron vervierfacht den Umsatz, Aktie bricht trotzdem zweistellig ein",
-      "text": "Micron übertraf mit einem bereinigten Gewinn je Aktie von 39,93 $ die Erwartungen und mehr als vervierfachte den Umsatz (CNBC). Am 18.12. verlor die Aktie laut Handelsblatt zweistellig; Reuters nennt einen schwachen Konsumentenmarkt und drohende Regulierung von Rechenzentren.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-plus-micron-aktie-verliert-zweistellig/",
-      "zeit": "2026-12-18T18:24:35+01:00",
-      "stimmung": "negativ"
+      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "zeit": "2026-12-18T20:25:48+01:00",
+      "stimmung": "neutral"
     },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Bank of Japan hebt auf 1,5 Prozent, US-Börsen steigen weiter",
-      "text": "Die Bank of Japan hob den Leitzins auf 1,5 %, den höchsten Stand seit 1995 (Handelsblatt). Die US-Indizes legten am 18.12. weiter zu, nur Micron fiel deutlich. Der DAX schloss bei 25.465 Punkten (+1,2 %).",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/geldpolitik/geldpolitik-bank-of-japan-hebt-leitzins-auf-hoechsten-stand-seit-1995/100278810.html",
-      "zeit": "2026-12-18T09:12:28+01:00",
-      "stimmung": "neutral"
+      "titel": "Vom Ausverkauf zur Erholung: erstes Wochenplus im Dezember",
+      "text": "Bis Dienstag hatte der S&P 500 fast seinen Jahresgewinn abgegeben, ab Donnerstag trieb die Chip-Rally die Indizes; der S&P 500 schloss am 18.12. bei 7.301 Punkten. EZB und Bank of Japan erhöhten die Zinsen. Der DAX gewann in der Woche 0,6 % auf 25.465 Punkte.",
+      "quelle": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-st",
+      "zeit": "2026-12-18T22:40:48+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "Vorwürfe zu Arbeitsbedingungen beim BYD-Werk in Ungarn",
+      "text": "Die FAZ berichtet über schwere Vorwürfe zu den Arbeitsbedingungen auf der Baustelle des BYD-Werks in Ungarn. Laut Nikkei Asia unterlag BYD zudem bei einem Nahverkehrsprojekt in Hongkong.",
+      "quelle": "FAZ",
+      "url": "",
+      "zeit": "2026-12-18T20:33:23+01:00",
+      "stimmung": "negativ"
     }
   ],
   "termine": [

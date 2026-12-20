@@ -1,47 +1,27 @@
 {
   "v": 1,
-  "datum": "2026-12-19",
-  "erstellt": "2026-12-19T19:45:38+01:00",
-  "zusammenfassung": "Update 19:37 Uhr. NIO hat am NIO Day den neuen ET5 Touring vorgestellt, das bestätigen NIO und CnEVPost; Auslieferungen sollen ab April 2027 folgen, der Preis ist weiter nur aus einer Quelle bekannt. Davor: Nach einem Ausverkauf bis Dienstag drehte der Markt, der DAX gewann in der Woche 0,6 % auf 25.465 Punkte; Amazon holt sich Zipline als Drohnen-Zusteller.",
+  "datum": "2026-12-20",
+  "erstellt": "2026-12-20T12:18:27+01:00",
+  "zusammenfassung": "Kompakte Sonntagsausgabe ohne neue Depotnachrichten. Bloomberg sieht 2026 als Jahr, in dem der KI-Handel Risse bekam, und bilanziert ein brutales Jahr für Kryptoaktien. In der Weihnachtswoche sind die US-Inflationsdaten am 23.12. der wichtigste Termin.",
   "meldungen": [
-    {
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "titel": "Amazon lässt den Rivalen Zipline Pakete per Drohne zustellen",
-      "text": "Amazon hat laut CNBC einen Vertrag mit dem Drohnen-Lieferdienst Zipline geschlossen, der ab 2027 Lieferungen am selben Tag und Expresslieferungen in ausgewählten Gebieten übernehmen soll. Am Vortag hatte New York ein Gesetz verabschiedet, das Amazons Liefermodell trifft.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-      "zeit": "2026-12-18T20:25:48+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "US62914V1061",
-      "name": "NIO",
-      "titel": "NIO stellt den neuen ET5 Touring vor",
-      "text": "NIO hat am NIO Day 2026 in Wuhan den neuen ET5 Touring vorgestellt, bestätigt durch eine Mitteilung von NIO und CnEVPost. Auslieferungen sollen laut CnEVPost ab April 2027 beginnen; einen offiziellen Preis haben wir noch nicht bestätigt.",
-      "quelle": "CnEVPost",
-      "url": "https://cnevpost.com/2026/12/03/nio-new-et5-touring-begin-deliveries-april-2027-major-upgrades/",
-      "zeit": "2026-12-19T16:07:02+01:00",
-      "stimmung": "positiv"
-    },
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Vom Ausverkauf zur Erholung: erstes Wochenplus im Dezember",
-      "text": "Bis Dienstag hatte der S&P 500 fast seinen Jahresgewinn abgegeben, ab Donnerstag trieb die Chip-Rally die Indizes; der S&P 500 schloss am 18.12. bei 7.301 Punkten. EZB und Bank of Japan erhöhten die Zinsen. Der DAX gewann in der Woche 0,6 % auf 25.465 Punkte.",
-      "quelle": "Benzinga",
-      "url": "https://www.benzinga.com/markets/market-summary/26/12/64322185/anthropic-2-trillion-nike-worst-year-this-week-on-wall-st",
-      "zeit": "2026-12-18T22:40:48+01:00",
-      "stimmung": "positiv"
+      "titel": "Pause oder Platzen: Die KI-Frage begleitet die Märkte in die Weihnachtswoche",
+      "text": "Bloomberg beschreibt 2026 als das Jahr, in dem der KI-Handel zumindest vorübergehend Risse bekam; offen sei, ob es eine Atempause oder ein Platzen ist. MarketWatch sieht in den Kreditaufschlägen ein Zeichen, dass der Ausverkauf weitergehen könnte. Am 23.12. folgen US-Inflationsdaten.",
+      "quelle": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+      "zeit": "2026-12-19T15:00:00+01:00",
+      "stimmung": "neutral"
     },
     {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "Vorwürfe zu Arbeitsbedingungen beim BYD-Werk in Ungarn",
-      "text": "Die FAZ berichtet über schwere Vorwürfe zu den Arbeitsbedingungen auf der Baustelle des BYD-Werks in Ungarn. Laut Nikkei Asia unterlag BYD zudem bei einem Nahverkehrsprojekt in Hongkong.",
-      "quelle": "FAZ",
-      "url": "",
-      "zeit": "2026-12-18T20:33:23+01:00",
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Kryptoaktien beenden ein brutales Jahr",
+      "text": "Laut Bloomberg sanken Kryptoaktien Anfang Dezember auf den tiefsten Stand seit Jahren, belastet von Hacks, KI-Sorgen und Politik; Bitcoin gab alle Gewinne seit der US-Wahl 2024 ab.",
+      "quelle": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+      "zeit": "2026-12-19T16:00:00+01:00",
       "stimmung": "negativ"
     }
   ],

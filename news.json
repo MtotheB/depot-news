@@ -1,14 +1,24 @@
 {
   "v": 1,
   "datum": "2026-12-21",
-  "erstellt": "2026-12-21T12:19:20+01:00",
-  "zusammenfassung": "Ruhiger Wochenstart ohne neue bestätigte Unternehmensnachrichten zu den Direktwerten. Der DAX steigt um 1 % auf 25.717 Punkte, Asien folgt der Wall Street, die US-Futures legen zu. Am 23.12. folgen US-Inflationsdaten. Coinbase-Chef Armstrong erklärt die Phase spekulativer Kryptotoken für beendet.",
+  "erstellt": "2026-12-21T16:45:22+01:00",
+  "zusammenfassung": "Update 16:37 Uhr. Amazon öffnet seinen Shop erstmals für fremde KI-Einkaufsagenten und schließt ein weiteres Kernkraftprojekt mit X-Energy und Vistra. Der DAX steigt um 1,1 %, die Wall Street startet mit Gewinnen. Am 23.12. folgen US-Inflationsdaten.",
   "meldungen": [
+    {
+      "isin": "US0231351067",
+      "name": "Amazon",
+      "titel": "Amazon gibt seine Sperre gegen fremde KI-Agenten auf",
+      "text": "Amazon hat laut CNBC eine Vereinbarung mit Instinct über KI-gestütztes Einkaufen geschlossen und beendet damit sein Verbot externer KI-Agenten. Zudem meldeten Bloomberg und Barron's ein neues Kernkraftprojekt mit X-Energy und Vistra.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "zeit": "2026-12-21T16:05:13+01:00",
+      "stimmung": "positiv"
+    },
     {
       "isin": "",
       "name": "Markt",
       "titel": "Jahresendrally bekommt Rückenwind, Inflationsdaten stehen aus",
-      "text": "Der DAX steht am 21.12. mittags bei 25.717 Punkten (+1,0 %). Asiens Börsen folgten laut Handelsblatt der Wall Street, die US-Futures legen wegen Chipwerten zu. Am 23.12. stehen US-Inflationsdaten an, die laut Handelsblatt Zinssorgen neu anfachen könnten.",
+      "text": "Der DAX steht am 21.12. nachmittags bei 25.743 Punkten (+1,1 %), die Wall Street startete mit Gewinnen. Am 23.12. stehen US-Inflationsdaten an, die laut Handelsblatt Zinssorgen neu anfachen könnten.",
       "quelle": "Handelsblatt",
       "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-anleger-werden-optimistischer-aber-die-verunsicherung-bleibt/100277905.html",
       "zeit": "2026-12-21T11:29:37+01:00",

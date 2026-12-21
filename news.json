@@ -1,28 +1,28 @@
 {
   "v": 1,
-  "datum": "2026-12-20",
-  "erstellt": "2026-12-20T12:18:27+01:00",
-  "zusammenfassung": "Kompakte Sonntagsausgabe ohne neue Depotnachrichten. Bloomberg sieht 2026 als Jahr, in dem der KI-Handel Risse bekam, und bilanziert ein brutales Jahr für Kryptoaktien. In der Weihnachtswoche sind die US-Inflationsdaten am 23.12. der wichtigste Termin.",
+  "datum": "2026-12-21",
+  "erstellt": "2026-12-21T12:19:20+01:00",
+  "zusammenfassung": "Ruhiger Wochenstart ohne neue bestätigte Unternehmensnachrichten zu den Direktwerten. Der DAX steigt um 1 % auf 25.717 Punkte, Asien folgt der Wall Street, die US-Futures legen zu. Am 23.12. folgen US-Inflationsdaten. Coinbase-Chef Armstrong erklärt die Phase spekulativer Kryptotoken für beendet.",
   "meldungen": [
     {
       "isin": "",
       "name": "Markt",
-      "titel": "Pause oder Platzen: Die KI-Frage begleitet die Märkte in die Weihnachtswoche",
-      "text": "Bloomberg beschreibt 2026 als das Jahr, in dem der KI-Handel zumindest vorübergehend Risse bekam; offen sei, ob es eine Atempause oder ein Platzen ist. MarketWatch sieht in den Kreditaufschlägen ein Zeichen, dass der Ausverkauf weitergehen könnte. Am 23.12. folgen US-Inflationsdaten.",
-      "quelle": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
-      "zeit": "2026-12-19T15:00:00+01:00",
-      "stimmung": "neutral"
+      "titel": "Jahresendrally bekommt Rückenwind, Inflationsdaten stehen aus",
+      "text": "Der DAX steht am 21.12. mittags bei 25.717 Punkten (+1,0 %). Asiens Börsen folgten laut Handelsblatt der Wall Street, die US-Futures legen wegen Chipwerten zu. Am 23.12. stehen US-Inflationsdaten an, die laut Handelsblatt Zinssorgen neu anfachen könnten.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/dax-anleger-werden-optimistischer-aber-die-verunsicherung-bleibt/100277905.html",
+      "zeit": "2026-12-21T11:29:37+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "US19260Q1076",
       "name": "Coinbase",
-      "titel": "Kryptoaktien beenden ein brutales Jahr",
-      "text": "Laut Bloomberg sanken Kryptoaktien Anfang Dezember auf den tiefsten Stand seit Jahren, belastet von Hacks, KI-Sorgen und Politik; Bitcoin gab alle Gewinne seit der US-Wahl 2024 ab.",
-      "quelle": "Bloomberg",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-      "zeit": "2026-12-19T16:00:00+01:00",
-      "stimmung": "negativ"
+      "titel": "Armstrong: Die Phase spekulativer Token ist vorbei",
+      "text": "Coinbase-Chef Brian Armstrong nannte die meisten Kryptotoken laut Decrypt Lärm und Spekulation. Funktionieren würden Bitcoin, Stablecoins, tokenisierte Aktien, DeFi-Kredite und KI.",
+      "quelle": "Decrypt",
+      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+      "zeit": "2026-12-21T11:37:09+01:00",
+      "stimmung": "neutral"
     }
   ],
   "termine": []

@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-22",
-  "erstellt": "2026-12-22T12:19:30+01:00",
-  "zusammenfassung": "Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten ihren Rückzug an, UniCredits Antrag auf Vertrauensentzug entfällt. Der US-Kongress verabschiedet den MATCH Act mit schärferen Chip-Exportkontrollen, ASML warnt vor den Folgen. Der DAX steigt trotzdem über 26.000 Punkte; am 23.12. folgen US-Inflationsdaten.",
+  "erstellt": "2026-12-22T16:45:09+01:00",
+  "zusammenfassung": "Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten ihren Rückzug an, UniCredits Antrag auf Vertrauensentzug entfällt. Der US-Kongress verabschiedet den MATCH Act mit schärferen Chip-Exportkontrollen; ASML warnt vor den Folgen, die EU-Kommission hält sich Gegenschritte offen. Der DAX hält sich über 26.000 Punkten, die Nasdaq gibt nach; am 23.12. folgen US-Inflationsdaten.",
   "meldungen": [
     {
       "isin": "DE000CBK1001",
@@ -17,8 +17,8 @@
     {
       "isin": "NL0010273215",
       "name": "ASML",
-      "titel": "US-Kongress beschließt schärfere Exportkontrollen, ASML warnt",
-      "text": "Der MATCH Act soll China von KI-Chips und von Maschinen zu ihrer Herstellung abschneiden. ASML warnt laut CNBC, das Gesetz könne die Wartung seiner Anlagen in China einschränken, hält laut Reuters aber an seinen Ausbauplänen fest. Eine Unterschrift von Präsident Trump ist noch nicht bekannt.",
+      "titel": "MATCH Act: ASML warnt, EU hält sich Gegenschritte offen",
+      "text": "Der vom US-Kongress beschlossene MATCH Act soll China von KI-Chips und von Maschinen zu ihrer Herstellung abschneiden. ASML warnt laut CNBC vor Einschränkungen bei der Wartung in China, hält laut Reuters aber an seinen Ausbauplänen fest. Die EU-Kommission erklärte sich am 22.12. laut Reuters bereit, auf das Gesetz zu reagieren. Eine Unterschrift von Präsident Trump ist noch nicht bekannt.",
       "quelle": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
       "zeit": "2026-12-22T12:09:38+01:00",
@@ -27,11 +27,11 @@
     {
       "isin": "",
       "name": "Markt (Chipwerte und Weihnachtsrally)",
-      "titel": "DAX über 26.000 Punkten, Chipwerte geben weltweit nach",
-      "text": "Der DAX steht am 22.12. mittags bei 26.007 Punkten (+0,9 %). In Asien und vor US-Börsenbeginn fallen Chipwerte nach dem Beschluss des US-Kongresses, China kündigt Gegenmaßnahmen an. Am 23.12. folgen US-Inflationsdaten.",
-      "quelle": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024",
-      "zeit": "2026-12-22T11:57:00+01:00",
+      "titel": "DAX über 26.000 Punkten, Chipwerte drücken die Nasdaq",
+      "text": "Der DAX steht am 22.12. nachmittags bei 26.037 Punkten (+1,0 %). Der Nasdaq Composite verliert im frühen Handel 1,2 %, belastet von Chipwerten nach dem Beschluss des US-Kongresses. China hat Gegenmaßnahmen angekündigt. Am 23.12. folgen US-Inflationsdaten.",
+      "quelle": "Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926",
+      "zeit": "2026-12-22T15:58:00+01:00",
       "stimmung": "neutral"
     },
     {
@@ -53,6 +53,16 @@
       "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/autoindustrie-byd-und-tesla-legen-deutlich-zu-vw-verliert-marktanteile/100279641.html",
       "zeit": "2026-12-22T09:18:24+01:00",
       "stimmung": "positiv"
+    },
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Bündnis gegen Quantenrisiken für Ethereum",
+      "text": "Bitmine hat am 22.12. ein Bündnis angekündigt, das Ethereum-Verwahrer gegen Angriffe durch Quantencomputer absichern soll. Neben Coinbase sind unter anderem BNY, BitGo und Kraken dabei.",
+      "quelle": "EQS News",
+      "url": "",
+      "zeit": "2026-12-22T14:35:00+01:00",
+      "stimmung": "neutral"
     }
   ],
   "termine": []

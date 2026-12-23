@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-23",
-  "erstellt": "2026-12-23T12:19:45+01:00",
-  "zusammenfassung": "Präsident Trump lässt offen, ob er den MATCH Act unterschreibt, während China Exportverbote für Seltene Erden prüft; für ASML ist die Lage damit wieder offen. Eine US-Richterin stoppt vorläufig ein New Yorker Gesetz zu Kontosperren von Lieferfahrern bei Amazon. BYD gewinnt in Rotterdam gegen Jaguar Land Rover, das EU-Verkaufsverbot für den Ti7 bleibt aber bestehen. Der DAX steigt am 23.12. wieder über 26.000 Punkte.",
+  "erstellt": "2026-12-23T16:45:31+01:00",
+  "zusammenfassung": "Präsident Trump lässt offen, ob er den MATCH Act unterschreibt, während China Exportverbote für Seltene Erden prüft; für ASML ist die Lage damit wieder offen. Eine US-Richterin stoppt vorläufig ein New Yorker Gesetz zu Kontosperren von Lieferfahrern bei Amazon. BYD gewinnt in Rotterdam gegen Jaguar Land Rover, das EU-Verkaufsverbot für den Ti7 bleibt aber bestehen. Die US-Kerninflation steigt im November auf 3,4 %, den höchsten Stand seit drei Jahren.",
   "meldungen": [
     {
       "isin": "NL0010273215",
@@ -56,13 +56,13 @@
     },
     {
       "isin": "",
-      "name": "Markt (Weihnachtsrally)",
-      "titel": "DAX wieder über 26.000 Punkten, US-Inflationsdaten stehen an",
-      "text": "Der DAX steigt am 23.12. laut Handelsblatt über 26.000 Punkte, Europas Aktien legen den fünften Tag in Folge zu. Der Nasdaq Composite hatte am 22.12. 1,1 % verloren. Heute folgen in den USA die Inflationsdaten mit dem PCE-Index.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html",
-      "zeit": "2026-12-23T11:30:00+01:00",
-      "stimmung": "positiv"
+      "name": "Markt (US-Inflation)",
+      "titel": "US-Kerninflation steigt auf 3,4 %",
+      "text": "Der PCE-Index lag im November 3,8 % über dem Vorjahr, die Kernrate stieg auf 3,4 % und damit auf den höchsten Stand seit November 2023. Dollar und Anleiherenditen legten zu, Gold gab nach. Eine weitere Zinserhöhung der Fed im Januar bleibt wahrscheinlich.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "zeit": "2026-12-23T16:16:00+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "US62914V1061",
@@ -90,7 +90,7 @@
       "datum": "2026-12-23",
       "isin": "",
       "name": "USA",
-      "ereignis": "Inflationsdaten mit PCE-Index"
+      "ereignis": "PCE-Inflation November: 3,8 %, Kernrate 3,4 %"
     },
     {
       "datum": "2026-12-24",

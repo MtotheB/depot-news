@@ -1,17 +1,17 @@
 {
   "v": 1,
   "datum": "2026-12-23",
-  "erstellt": "2026-12-23T19:45:16+01:00",
-  "zusammenfassung": "Präsident Trump lässt offen, ob er den MATCH Act unterschreibt, während China Exportverbote für Seltene Erden prüft; für ASML ist die Lage damit wieder offen. Eine US-Richterin stoppt vorläufig ein New Yorker Gesetz zu Kontosperren von Lieferfahrern bei Amazon. BYD gewinnt in Rotterdam gegen Jaguar Land Rover, das EU-Verkaufsverbot für den Ti7 bleibt aber bestehen. Die US-Kerninflation steigt im November auf 3,4 %, den höchsten Stand seit drei Jahren.",
+  "erstellt": "2026-12-23T22:45:46+01:00",
+  "zusammenfassung": "Die USA und China verlängern ihren Handelsfrieden bis zum 10.07.2027. Ob Präsident Trump den MATCH Act unterschreibt, bleibt offen; ASML wirbt in Washington um Änderungen. Der DAX schließt bei 26.306 Punkten, der Dow Jones über 50.000, obwohl die US-Kerninflation auf 3,4 % steigt.",
   "meldungen": [
     {
       "isin": "NL0010273215",
       "name": "ASML",
-      "titel": "Trump zweifelt am MATCH Act, China prüft Verbot bei Seltenen Erden",
-      "text": "Präsident Trump hat am 22.12. offen gelassen, ob er das Gesetz für schärfere Chip-Exportkontrollen unterschreibt, und warnt vor einem großen Handelskrieg. China prüft laut Reuters breitere Exportkontrollen für Seltene Erden bis hin zu einem Verbot. Entschieden ist auf beiden Seiten noch nichts.",
+      "titel": "Handelsfrieden verlängert, MATCH Act weiter offen",
+      "text": "Die USA und China haben ihren Handelsfrieden bis zum 10.07.2027 verlängert. Präsident Trump lässt offen, ob er das Gesetz für schärfere Chip-Exportkontrollen unterschreibt. China prüft laut Reuters ein Exportverbot für Seltene Erden, ASML will in Washington um Änderungen bei der Wartung in China werben.",
       "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "zeit": "2026-12-22T23:38:00+01:00",
+      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "zeit": "2026-12-23T22:27:38+01:00",
       "stimmung": "neutral"
     },
     {
@@ -91,6 +91,16 @@
       "text": "Die BaFin wirft Redcare Pharmacy vor, vorläufige Zahlen zum zweiten Quartal 2023 nicht als Ad-hoc-Meldung veröffentlicht zu haben. Die Geldbuße wurde am 23.12. bekannt gegeben.",
       "quelle": "finanznachrichten.de",
       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70454769-bafin-setzt-geldbusse-gegen-redcare-pharmacy-fest-015.htm",
+      "zeit": "2026-12-23T00:00:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "US02079K3059",
+      "name": "Alphabet",
+      "titel": "Kalifornische Aufsicht schlägt Strafe gegen Waymo vor",
+      "text": "Mitarbeiter der Aufsicht CPUC schlagen 2,5 Mio. $ Strafe vor, weil Minderjährige allein in Robotaxis mitfuhren. Waymo bestreitet die Vorwürfe und will eine Anhörung. Verhängt ist die Strafe noch nicht.",
+      "quelle": "Quartz",
+      "url": "https://qz.com/waymo-california-proposed-fine-minors-robotaxi-122326",
       "zeit": "2026-12-23T00:00:00+01:00",
       "stimmung": "negativ"
     }

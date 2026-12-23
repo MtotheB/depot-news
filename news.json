@@ -1,69 +1,102 @@
 {
   "v": 1,
-  "datum": "2026-12-22",
-  "erstellt": "2026-12-22T16:45:09+01:00",
-  "zusammenfassung": "Commerzbank-Chefin Orlopp und drei weitere Vorstände bieten ihren Rückzug an, UniCredits Antrag auf Vertrauensentzug entfällt. Der US-Kongress verabschiedet den MATCH Act mit schärferen Chip-Exportkontrollen; ASML warnt vor den Folgen, die EU-Kommission hält sich Gegenschritte offen. Der DAX hält sich über 26.000 Punkten, die Nasdaq gibt nach; am 23.12. folgen US-Inflationsdaten.",
+  "datum": "2026-12-23",
+  "erstellt": "2026-12-23T12:19:45+01:00",
+  "zusammenfassung": "Präsident Trump lässt offen, ob er den MATCH Act unterschreibt, während China Exportverbote für Seltene Erden prüft; für ASML ist die Lage damit wieder offen. Eine US-Richterin stoppt vorläufig ein New Yorker Gesetz zu Kontosperren von Lieferfahrern bei Amazon. BYD gewinnt in Rotterdam gegen Jaguar Land Rover, das EU-Verkaufsverbot für den Ti7 bleibt aber bestehen. Der DAX steigt am 23.12. wieder über 26.000 Punkte.",
   "meldungen": [
-    {
-      "isin": "DE000CBK1001",
-      "name": "Commerzbank",
-      "titel": "Vier Vorstände bieten UniCredit ihren Abgang an",
-      "text": "Commerzbank-Chefin Bettina Orlopp und drei weitere Vorstandsmitglieder haben am 21.12. verbindlich angeboten, ihre Verträge aufzuheben. Damit entfällt der Antrag von UniCredit, ihnen auf der Hauptversammlung am 04.02.2027 das Vertrauen zu entziehen. Zeitpunkt und Bedingungen des Ausscheidens sind nicht bekannt.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-vorstandschefin-orlopp-und-drei-vorstaende-kuendigen-rueckzug-an/100279578.html",
-      "zeit": "2026-12-21T23:20:42+01:00",
-      "stimmung": "neutral"
-    },
     {
       "isin": "NL0010273215",
       "name": "ASML",
-      "titel": "MATCH Act: ASML warnt, EU hält sich Gegenschritte offen",
-      "text": "Der vom US-Kongress beschlossene MATCH Act soll China von KI-Chips und von Maschinen zu ihrer Herstellung abschneiden. ASML warnt laut CNBC vor Einschränkungen bei der Wartung in China, hält laut Reuters aber an seinen Ausbauplänen fest. Die EU-Kommission erklärte sich am 22.12. laut Reuters bereit, auf das Gesetz zu reagieren. Eine Unterschrift von Präsident Trump ist noch nicht bekannt.",
+      "titel": "Trump zweifelt am MATCH Act, China prüft Verbot bei Seltenen Erden",
+      "text": "Präsident Trump hat am 22.12. offen gelassen, ob er das Gesetz für schärfere Chip-Exportkontrollen unterschreibt, und warnt vor einem großen Handelskrieg. China prüft laut Reuters breitere Exportkontrollen für Seltene Erden bis hin zu einem Verbot. Entschieden ist auf beiden Seiten noch nichts.",
       "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "zeit": "2026-12-22T12:09:38+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "",
-      "name": "Markt (Chipwerte und Weihnachtsrally)",
-      "titel": "DAX über 26.000 Punkten, Chipwerte drücken die Nasdaq",
-      "text": "Der DAX steht am 22.12. nachmittags bei 26.037 Punkten (+1,0 %). Der Nasdaq Composite verliert im frühen Handel 1,2 %, belastet von Chipwerten nach dem Beschluss des US-Kongresses. China hat Gegenmaßnahmen angekündigt. Am 23.12. folgen US-Inflationsdaten.",
-      "quelle": "Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926",
-      "zeit": "2026-12-22T15:58:00+01:00",
+      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "zeit": "2026-12-22T23:38:00+01:00",
       "stimmung": "neutral"
     },
     {
       "isin": "US0231351067",
       "name": "Amazon",
-      "titel": "US-Arbeitsbehörde wirft Amazon Behinderung von Gewerkschaften vor",
-      "text": "Eine Beschwerde der NLRB wirft Amazon laut Reuters und FreightWaves vor, die Organisation von Lieferfahrern im Raum Chicago rechtswidrig behindert zu haben. Zudem sichert sich Amazon laut finanzen.net für 20 Jahre Atomstrom von Vistra.",
+      "titel": "US-Richterin stoppt New Yorker Regeln zu Kontosperren von Kurieren",
+      "text": "New York darf das Local Law 34 vorläufig nicht gegen Amazon, Uber und Instacart durchsetzen. Die Richterin sieht wahrscheinlich einen Verstoß gegen den Schutz bestehender Verträge. Der am 17.12. beschlossene Delivery Protection Act ist davon nicht betroffen.",
       "quelle": "Reuters",
-      "url": "",
-      "zeit": "2026-12-21T22:18:36+01:00",
-      "stimmung": "negativ"
+      "url": "https://finance.yahoo.com/news/us-judge-blocks-york-city-223516546.html",
+      "zeit": "2026-12-22T23:42:00+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "CNE100000296",
       "name": "BYD",
-      "titel": "BYD wächst in Europa deutlich",
-      "text": "BYD und Tesla legen bei den Neuzulassungen in Europa laut Handelsblatt deutlich zu, Volkswagen verliert Marktanteile. In Australien will BYD den Geländewagen Ti7 trotz der Klage von Jaguar Land Rover im Februar einführen.",
+      "titel": "Gericht in Rotterdam weist Klage von Jaguar Land Rover ab",
+      "text": "Das Gericht sieht nach vorläufiger Einschätzung keine Verletzung des Urheberrechts durch den Geländewagen Ti7. Das EU-Verkaufsverbot aus Den Haag vom 20.11. auf Grundlage von Designrechten gilt aber weiter.",
+      "quelle": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7/",
+      "zeit": "2026-12-23T11:20:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "DE000ENER6Y0",
+      "name": "Siemens Energy",
+      "titel": "Omterra will die Industriesparte TI nur als Ganzes verkaufen",
+      "text": "Konzernchef Christian Bruch will eine Zerschlagung der Sparte mit rund 17.000 Beschäftigten vermeiden. Gespräche mit Interessenten sollen Anfang 2027 beginnen. Käufer sollen Arbeitsplätze und Standorte für eine Übergangszeit garantieren.",
       "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/autoindustrie-byd-und-tesla-legen-deutlich-zu-vw-verliert-marktanteile/100279641.html",
-      "zeit": "2026-12-22T09:18:24+01:00",
+      "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-der-industriesparte-ti-vermeiden/100273440.html",
+      "zeit": "2026-12-23T04:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "",
+      "name": "Bitcoin",
+      "titel": "Kurssprung nach Untersuchung zum Quantenschutz",
+      "text": "Bitcoin stieg zeitweise über 49.000 $, nachdem Anthropic eine Untersuchung zu einem geplanten Schutz gegen Quantencomputer veröffentlicht hatte. Die Untersuchung bestätigt laut CoinDesk die Mathematik, nennt aber zwei größere Schwächen des Entwurfs. Am 23.12. gab der Kurs einen Teil der Gewinne ab.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+      "zeit": "2026-12-23T01:08:00+01:00",
       "stimmung": "positiv"
     },
     {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Bündnis gegen Quantenrisiken für Ethereum",
-      "text": "Bitmine hat am 22.12. ein Bündnis angekündigt, das Ethereum-Verwahrer gegen Angriffe durch Quantencomputer absichern soll. Neben Coinbase sind unter anderem BNY, BitGo und Kraken dabei.",
-      "quelle": "EQS News",
-      "url": "",
-      "zeit": "2026-12-22T14:35:00+01:00",
-      "stimmung": "neutral"
+      "isin": "",
+      "name": "Markt (Weihnachtsrally)",
+      "titel": "DAX wieder über 26.000 Punkten, US-Inflationsdaten stehen an",
+      "text": "Der DAX steigt am 23.12. laut Handelsblatt über 26.000 Punkte, Europas Aktien legen den fünften Tag in Folge zu. Der Nasdaq Composite hatte am 22.12. 1,1 % verloren. Heute folgen in den USA die Inflationsdaten mit dem PCE-Index.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-setzt-gewinnserie-fort-und-steigt-ueber-26.000-punkte/100279912.html",
+      "zeit": "2026-12-23T11:30:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "US62914V1061",
+      "name": "NIO",
+      "titel": "Vereinbarung mit CATL über große Rundzellen bestätigt",
+      "text": "NIO und CATL wollen große Rundzellen gemeinsam entwickeln und in Serie liefern. Ab 2028 sollen sie die bisherigen Zellen ersetzen. Mengen und erstes Modell sind nicht genannt.",
+      "quelle": "electrive",
+      "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/",
+      "zeit": "2026-12-23T11:04:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "US67066G1040",
+      "name": "Nvidia",
+      "titel": "S&P senkt die Bonitätsnote auf AA-",
+      "text": "S&P begründet die Herabstufung mit Mängeln bei Führung und Kontrolle sowie möglichen Verstößen gegen Exportregeln. Der Ausblick ist negativ. Die Aktie fiel am 22.12. um 4,6 %.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "zeit": "2026-12-22T00:00:00+01:00",
+      "stimmung": "negativ"
     }
   ],
-  "termine": []
+  "termine": [
+    {
+      "datum": "2026-12-23",
+      "isin": "",
+      "name": "USA",
+      "ereignis": "Inflationsdaten mit PCE-Index"
+    },
+    {
+      "datum": "2026-12-24",
+      "isin": "",
+      "name": "Börse",
+      "ereignis": "Xetra geschlossen"
+    }
+  ]
 }

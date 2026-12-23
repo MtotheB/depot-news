@@ -1,7 +1,7 @@
 {
   "v": 1,
   "datum": "2026-12-23",
-  "erstellt": "2026-12-23T16:45:31+01:00",
+  "erstellt": "2026-12-23T19:45:16+01:00",
   "zusammenfassung": "Präsident Trump lässt offen, ob er den MATCH Act unterschreibt, während China Exportverbote für Seltene Erden prüft; für ASML ist die Lage damit wieder offen. Eine US-Richterin stoppt vorläufig ein New Yorker Gesetz zu Kontosperren von Lieferfahrern bei Amazon. BYD gewinnt in Rotterdam gegen Jaguar Land Rover, das EU-Verkaufsverbot für den Ti7 bleibt aber bestehen. Die US-Kerninflation steigt im November auf 3,4 %, den höchsten Stand seit drei Jahren.",
   "meldungen": [
     {
@@ -27,12 +27,12 @@
     {
       "isin": "CNE100000296",
       "name": "BYD",
-      "titel": "Gericht in Rotterdam weist Klage von Jaguar Land Rover ab",
-      "text": "Das Gericht sieht nach vorläufiger Einschätzung keine Verletzung des Urheberrechts durch den Geländewagen Ti7. Das EU-Verkaufsverbot aus Den Haag vom 20.11. auf Grundlage von Designrechten gilt aber weiter.",
+      "titel": "Sieg vor Gericht in Rotterdam, Stillstand im Werk Szeged",
+      "text": "Das Gericht sieht nach vorläufiger Einschätzung keine Verletzung des Urheberrechts durch den Geländewagen Ti7. Das EU-Verkaufsverbot aus Den Haag vom 20.11. auf Grundlage von Designrechten gilt aber weiter. Im künftigen Werk im ungarischen Szeged steht die Produktion laut Gewerkschaft bis zum 11.01.2027 still, weil die Heizung fehlt; BYD hat das nicht bestätigt.",
       "quelle": "CnEVPost",
       "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7/",
       "zeit": "2026-12-23T11:20:00+01:00",
-      "stimmung": "neutral"
+      "stimmung": "negativ"
     },
     {
       "isin": "DE000ENER6Y0",
@@ -58,7 +58,7 @@
       "isin": "",
       "name": "Markt (US-Inflation)",
       "titel": "US-Kerninflation steigt auf 3,4 %",
-      "text": "Der PCE-Index lag im November 3,8 % über dem Vorjahr, die Kernrate stieg auf 3,4 % und damit auf den höchsten Stand seit November 2023. Dollar und Anleiherenditen legten zu, Gold gab nach. Eine weitere Zinserhöhung der Fed im Januar bleibt wahrscheinlich.",
+      "text": "Der PCE-Index lag im November 3,8 % über dem Vorjahr, die Kernrate stieg auf 3,4 % und damit auf den höchsten Stand seit November 2023. Dollar und Anleiherenditen legten zu, Gold gab nach. Eine weitere Zinserhöhung der Fed im Januar bleibt wahrscheinlich. Der DAX schloss am 23.12. dennoch 1,4 % höher bei 26.306 Punkten.",
       "quelle": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
       "zeit": "2026-12-23T16:16:00+01:00",
@@ -82,6 +82,16 @@
       "quelle": "CNBC",
       "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
       "zeit": "2026-12-22T00:00:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "NL0012044747",
+      "name": "Redcare Pharmacy",
+      "titel": "BaFin verhängt Geldbuße von 140.000 €",
+      "text": "Die BaFin wirft Redcare Pharmacy vor, vorläufige Zahlen zum zweiten Quartal 2023 nicht als Ad-hoc-Meldung veröffentlicht zu haben. Die Geldbuße wurde am 23.12. bekannt gegeben.",
+      "quelle": "finanznachrichten.de",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70454769-bafin-setzt-geldbusse-gegen-redcare-pharmacy-fest-015.htm",
+      "zeit": "2026-12-23T00:00:00+01:00",
       "stimmung": "negativ"
     }
   ],

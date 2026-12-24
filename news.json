@@ -1,122 +1,72 @@
 {
   "v": 1,
-  "datum": "2026-12-23",
-  "erstellt": "2026-12-23T22:45:46+01:00",
-  "zusammenfassung": "Die USA und China verlängern ihren Handelsfrieden bis zum 10.07.2027. Ob Präsident Trump den MATCH Act unterschreibt, bleibt offen; ASML wirbt in Washington um Änderungen. Der DAX schließt bei 26.306 Punkten, der Dow Jones über 50.000, obwohl die US-Kerninflation auf 3,4 % steigt.",
+  "datum": "2026-12-24",
+  "erstellt": "2026-12-24T12:19:53+01:00",
+  "zusammenfassung": "Ungarns Regierung untersucht das BYD-Werk in Szeged, weil dort Autos ohne Genehmigung gebaut worden sein sollen. Präsident Trump muss nach mehreren Berichten bis zum 01.01.2027 über das Gesetz zu Chip-Exporten entscheiden, Anleger hoffen auf ein Veto. Die Familie Arnault bietet 426 € je Aktie für die restlichen Anteile an Christian Dior SE, der Holding über LVMH.",
   "meldungen": [
-    {
-      "isin": "NL0010273215",
-      "name": "ASML",
-      "titel": "Handelsfrieden verlängert, MATCH Act weiter offen",
-      "text": "Die USA und China haben ihren Handelsfrieden bis zum 10.07.2027 verlängert. Präsident Trump lässt offen, ob er das Gesetz für schärfere Chip-Exportkontrollen unterschreibt. China prüft laut Reuters ein Exportverbot für Seltene Erden, ASML will in Washington um Änderungen bei der Wartung in China werben.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-      "zeit": "2026-12-23T22:27:38+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "titel": "US-Richterin stoppt New Yorker Regeln zu Kontosperren von Kurieren",
-      "text": "New York darf das Local Law 34 vorläufig nicht gegen Amazon, Uber und Instacart durchsetzen. Die Richterin sieht wahrscheinlich einen Verstoß gegen den Schutz bestehender Verträge. Der am 17.12. beschlossene Delivery Protection Act ist davon nicht betroffen.",
-      "quelle": "Reuters",
-      "url": "https://finance.yahoo.com/news/us-judge-blocks-york-city-223516546.html",
-      "zeit": "2026-12-22T23:42:00+01:00",
-      "stimmung": "positiv"
-    },
     {
       "isin": "CNE100000296",
       "name": "BYD",
-      "titel": "Sieg vor Gericht in Rotterdam, Stillstand im Werk Szeged",
-      "text": "Das Gericht sieht nach vorläufiger Einschätzung keine Verletzung des Urheberrechts durch den Geländewagen Ti7. Das EU-Verkaufsverbot aus Den Haag vom 20.11. auf Grundlage von Designrechten gilt aber weiter. Im künftigen Werk im ungarischen Szeged steht die Produktion laut Gewerkschaft bis zum 11.01.2027 still, weil die Heizung fehlt; BYD hat das nicht bestätigt.",
-      "quelle": "CnEVPost",
-      "url": "https://cnevpost.com/2026/12/23/dutch-court-dismisses-jlr-copyright-lawsuit-byd-ti7/",
-      "zeit": "2026-12-23T11:20:00+01:00",
+      "titel": "Ungarn untersucht Werk Szeged wegen ungenehmigter Fertigung",
+      "text": "Ungarns Regierung hat am 23.12. eine Untersuchung angekündigt. Laut Bezirksbehörde fehlt dem Werk jede Betriebsgenehmigung, Medien berichten von mehreren Hundert bereits gebauten Autos. Bestätigt ist die Zahl nicht, eine Stellungnahme von BYD liegt nicht vor.",
+      "quelle": "Telex",
+      "url": "https://telex.hu/gazdasag/2026/12/23/byd-szeged-auto-teszt-engedely-kormanyhivatal",
+      "zeit": "2026-12-23T00:00:00+01:00",
       "stimmung": "negativ"
     },
     {
-      "isin": "DE000ENER6Y0",
-      "name": "Siemens Energy",
-      "titel": "Omterra will die Industriesparte TI nur als Ganzes verkaufen",
-      "text": "Konzernchef Christian Bruch will eine Zerschlagung der Sparte mit rund 17.000 Beschäftigten vermeiden. Gespräche mit Interessenten sollen Anfang 2027 beginnen. Käufer sollen Arbeitsplätze und Standorte für eine Übergangszeit garantieren.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/unternehmen/energie/energietechnik-omterra-will-zerschlagung-der-industriesparte-ti-vermeiden/100273440.html",
-      "zeit": "2026-12-23T04:00:00+01:00",
+      "isin": "FR0000121014",
+      "name": "LVMH",
+      "titel": "Familie Arnault bietet 426 € je Dior-Aktie",
+      "text": "Die Familie will die restlichen rund 2,44 % an Christian Dior SE kaufen, der Holding für den Großteil ihrer LVMH-Anteile. Der Preis liegt 9 % unter dem Richtwert vom September. Am 30.12. stimmen die Aktionäre über die Umwandlung in eine Kommanditgesellschaft auf Aktien ab.",
+      "quelle": "WWD",
+      "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
+      "zeit": "2026-12-23T00:00:00+01:00",
       "stimmung": "neutral"
     },
     {
       "isin": "",
-      "name": "Bitcoin",
-      "titel": "Kurssprung nach Untersuchung zum Quantenschutz",
-      "text": "Bitcoin stieg zeitweise über 49.000 $, nachdem Anthropic eine Untersuchung zu einem geplanten Schutz gegen Quantencomputer veröffentlicht hatte. Die Untersuchung bestätigt laut CoinDesk die Mathematik, nennt aber zwei größere Schwächen des Entwurfs. Am 23.12. gab der Kurs einen Teil der Gewinne ab.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
-      "zeit": "2026-12-23T01:08:00+01:00",
+      "name": "Markt (Chipgesetz und Weihnachtsrally)",
+      "titel": "Trump muss bis zum 01.01. entscheiden, Anleger hoffen auf ein Veto",
+      "text": "Asiens und Europas Börsen legen am 24.12. zu. Trump hat das Gesetz zu Chip-Exporten weder unterschrieben noch gestoppt. Der Kongress könnte ein Veto überstimmen, seine Amtszeit endet aber am 03.01. Xetra ist heute geschlossen.",
+      "quelle": "Wall Street Journal",
+      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7",
+      "zeit": "2026-12-24T06:29:00+01:00",
       "stimmung": "positiv"
     },
     {
-      "isin": "",
-      "name": "Markt (US-Inflation)",
-      "titel": "US-Kerninflation steigt auf 3,4 %",
-      "text": "Der PCE-Index lag im November 3,8 % über dem Vorjahr, die Kernrate stieg auf 3,4 % und damit auf den höchsten Stand seit November 2023. Dollar und Anleiherenditen legten zu, Gold gab nach. Eine weitere Zinserhöhung der Fed im Januar bleibt wahrscheinlich. Der DAX schloss am 23.12. dennoch 1,4 % höher bei 26.306 Punkten.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "zeit": "2026-12-23T16:16:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US62914V1061",
-      "name": "NIO",
-      "titel": "Vereinbarung mit CATL über große Rundzellen bestätigt",
-      "text": "NIO und CATL wollen große Rundzellen gemeinsam entwickeln und in Serie liefern. Ab 2028 sollen sie die bisherigen Zellen ersetzen. Mengen und erstes Modell sind nicht genannt.",
-      "quelle": "electrive",
-      "url": "https://www.electrive.com/2026/12/23/nio-to-use-46-millimetre-catl-cells-from-2028-onwards/",
-      "zeit": "2026-12-23T11:04:00+01:00",
-      "stimmung": "positiv"
+      "isin": "US5951121038",
+      "name": "Micron",
+      "titel": "Micron hält 9,6 % an Wolfspeed",
+      "text": "Micron hat die Beteiligung für 200 Mio. $ abgeschlossen und am 23.12. der US-Börsenaufsicht gemeldet. Sie gehört zu einer Zusammenarbeit über 600 Mio. $ und ist als passiv eingestuft.",
+      "quelle": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686487-micron-completes-200m-equity-investment-in-wolfspeed-acquires-9_6-percent-of-outstanding",
+      "zeit": "2026-12-23T22:41:00+01:00",
+      "stimmung": "neutral"
     },
     {
       "isin": "US67066G1040",
       "name": "Nvidia",
-      "titel": "S&P senkt die Bonitätsnote auf AA-",
-      "text": "S&P begründet die Herabstufung mit Mängeln bei Führung und Kontrolle sowie möglichen Verstößen gegen Exportregeln. Der Ausblick ist negativ. Die Aktie fiel am 22.12. um 4,6 %.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "zeit": "2026-12-22T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "NL0012044747",
-      "name": "Redcare Pharmacy",
-      "titel": "BaFin verhängt Geldbuße von 140.000 €",
-      "text": "Die BaFin wirft Redcare Pharmacy vor, vorläufige Zahlen zum zweiten Quartal 2023 nicht als Ad-hoc-Meldung veröffentlicht zu haben. Die Geldbuße wurde am 23.12. bekannt gegeben.",
-      "quelle": "finanznachrichten.de",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70454769-bafin-setzt-geldbusse-gegen-redcare-pharmacy-fest-015.htm",
-      "zeit": "2026-12-23T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US02079K3059",
-      "name": "Alphabet",
-      "titel": "Kalifornische Aufsicht schlägt Strafe gegen Waymo vor",
-      "text": "Mitarbeiter der Aufsicht CPUC schlagen 2,5 Mio. $ Strafe vor, weil Minderjährige allein in Robotaxis mitfuhren. Waymo bestreitet die Vorwürfe und will eine Anhörung. Verhängt ist die Strafe noch nicht.",
-      "quelle": "Quartz",
-      "url": "https://qz.com/waymo-california-proposed-fine-minors-robotaxi-122326",
-      "zeit": "2026-12-23T00:00:00+01:00",
+      "titel": "Singapur will Megaspeed anklagen",
+      "text": "Die Firma steht im Zentrum des Verdachts auf Umleitung von Nvidia-Chips. Die Anklage in Singapur ist angekündigt.",
+      "quelle": "Les Echos",
+      "url": "",
+      "zeit": "2026-12-24T10:29:00+01:00",
       "stimmung": "negativ"
     }
   ],
   "termine": [
     {
-      "datum": "2026-12-23",
-      "isin": "",
-      "name": "USA",
-      "ereignis": "PCE-Inflation November: 3,8 %, Kernrate 3,4 %"
+      "datum": "2026-12-30",
+      "isin": "FR0000121014",
+      "name": "LVMH",
+      "ereignis": "Aktionäre von Christian Dior SE stimmen über Umwandlung ab"
     },
     {
-      "datum": "2026-12-24",
+      "datum": "2026-12-28",
       "isin": "",
       "name": "Börse",
-      "ereignis": "Xetra geschlossen"
+      "ereignis": "Nächster Handelstag auf Xetra"
     }
   ]
 }

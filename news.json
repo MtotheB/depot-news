@@ -1,9 +1,19 @@
 {
   "v": 1,
   "datum": "2026-12-24",
-  "erstellt": "2026-12-24T12:19:53+01:00",
-  "zusammenfassung": "Ungarns Regierung untersucht das BYD-Werk in Szeged, weil dort Autos ohne Genehmigung gebaut worden sein sollen. Präsident Trump muss nach mehreren Berichten bis zum 01.01.2027 über das Gesetz zu Chip-Exporten entscheiden, Anleger hoffen auf ein Veto. Die Familie Arnault bietet 426 € je Aktie für die restlichen Anteile an Christian Dior SE, der Holding über LVMH.",
+  "erstellt": "2026-12-24T19:45:49+01:00",
+  "zusammenfassung": "Präsident Trump will das Gesetz zu den Chip-Exporten nun doch unterschreiben, sagte er NBC News am 24.12.; die Hoffnung auf ein Veto ist damit geplatzt. Ungarns Regierung untersucht das BYD-Werk in Szeged wegen ungenehmigter Fertigung. Japan lässt Eli Lillys Abnehmpille Foundayo zu. Gehandelt wird in Frankfurt und New York erst wieder am 28.12.",
   "meldungen": [
+    {
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "titel": "Trump will das Chipgesetz unterschreiben",
+      "text": "Trump sagte NBC News am 24.12., er werde das Gesetz trotz Bedenken bald unterschreiben. Es schränkt auch Lieferung und Wartung von Chipmaschinen in China ein. Die Verbündeten haben 150 Tage zur Anpassung, die Regeln für Maschinen greifen also nicht sofort.",
+      "quelle": "NBC News",
+      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+      "zeit": "2026-12-24T19:16:00+01:00",
+      "stimmung": "negativ"
+    },
     {
       "isin": "CNE100000296",
       "name": "BYD",
@@ -25,14 +35,24 @@
       "stimmung": "neutral"
     },
     {
-      "isin": "",
-      "name": "Markt (Chipgesetz und Weihnachtsrally)",
-      "titel": "Trump muss bis zum 01.01. entscheiden, Anleger hoffen auf ein Veto",
-      "text": "Asiens und Europas Börsen legen am 24.12. zu. Trump hat das Gesetz zu Chip-Exporten weder unterschrieben noch gestoppt. Der Kongress könnte ein Veto überstimmen, seine Amtszeit endet aber am 03.01. Xetra ist heute geschlossen.",
-      "quelle": "Wall Street Journal",
-      "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-on-hopes-for-trump-veto-of-u-s-chip-export-bill-e4089fc7",
-      "zeit": "2026-12-24T06:29:00+01:00",
+      "isin": "US5324571083",
+      "name": "Eli Lilly",
+      "titel": "Japan lässt Abnehmpille Foundayo zu",
+      "text": "Japan hat das Mittel am 24.12. für Erwachsene mit Adipositas zugelassen, wie der Entwicklungspartner Chugai bestätigt. Es ist dort das erste GLP-1-Mittel gegen Adipositas zum Schlucken. Der Erstattungspreis steht noch nicht fest.",
+      "quelle": "Chugai",
+      "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261224173000_1324.html",
+      "zeit": "2026-12-24T09:30:00+01:00",
       "stimmung": "positiv"
+    },
+    {
+      "isin": "",
+      "name": "Markt (US-Börsen an Heiligabend)",
+      "titel": "Wall Street schließt im Plus, bevor Trump die Unterschrift ankündigt",
+      "text": "Der Dow Jones schloss 0,9 % höher bei rund 50.539 Punkten, der S&P 500 auf dem höchsten Stand seit dem 13.11. Auslöser war der verlängerte Handelsfrieden mit China. Die Ankündigung zum Chipgesetz kam erst nach Handelsschluss.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "zeit": "2026-12-24T19:05:00+01:00",
+      "stimmung": "neutral"
     },
     {
       "isin": "US5951121038",
@@ -43,6 +63,16 @@
       "url": "https://seekingalpha.com/news/4686487-micron-completes-200m-equity-investment-in-wolfspeed-acquires-9_6-percent-of-outstanding",
       "zeit": "2026-12-23T22:41:00+01:00",
       "stimmung": "neutral"
+    },
+    {
+      "isin": "DK0060534915",
+      "name": "Novo Nordisk",
+      "titel": "Anlegerklage zu Wegovy-Kopien abgewiesen",
+      "text": "Ein Bundesgericht in New Jersey hat die Klage am 23.12. abgewiesen. Novo habe die Konkurrenz durch nachgemischte Kopien nicht irreführend dargestellt.",
+      "quelle": "Law360",
+      "url": "https://www.law360.com/articles/2570913/novo-nordisk-escapes-investor-suit-over-glp-1-competition",
+      "zeit": "2026-12-24T01:07:00+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "US67066G1040",

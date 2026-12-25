@@ -1,9 +1,19 @@
 {
   "v": 1,
   "datum": "2026-12-25",
-  "erstellt": "2026-12-25T12:18:43+01:00",
-  "zusammenfassung": "Amazon spricht laut Financial Times mit Meta und OpenAI darüber, deren KI-Agenten in seinem Shop einkaufen zu lassen. Asiens Börsen reagieren gelassen auf Trumps Ankündigung, das Chipgesetz doch zu unterschreiben. Bitcoin steigt am Weihnachtstag über 50.000 $. Frankfurt und New York handeln erst wieder am 28.12.",
+  "erstellt": "2026-12-25T16:44:59+01:00",
+  "zusammenfassung": "Unbekannte haben bei Coinbase über einen Softwarefehler Firmengeld gestohlen; Kundengelder sind laut dem Konzern sicher, die Schadenshöhe nennt er nicht. Amazon spricht laut Financial Times mit Meta und OpenAI über fremde KI-Einkaufsagenten. Asiens Börsen reagieren gelassen auf Trumps Kehrtwende beim Chipgesetz. Frankfurt und New York handeln erst wieder am 28.12.",
   "meldungen": [
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Diebe stehlen Firmengeld über einen Softwarefehler",
+      "text": "Coinbase bestätigt, dass am 25.12. eine „kleine Menge“ eigener Mittel gestohlen wurde. Kundengelder und Systeme seien nicht betroffen, der Fehler sei behoben. Blockchain-Analysten sprechen von 80 bis 86 Mio. $, das hat Coinbase nicht bestätigt.",
+      "quelle": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "zeit": "2026-12-25T14:31:00+01:00",
+      "stimmung": "negativ"
+    },
     {
       "isin": "US0231351067",
       "name": "Amazon",
@@ -27,12 +37,12 @@
     {
       "isin": "",
       "name": "Bitcoin",
-      "titel": "Bitcoin steigt über 50.000 $",
-      "text": "Zum ersten Mal seit zwei Wochen kostet Bitcoin mehr als 50.000 $. Am 24.12. flossen rund 282 Mio. $ in US-ETFs, am Morgen des 25.12. verfiel ein großer Block an Optionen. Der Handel ist wegen der Feiertage dünn.",
+      "titel": "Bitcoin zeitweise über 50.000 $",
+      "text": "Bitcoin kostete am 25.12. zum ersten Mal seit zwei Wochen mehr als 50.000 $, fiel am Nachmittag aber wieder auf 49.233 $. Am 24.12. flossen rund 282 Mio. $ in US-ETFs. Der Handel ist wegen der Feiertage dünn.",
       "quelle": "Cointelegraph",
       "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
       "zeit": "2026-12-25T09:44:00+01:00",
-      "stimmung": "positiv"
+      "stimmung": "neutral"
     },
     {
       "isin": "US67066G1040",

@@ -1,102 +1,62 @@
 {
   "v": 1,
-  "datum": "2026-12-24",
-  "erstellt": "2026-12-24T19:45:49+01:00",
-  "zusammenfassung": "Präsident Trump will das Gesetz zu den Chip-Exporten nun doch unterschreiben, sagte er NBC News am 24.12.; die Hoffnung auf ein Veto ist damit geplatzt. Ungarns Regierung untersucht das BYD-Werk in Szeged wegen ungenehmigter Fertigung. Japan lässt Eli Lillys Abnehmpille Foundayo zu. Gehandelt wird in Frankfurt und New York erst wieder am 28.12.",
+  "datum": "2026-12-25",
+  "erstellt": "2026-12-25T12:18:43+01:00",
+  "zusammenfassung": "Amazon spricht laut Financial Times mit Meta und OpenAI darüber, deren KI-Agenten in seinem Shop einkaufen zu lassen. Asiens Börsen reagieren gelassen auf Trumps Ankündigung, das Chipgesetz doch zu unterschreiben. Bitcoin steigt am Weihnachtstag über 50.000 $. Frankfurt und New York handeln erst wieder am 28.12.",
   "meldungen": [
     {
-      "isin": "NL0010273215",
-      "name": "ASML",
-      "titel": "Trump will das Chipgesetz unterschreiben",
-      "text": "Trump sagte NBC News am 24.12., er werde das Gesetz trotz Bedenken bald unterschreiben. Es schränkt auch Lieferung und Wartung von Chipmaschinen in China ein. Die Verbündeten haben 150 Tage zur Anpassung, die Regeln für Maschinen greifen also nicht sofort.",
-      "quelle": "NBC News",
-      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-      "zeit": "2026-12-24T19:16:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "Ungarn untersucht Werk Szeged wegen ungenehmigter Fertigung",
-      "text": "Ungarns Regierung hat am 23.12. eine Untersuchung angekündigt. Laut Bezirksbehörde fehlt dem Werk jede Betriebsgenehmigung, Medien berichten von mehreren Hundert bereits gebauten Autos. Bestätigt ist die Zahl nicht, eine Stellungnahme von BYD liegt nicht vor.",
-      "quelle": "Telex",
-      "url": "https://telex.hu/gazdasag/2026/12/23/byd-szeged-auto-teszt-engedely-kormanyhivatal",
-      "zeit": "2026-12-23T00:00:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "FR0000121014",
-      "name": "LVMH",
-      "titel": "Familie Arnault bietet 426 € je Dior-Aktie",
-      "text": "Die Familie will die restlichen rund 2,44 % an Christian Dior SE kaufen, der Holding für den Großteil ihrer LVMH-Anteile. Der Preis liegt 9 % unter dem Richtwert vom September. Am 30.12. stimmen die Aktionäre über die Umwandlung in eine Kommanditgesellschaft auf Aktien ab.",
-      "quelle": "WWD",
-      "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
-      "zeit": "2026-12-23T00:00:00+01:00",
+      "isin": "US0231351067",
+      "name": "Amazon",
+      "titel": "FT: Gespräche mit Meta und OpenAI über fremde KI-Agenten",
+      "text": "Amazon verhandelt nach einem Bericht der Financial Times darüber, Einkaufsagenten von Meta und OpenAI in seinem Shop zuzulassen. Das könnte sein Werbegeschäft schwächen. Eine Bestätigung der Unternehmen liegt nicht vor.",
+      "quelle": "Financial Times",
+      "url": "",
+      "zeit": "2026-12-25T12:00:00+01:00",
       "stimmung": "neutral"
-    },
-    {
-      "isin": "US5324571083",
-      "name": "Eli Lilly",
-      "titel": "Japan lässt Abnehmpille Foundayo zu",
-      "text": "Japan hat das Mittel am 24.12. für Erwachsene mit Adipositas zugelassen, wie der Entwicklungspartner Chugai bestätigt. Es ist dort das erste GLP-1-Mittel gegen Adipositas zum Schlucken. Der Erstattungspreis steht noch nicht fest.",
-      "quelle": "Chugai",
-      "url": "https://www.chugai-pharm.co.jp/english/news/detail/20261224173000_1324.html",
-      "zeit": "2026-12-24T09:30:00+01:00",
-      "stimmung": "positiv"
     },
     {
       "isin": "",
-      "name": "Markt (US-Börsen an Heiligabend)",
-      "titel": "Wall Street schließt im Plus, bevor Trump die Unterschrift ankündigt",
-      "text": "Der Dow Jones schloss 0,9 % höher bei rund 50.539 Punkten, der S&P 500 auf dem höchsten Stand seit dem 13.11. Auslöser war der verlängerte Handelsfrieden mit China. Die Ankündigung zum Chipgesetz kam erst nach Handelsschluss.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-      "zeit": "2026-12-24T19:05:00+01:00",
+      "name": "Markt (Asien nach Trumps Kehrtwende)",
+      "titel": "Nikkei gibt leicht nach, China droht erneut",
+      "text": "Der Nikkei verlor am 25.12. im Verlauf 0,3 %, vor allem wegen der Chipwerte. Trump hat das Chipgesetz noch nicht unterschrieben, China droht mit Gegenmaßnahmen. In Frankfurt und New York wird erst am 28.12. wieder gehandelt.",
+      "quelle": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
+      "zeit": "2026-12-25T05:13:00+01:00",
       "stimmung": "neutral"
     },
     {
-      "isin": "US5951121038",
-      "name": "Micron",
-      "titel": "Micron hält 9,6 % an Wolfspeed",
-      "text": "Micron hat die Beteiligung für 200 Mio. $ abgeschlossen und am 23.12. der US-Börsenaufsicht gemeldet. Sie gehört zu einer Zusammenarbeit über 600 Mio. $ und ist als passiv eingestuft.",
-      "quelle": "Seeking Alpha",
-      "url": "https://seekingalpha.com/news/4686487-micron-completes-200m-equity-investment-in-wolfspeed-acquires-9_6-percent-of-outstanding",
-      "zeit": "2026-12-23T22:41:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "DK0060534915",
-      "name": "Novo Nordisk",
-      "titel": "Anlegerklage zu Wegovy-Kopien abgewiesen",
-      "text": "Ein Bundesgericht in New Jersey hat die Klage am 23.12. abgewiesen. Novo habe die Konkurrenz durch nachgemischte Kopien nicht irreführend dargestellt.",
-      "quelle": "Law360",
-      "url": "https://www.law360.com/articles/2570913/novo-nordisk-escapes-investor-suit-over-glp-1-competition",
-      "zeit": "2026-12-24T01:07:00+01:00",
+      "isin": "",
+      "name": "Bitcoin",
+      "titel": "Bitcoin steigt über 50.000 $",
+      "text": "Zum ersten Mal seit zwei Wochen kostet Bitcoin mehr als 50.000 $. Am 24.12. flossen rund 282 Mio. $ in US-ETFs, am Morgen des 25.12. verfiel ein großer Block an Optionen. Der Handel ist wegen der Feiertage dünn.",
+      "quelle": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+      "zeit": "2026-12-25T09:44:00+01:00",
       "stimmung": "positiv"
     },
     {
       "isin": "US67066G1040",
       "name": "Nvidia",
-      "titel": "Singapur will Megaspeed anklagen",
-      "text": "Die Firma steht im Zentrum des Verdachts auf Umleitung von Nvidia-Chips. Die Anklage in Singapur ist angekündigt.",
-      "quelle": "Les Echos",
+      "titel": "Singapur will Megaspeed wegen Geldern aus Straftaten anklagen",
+      "text": "Die Vorwürfe gegen den früheren Großkunden betreffen nach einem Bericht nicht die Ausfuhr der Chips selbst.",
+      "quelle": "Tech Times",
       "url": "",
-      "zeit": "2026-12-24T10:29:00+01:00",
+      "zeit": "2026-12-25T11:48:00+01:00",
       "stimmung": "negativ"
     }
   ],
   "termine": [
     {
+      "datum": "2026-12-28",
+      "isin": "",
+      "name": "Börse",
+      "ereignis": "Nächster Handelstag in Frankfurt und New York"
+    },
+    {
       "datum": "2026-12-30",
       "isin": "FR0000121014",
       "name": "LVMH",
       "ereignis": "Aktionäre von Christian Dior SE stimmen über Umwandlung ab"
-    },
-    {
-      "datum": "2026-12-28",
-      "isin": "",
-      "name": "Börse",
-      "ereignis": "Nächster Handelstag auf Xetra"
     }
   ]
 }

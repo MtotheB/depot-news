@@ -1,72 +1,80 @@
 {
   "v": 1,
-  "datum": "2026-12-25",
-  "erstellt": "2026-12-25T16:44:59+01:00",
-  "zusammenfassung": "Unbekannte haben bei Coinbase über einen Softwarefehler Firmengeld gestohlen; Kundengelder sind laut dem Konzern sicher, die Schadenshöhe nennt er nicht. Amazon spricht laut Financial Times mit Meta und OpenAI über fremde KI-Einkaufsagenten. Asiens Börsen reagieren gelassen auf Trumps Kehrtwende beim Chipgesetz. Frankfurt und New York handeln erst wieder am 28.12.",
+  "datum": "2026-12-26",
+  "erstellt": "2026-12-26T12:20:26+01:00",
+  "zusammenfassung": "Amazon fällt laut Financial Times beim Satelliteninternet weiter hinter Starlink zurück. Der DAX hat in der verkürzten Woche 3,3 % gewonnen. Am 28.12. reagieren die Börsen erstmals auf Trumps Ankündigung zum Chipgesetz und auf den Diebstahl bei Coinbase.",
   "meldungen": [
-    {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Diebe stehlen Firmengeld über einen Softwarefehler",
-      "text": "Coinbase bestätigt, dass am 25.12. eine „kleine Menge“ eigener Mittel gestohlen wurde. Kundengelder und Systeme seien nicht betroffen, der Fehler sei behoben. Blockchain-Analysten sprechen von 80 bis 86 Mio. $, das hat Coinbase nicht bestätigt.",
-      "quelle": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
-      "zeit": "2026-12-25T14:31:00+01:00",
-      "stimmung": "negativ"
-    },
     {
       "isin": "US0231351067",
       "name": "Amazon",
-      "titel": "FT: Gespräche mit Meta und OpenAI über fremde KI-Agenten",
-      "text": "Amazon verhandelt nach einem Bericht der Financial Times darüber, Einkaufsagenten von Meta und OpenAI in seinem Shop zuzulassen. Das könnte sein Werbegeschäft schwächen. Eine Bestätigung der Unternehmen liegt nicht vor.",
+      "titel": "FT: Rückstand auf Starlink beim Satelliteninternet wächst",
+      "text": "Amazons Dienst Leo hängt laut Financial Times stark vom Erfolg der Raumfahrtfirma Blue Origin ab. Die US-Aufsicht FCC hatte im Juni eine verpasste Frist erlassen, Amazon dafür aber den Vorrang bei Funkfrequenzen genommen.",
       "quelle": "Financial Times",
-      "url": "",
-      "zeit": "2026-12-25T12:00:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "",
-      "name": "Markt (Asien nach Trumps Kehrtwende)",
-      "titel": "Nikkei gibt leicht nach, China droht erneut",
-      "text": "Der Nikkei verlor am 25.12. im Verlauf 0,3 %, vor allem wegen der Chipwerte. Trump hat das Chipgesetz noch nicht unterschrieben, China droht mit Gegenmaßnahmen. In Frankfurt und New York wird erst am 28.12. wieder gehandelt.",
-      "quelle": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-      "zeit": "2026-12-25T05:13:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "",
-      "name": "Bitcoin",
-      "titel": "Bitcoin zeitweise über 50.000 $",
-      "text": "Bitcoin kostete am 25.12. zum ersten Mal seit zwei Wochen mehr als 50.000 $, fiel am Nachmittag aber wieder auf 49.233 $. Am 24.12. flossen rund 282 Mio. $ in US-ETFs. Der Handel ist wegen der Feiertage dünn.",
-      "quelle": "Cointelegraph",
-      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
-      "zeit": "2026-12-25T09:44:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "US67066G1040",
-      "name": "Nvidia",
-      "titel": "Singapur will Megaspeed wegen Geldern aus Straftaten anklagen",
-      "text": "Die Vorwürfe gegen den früheren Großkunden betreffen nach einem Bericht nicht die Ausfuhr der Chips selbst.",
-      "quelle": "Tech Times",
-      "url": "",
-      "zeit": "2026-12-25T11:48:00+01:00",
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
+      "zeit": "2026-12-26T06:00:10+01:00",
       "stimmung": "negativ"
+    },
+    {
+      "isin": "",
+      "name": "Markt (Wochenbilanz)",
+      "titel": "DAX gewinnt 3,3 %, Chipgesetz und Fed bleiben offen",
+      "text": "Der DAX schloss am 23.12. bei 26.306 Punkten. Trump will das Chipgesetz unterschreiben, China droht mit Gegenmaßnahmen, und Anleger rechnen mit weiteren Zinserhöhungen. Gehandelt wird wieder ab dem 28.12.",
+      "quelle": "WSJ, NBC News",
+      "url": "",
+      "zeit": "2026-12-26T07:07:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Bybit friert rund 604.000 $ aus dem Diebstahl ein",
+      "text": "Nach dem Diebstahl von Firmengeld am 25.12. hat die Börse Bybit einen kleinen Teil eingefroren. Coinbase nennt weiter keine Schadenssumme; die von Analysten gezählten 80 bis 86 Mio. $ sind nicht bestätigt.",
+      "quelle": "CoinGape",
+      "url": "",
+      "zeit": "2026-12-26T11:10:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "3.000. Schnellladestation an Chinas Autobahnen",
+      "text": "BYD hat das Ausbauziel erreicht und will 2027 weitere 3.000 Stationen an Autobahnen bauen.",
+      "quelle": "CnEVPost",
+      "url": "",
+      "zeit": "2026-12-26T11:51:00+01:00",
+      "stimmung": "positiv"
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-28",
-      "isin": "",
-      "name": "Börse",
-      "ereignis": "Nächster Handelstag in Frankfurt und New York"
-    },
     {
       "datum": "2026-12-30",
       "isin": "FR0000121014",
       "name": "LVMH",
       "ereignis": "Aktionäre von Christian Dior SE stimmen über Umwandlung ab"
+    },
+    {
+      "datum": "2026-12-30",
+      "isin": "",
+      "name": "Fed",
+      "ereignis": "Protokoll der Dezember-Sitzung (voraussichtlich)"
+    },
+    {
+      "datum": "2027-01-01",
+      "isin": "US62914V1061",
+      "name": "NIO",
+      "ereignis": "Auslieferungen Dezember (voraussichtlich)"
+    },
+    {
+      "datum": "2027-01-06",
+      "isin": "US26141N1024",
+      "name": "D-Wave Quantum",
+      "ereignis": "Auftritt auf der Messe CES"
+    },
+    {
+      "datum": "2027-01-08",
+      "isin": "",
+      "name": "USA",
+      "ereignis": "Arbeitsmarktbericht für Dezember"
     }
   ]
 }

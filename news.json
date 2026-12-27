@@ -1,51 +1,57 @@
 {
   "v": 1,
-  "datum": "2026-12-26",
-  "erstellt": "2026-12-26T12:20:26+01:00",
-  "zusammenfassung": "Amazon fällt laut Financial Times beim Satelliteninternet weiter hinter Starlink zurück. Der DAX hat in der verkürzten Woche 3,3 % gewonnen. Am 28.12. reagieren die Börsen erstmals auf Trumps Ankündigung zum Chipgesetz und auf den Diebstahl bei Coinbase.",
+  "datum": "2026-12-27",
+  "erstellt": "2026-12-27T12:19:48+01:00",
+  "zusammenfassung": "Chinas Autobauer haben von Januar bis November trotz Exportrekord 28,5 % weniger verdient, das trifft die Branche von BYD und NIO. Peking hat zwei Untersuchungen gegen US-Handelsbarrieren abgeschlossen und hält das Ergebnis zurück. Coinbase bestätigt die Schadenshöhe weiter nicht, am 28.12. wird die Aktie wieder gehandelt.",
   "meldungen": [
     {
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "titel": "FT: Rückstand auf Starlink beim Satelliteninternet wächst",
-      "text": "Amazons Dienst Leo hängt laut Financial Times stark vom Erfolg der Raumfahrtfirma Blue Origin ab. Die US-Aufsicht FCC hatte im Juni eine verpasste Frist erlassen, Amazon dafür aber den Vorrang bei Funkfrequenzen genommen.",
-      "quelle": "Financial Times",
-      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
-      "zeit": "2026-12-26T06:00:10+01:00",
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "Chinas Autobranche verdient 28,5 % weniger",
+      "text": "Schwache Nachfrage und Preiskampf drücken die Gewinne von Januar bis November, obwohl die Ausfuhren um gut 62 % auf mehr als zehn Millionen Fahrzeuge stiegen. Einzelne Firmen nennt die Statistik nicht.",
+      "quelle": "dpa-AFX",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70472053-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-016.htm",
+      "zeit": "2026-12-27T10:20:00+01:00",
       "stimmung": "negativ"
     },
     {
-      "isin": "",
-      "name": "Markt (Wochenbilanz)",
-      "titel": "DAX gewinnt 3,3 %, Chipgesetz und Fed bleiben offen",
-      "text": "Der DAX schloss am 23.12. bei 26.306 Punkten. Trump will das Chipgesetz unterschreiben, China droht mit Gegenmaßnahmen, und Anleger rechnen mit weiteren Zinserhöhungen. Gehandelt wird wieder ab dem 28.12.",
-      "quelle": "WSJ, NBC News",
+      "isin": "US62914V1061",
+      "name": "NIO",
+      "titel": "50.000. Geländewagen ES9 ausgeliefert",
+      "text": "Für die letzten 10.000 Fahrzeuge des Spitzenmodells brauchte NIO 46 Tage. Die Meldung liegt nur über Fachmedien vor.",
+      "quelle": "GlobalChinaEV",
       "url": "",
-      "zeit": "2026-12-26T07:07:00+01:00",
+      "zeit": "2026-12-27T09:56:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "titel": "China hält Ergebnis von Handelsuntersuchungen zurück",
+      "text": "Peking hat zwei Untersuchungen zu US-Handelsbarrieren abgeschlossen, nennt aber keine Ergebnisse. Trumps Unterschrift unter das Gesetz zu Chip-Exporten steht noch aus.",
+      "quelle": "Reuters",
+      "url": "https://wkzo.com/2026/12/27/china-completes-us-trade-barrier-probes-holds-back-findings/",
+      "zeit": "2026-12-27T11:50:00+01:00",
       "stimmung": "neutral"
     },
     {
       "isin": "US19260Q1076",
       "name": "Coinbase",
-      "titel": "Bybit friert rund 604.000 $ aus dem Diebstahl ein",
-      "text": "Nach dem Diebstahl von Firmengeld am 25.12. hat die Börse Bybit einen kleinen Teil eingefroren. Coinbase nennt weiter keine Schadenssumme; die von Analysten gezählten 80 bis 86 Mio. $ sind nicht bestätigt.",
-      "quelle": "CoinGape",
-      "url": "",
-      "zeit": "2026-12-26T11:10:00+01:00",
+      "titel": "Konzern bestätigt Schadenshöhe weiter nicht",
+      "text": "The Block zählt in Blockchain-Daten rund 86 Mio. $ gestohlenes Firmengeld. Ein Sprecher wollte den Wert nicht bestätigen. Am 28.12. wird die Aktie erstmals seit dem Vorfall gehandelt.",
+      "quelle": "The Block",
+      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "zeit": "2026-12-26T19:12:39+01:00",
       "stimmung": "negativ"
-    },
-    {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "3.000. Schnellladestation an Chinas Autobahnen",
-      "text": "BYD hat das Ausbauziel erreicht und will 2027 weitere 3.000 Stationen an Autobahnen bauen.",
-      "quelle": "CnEVPost",
-      "url": "",
-      "zeit": "2026-12-26T11:51:00+01:00",
-      "stimmung": "positiv"
     }
   ],
   "termine": [
+    {
+      "datum": "2026-12-28",
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "ereignis": "Erster Handelstag seit dem Diebstahl"
+    },
     {
       "datum": "2026-12-30",
       "isin": "FR0000121014",
@@ -63,18 +69,6 @@
       "isin": "US62914V1061",
       "name": "NIO",
       "ereignis": "Auslieferungen Dezember (voraussichtlich)"
-    },
-    {
-      "datum": "2027-01-06",
-      "isin": "US26141N1024",
-      "name": "D-Wave Quantum",
-      "ereignis": "Auftritt auf der Messe CES"
-    },
-    {
-      "datum": "2027-01-08",
-      "isin": "",
-      "name": "USA",
-      "ereignis": "Arbeitsmarktbericht für Dezember"
     }
   ]
 }

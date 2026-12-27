@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-27",
-  "erstellt": "2026-12-27T12:19:48+01:00",
-  "zusammenfassung": "Chinas Autobauer haben von Januar bis November trotz Exportrekord 28,5 % weniger verdient, das trifft die Branche von BYD und NIO. Peking hat zwei Untersuchungen gegen US-Handelsbarrieren abgeschlossen und hält das Ergebnis zurück. Coinbase bestätigt die Schadenshöhe weiter nicht, am 28.12. wird die Aktie wieder gehandelt.",
+  "erstellt": "2026-12-27T13:45:54+01:00",
+  "zusammenfassung": "Chinas Autobauer haben von Januar bis November trotz Exportrekord 28,5 % weniger verdient, das trifft die Branche von BYD und NIO. BYD stockt seine Beteiligung am Chipentwickler Horizon Robotics auf und verteilt seine Stadt-Fahrassistenz kostenlos an rund drei Millionen Autos. Peking hält die Ergebnisse seiner US-Handelsuntersuchungen zurück.",
   "meldungen": [
     {
       "isin": "CNE100000296",
@@ -13,6 +13,16 @@
       "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70472053-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-016.htm",
       "zeit": "2026-12-27T10:20:00+01:00",
       "stimmung": "negativ"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "Höhere Beteiligung am Chipentwickler Horizon Robotics",
+      "text": "Eine Tochter von BYD zeichnet neue Aktien für rund 390 Mio. Hongkong-Dollar, mit Optionsscheinen können es etwa 780 Mio. werden. Die Aktionäre von Horizon müssen noch zustimmen. Zugleich startet BYD eine kostenlose Stadt-Fahrassistenz für rund drei Millionen Autos in China.",
+      "quelle": "CnEVPost",
+      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
+      "zeit": "2026-12-27T12:28:20+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "US62914V1061",

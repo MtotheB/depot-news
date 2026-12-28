@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-28",
-  "erstellt": "2026-12-28T16:45:39+01:00",
-  "zusammenfassung": "Der Aufsichtsrat der Commerzbank lehnt seine von UniCredit geplante Abwahl ab, entscheiden wird die Hauptversammlung am 04.02.2027. Trump lässt das Gesetz zu Chip-Exporten ohne Unterschrift in Kraft treten, das trifft ASML. Nach dem US-Angriff auf Havanna bricht Kuba die diplomatischen Beziehungen ab.",
+  "erstellt": "2026-12-28T19:45:07+01:00",
+  "zusammenfassung": "Das US-Verteidigungsministerium streicht Microns chinesischen Rivalen CXMT von seiner Militärliste, die Micron-Aktie fällt. Trump lässt das Gesetz zu Chip-Exporten ohne Unterschrift in Kraft treten, das trifft ASML. Der Aufsichtsrat der Commerzbank lehnt seine Abwahl durch UniCredit ab.",
   "meldungen": [
     {
       "isin": "NL0010273215",
@@ -23,6 +23,16 @@
       "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
       "zeit": "2026-12-28T16:21:00+01:00",
       "stimmung": "neutral"
+    },
+    {
+      "isin": "US5951121038",
+      "name": "Micron",
+      "titel": "USA streichen Rivalen CXMT von der Militärliste",
+      "text": "Das Verteidigungsministerium folgt damit nach eigenen Angaben einem Gerichtsurteil vom August. Die Exportkontrollen gegen China bleiben bestehen. Die Micron-Aktie fiel nach der Nachricht.",
+      "quelle": "Investor's Business Daily",
+      "url": "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/",
+      "zeit": "2026-12-28T18:00:49+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "US67066G1040",

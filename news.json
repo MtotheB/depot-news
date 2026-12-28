@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-28",
-  "erstellt": "2026-12-28T12:20:22+01:00",
-  "zusammenfassung": "Trump unterschreibt das Gesetz zu Chip-Exporten nicht, lässt es aber Anfang Januar in Kraft treten, das trifft ASML. Die USA haben Militärziele in Havanna angegriffen, der Ölpreis reagierte nur kurz. Coinbase fiel vor dem ersten Handelstag nach dem Diebstahl vorbörslich um gut 4 %.",
+  "erstellt": "2026-12-28T16:45:39+01:00",
+  "zusammenfassung": "Der Aufsichtsrat der Commerzbank lehnt seine von UniCredit geplante Abwahl ab, entscheiden wird die Hauptversammlung am 04.02.2027. Trump lässt das Gesetz zu Chip-Exporten ohne Unterschrift in Kraft treten, das trifft ASML. Nach dem US-Angriff auf Havanna bricht Kuba die diplomatischen Beziehungen ab.",
   "meldungen": [
     {
       "isin": "NL0010273215",
@@ -13,6 +13,16 @@
       "url": "https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/",
       "zeit": "2026-12-27T22:54:00+01:00",
       "stimmung": "negativ"
+    },
+    {
+      "isin": "DE000CBK1001",
+      "name": "Commerzbank",
+      "titel": "Aufsichtsrat wehrt sich gegen Abwahl durch UniCredit",
+      "text": "Das Gremium sieht keinen Grund für einen überhasteten Austausch und warnt vor einer Übermacht der Mailänder. UniCredit will auf der Hauptversammlung am 04.02.2027 neun der zehn Aktionärsvertreter ersetzen.",
+      "quelle": "Handelsblatt",
+      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
+      "zeit": "2026-12-28T16:21:00+01:00",
+      "stimmung": "neutral"
     },
     {
       "isin": "US67066G1040",
@@ -28,7 +38,7 @@
       "isin": "",
       "name": "Markt (Kuba)",
       "titel": "USA greifen Militärziele in Havanna an",
-      "text": "Der Ölpreis stieg kurz um etwa einen Dollar und fiel fast auf den alten Stand zurück. Technologiewerte leiden stärker unter dem Chipgesetz, die Terminkontrakte auf den Nasdaq 100 fielen vorbörslich um 0,9 %.",
+      "text": "Kuba bricht daraufhin die diplomatischen Beziehungen ab. Der Ölpreis reagierte nur kurz, Technologiewerte leiden stärker unter dem Chipgesetz. Die US-Börsen eröffneten im Minus.",
       "quelle": "AP",
       "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695",
       "zeit": "2026-12-28T08:23:00+01:00",
@@ -37,11 +47,11 @@
     {
       "isin": "US19260Q1076",
       "name": "Coinbase",
-      "titel": "Aktie fällt vorbörslich um gut 4 %",
+      "titel": "Aktie startet 3,2 % schwächer",
       "text": "Es ist der erste Handelstag seit dem Diebstahl von Firmengeld am 25.12. Auch der schwache Bitcoin belastet. Eine Schadenssumme nennt der Konzern weiter nicht.",
-      "quelle": "Investing.com",
-      "url": "",
-      "zeit": "2026-12-28T11:53:00+01:00",
+      "quelle": "TokenPost",
+      "url": "https://www.tokenpost.com/news/investing/83054",
+      "zeit": "2026-12-28T15:35:00+01:00",
       "stimmung": "negativ"
     },
     {

@@ -1,77 +1,71 @@
 {
   "v": 1,
-  "datum": "2026-12-27",
-  "erstellt": "2026-12-27T22:45:27+01:00",
-  "zusammenfassung": "Das Weiße Haus warnt republikanische Abgeordnete laut Axios vor dem Gesetz zu Chip-Exporten, obwohl Trump die Unterschrift zugesagt hat. Chinas Autobauer haben von Januar bis November trotz Exportrekord 28,5 % weniger verdient. BYD stockt seine Beteiligung am Chipentwickler Horizon Robotics auf.",
+  "datum": "2026-12-28",
+  "erstellt": "2026-12-28T12:20:22+01:00",
+  "zusammenfassung": "Trump unterschreibt das Gesetz zu Chip-Exporten nicht, lässt es aber Anfang Januar in Kraft treten, das trifft ASML. Die USA haben Militärziele in Havanna angegriffen, der Ölpreis reagierte nur kurz. Coinbase fiel vor dem ersten Handelstag nach dem Diebstahl vorbörslich um gut 4 %.",
   "meldungen": [
     {
       "isin": "NL0010273215",
       "name": "ASML",
-      "titel": "Weißes Haus wirbt laut Axios gegen das Chipgesetz",
-      "text": "Eine Nachricht im Namen von Präsident Trump warnt Republikaner, das Gesetz mache einen chinesischen Angriff auf Taiwan unvermeidlich. Am 24.12. hatte Trump die Unterschrift noch zugesagt. Laut Medien läuft die Frist am 01.01.2027 ab.",
-      "quelle": "The Hill",
-      "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
-      "zeit": "2026-12-27T21:26:50+01:00",
+      "titel": "Chipgesetz tritt ohne Trumps Unterschrift in Kraft",
+      "text": "Trump will das Gesetz weder unterschreiben noch stoppen, damit gilt es ab Anfang Januar. JPMorgan schätzt den Umsatzverlust für ASML 2028 im schlimmsten Fall auf 10 %.",
+      "quelle": "DutchNews",
+      "url": "https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/",
+      "zeit": "2026-12-27T22:54:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "US67066G1040",
+      "name": "Nvidia",
+      "titel": "Singapur klagt früheren Kunden Megaspeed an",
+      "text": "Es geht um 576 Server mit Nvidia-Chips im Wert von rund 162 Mio. $. Die Firma steht im Verdacht, beim Schmuggel nach China geholfen zu haben.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "zeit": "2026-12-28T05:04:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "",
+      "name": "Markt (Kuba)",
+      "titel": "USA greifen Militärziele in Havanna an",
+      "text": "Der Ölpreis stieg kurz um etwa einen Dollar und fiel fast auf den alten Stand zurück. Technologiewerte leiden stärker unter dem Chipgesetz, die Terminkontrakte auf den Nasdaq 100 fielen vorbörslich um 0,9 %.",
+      "quelle": "AP",
+      "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695",
+      "zeit": "2026-12-28T08:23:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Aktie fällt vorbörslich um gut 4 %",
+      "text": "Es ist der erste Handelstag seit dem Diebstahl von Firmengeld am 25.12. Auch der schwache Bitcoin belastet. Eine Schadenssumme nennt der Konzern weiter nicht.",
+      "quelle": "Investing.com",
+      "url": "",
+      "zeit": "2026-12-28T11:53:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "Vizechefin fordert Öffnung des US-Markts",
+      "text": "Stella Li widerspricht Warnungen von Ford vor chinesischen Elektroautos. Zölle und Schutz machten die US-Hersteller nicht wettbewerbsfähiger.",
+      "quelle": "CBS News",
+      "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/",
+      "zeit": "2026-12-28T10:12:00+01:00",
       "stimmung": "neutral"
     },
     {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "Chinas Autobranche verdient 28,5 % weniger",
-      "text": "Schwache Nachfrage und Preiskampf drücken die Gewinne von Januar bis November, obwohl die Ausfuhren um gut 62 % auf mehr als zehn Millionen Fahrzeuge stiegen. Einzelne Firmen nennt die Statistik nicht.",
-      "quelle": "dpa-AFX",
-      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70472053-gewinne-in-chinas-autobranche-brechen-um-fast-30-prozent-ein-016.htm",
-      "zeit": "2026-12-27T10:20:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "Höhere Beteiligung am Chipentwickler Horizon Robotics",
-      "text": "Eine Tochter von BYD zeichnet neue Aktien für rund 390 Mio. Hongkong-Dollar, mit Optionsscheinen können es etwa 780 Mio. werden. Die Aktionäre von Horizon müssen noch zustimmen. Zugleich startet BYD eine kostenlose Stadt-Fahrassistenz für rund drei Millionen Autos in China.",
-      "quelle": "CnEVPost",
-      "url": "https://cnevpost.com/2026/12/27/byd-increase-stake-horizon-robotics-deepening-smart-driving-ties/",
-      "zeit": "2026-12-27T12:28:20+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US62914V1061",
-      "name": "NIO",
-      "titel": "50.000. Geländewagen ES9 ausgeliefert",
-      "text": "Für die letzten 10.000 Fahrzeuge des Spitzenmodells brauchte NIO 46 Tage. Die Meldung liegt nur über Fachmedien vor.",
-      "quelle": "GlobalChinaEV",
+      "isin": "DE0007030009",
+      "name": "Rheinmetall",
+      "titel": "Deutsche Rüstungsexporte auf Rekordhöhe",
+      "text": "Deutschland hat 2026 Ausfuhren von Rüstungsgütern für mehr als 20 Mrd. € genehmigt. Wichtigstes Empfängerland ist die Ukraine.",
+      "quelle": "Handelsblatt",
       "url": "",
-      "zeit": "2026-12-27T09:56:00+01:00",
+      "zeit": "2026-12-28T06:30:00+01:00",
       "stimmung": "positiv"
-    },
-    {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Konzern bestätigt Schadenshöhe weiter nicht",
-      "text": "The Block zählt in Blockchain-Daten rund 86 Mio. $ gestohlenes Firmengeld. Ein Sprecher wollte den Wert nicht bestätigen. Am 28.12. wird die Aktie erstmals seit dem Vorfall gehandelt.",
-      "quelle": "The Block",
-      "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
-      "zeit": "2026-12-26T19:12:39+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US0231351067",
-      "name": "Amazon",
-      "titel": "Vergleich wegen Schadstoffen in Kinderprodukten",
-      "text": "Amazon zahlt dem US-Bundesstaat Washington 3,25 Mio. $ und verschärft seine Kontrollen bei Drittanbietern. Ein Fehlverhalten räumt der Konzern nicht ein.",
-      "quelle": "GeekWire",
-      "url": "https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/",
-      "zeit": "2026-12-23T00:00:00+01:00",
-      "stimmung": "negativ"
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-28",
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "ereignis": "Erster Handelstag seit dem Diebstahl"
-    },
     {
       "datum": "2026-12-30",
       "isin": "FR0000121014",
@@ -82,7 +76,7 @@
       "datum": "2026-12-30",
       "isin": "",
       "name": "Fed",
-      "ereignis": "Protokoll der Dezember-Sitzung (voraussichtlich)"
+      "ereignis": "Protokoll der Dezember-Sitzung"
     },
     {
       "datum": "2027-01-01",
@@ -91,10 +85,16 @@
       "ereignis": "Auslieferungen Dezember (voraussichtlich)"
     },
     {
-      "datum": "2027-01-01",
+      "datum": "2027-01-02",
       "isin": "NL0010273215",
       "name": "ASML",
-      "ereignis": "Frist für Trumps Entscheidung über das Chipgesetz (laut Medien)"
+      "ereignis": "US-Chipgesetz tritt in Kraft (voraussichtlich, je nach Quelle 01. oder 02.01.)"
+    },
+    {
+      "datum": "2027-01-04",
+      "isin": "DE000ENER6Y0",
+      "name": "Siemens Energy",
+      "ereignis": "Frühester Beginn des neuen Aktienrückkaufs"
     }
   ]
 }

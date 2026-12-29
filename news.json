@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-29",
-  "erstellt": "2026-12-29T19:46:01+01:00",
-  "zusammenfassung": "Eine US-Richterin stoppt vorläufig die Aktien-Perpetuals von Coinbase und zwei Konkurrenten. China fördert 2027 den Kauf neuer Elektroautos direkt, davon profitieren BYD und NIO. Bei Alphabet hat ein Angreifer Code von zwei Gemini-Modellen kopiert. US-Renditen um 5,1 % belasten vor dem Fed-Protokoll am 30.12.",
+  "erstellt": "2026-12-29T22:45:39+01:00",
+  "zusammenfassung": "Eine US-Richterin stoppt vorläufig die Aktien-Perpetuals von Coinbase und zwei Konkurrenten. Nach dem Diebstahl von Gemini-Code bei Alphabet ermittelt laut Financial Times das FBI. China fördert 2027 den Kauf neuer Elektroautos direkt, davon profitieren BYD und NIO. Die Wall Street schloss vor dem Fed-Protokoll am 30.12. leicht im Minus.",
   "meldungen": [
     {
       "isin": "US19260Q1076",
@@ -18,7 +18,7 @@
       "isin": "US02079K3059",
       "name": "Alphabet",
       "titel": "Angreifer kopiert Code von zwei Gemini-Modellen",
-      "text": "Der Einbruch in eine abgetrennte Testumgebung geschah am 24. und 25.12. über eine Schwachstelle rund um Zugangsdaten eines Mitarbeiters. Kunden- und Trainingsdaten sind laut Google nicht betroffen. Offen ist, wie viel Code abfloss und ob Modellgewichte dabei waren.",
+      "text": "Der Einbruch in eine Testumgebung geschah am 24. und 25.12. Laut Financial Times ermittelt das FBI. Alphabet meldete den Vorfall in der Rubrik für wesentliche Cybervorfälle, ein Abfluss der Modellgewichte ist nicht ausgeschlossen. Kunden- und Trainingsdaten sind laut Google nicht betroffen.",
       "quelle": "The Tribune",
       "url": "https://www.tribuneindia.com/news/business/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
       "zeit": "2026-12-29T15:20:00+01:00",

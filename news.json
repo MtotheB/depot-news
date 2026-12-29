@@ -1,9 +1,19 @@
 {
   "v": 1,
   "datum": "2026-12-29",
-  "erstellt": "2026-12-29T16:46:37+01:00",
-  "zusammenfassung": "Ein Angreifer hat bei Alphabet Code von zwei Gemini-Modellen kopiert, Kundendaten sind laut Google nicht betroffen. Zehnjährige US-Staatsanleihen bringen vor dem Fed-Protokoll am 30.12. rund 5,1 %. Waymo darf in Pennsylvania 75 Autos ohne Fahrer einsetzen, IonQ rückt am 04.01. in den S&P MidCap 400 auf.",
+  "erstellt": "2026-12-29T19:46:01+01:00",
+  "zusammenfassung": "Eine US-Richterin stoppt vorläufig die Aktien-Perpetuals von Coinbase und zwei Konkurrenten. China fördert 2027 den Kauf neuer Elektroautos direkt, davon profitieren BYD und NIO. Bei Alphabet hat ein Angreifer Code von zwei Gemini-Modellen kopiert. US-Renditen um 5,1 % belasten vor dem Fed-Protokoll am 30.12.",
   "meldungen": [
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Richterin stoppt Aktien-Perpetuals vorläufig",
+      "text": "Die Genehmigungen der CFTC für Coinbase, Kalshi und Bitnomial sind bis zum Urteil ausgesetzt. Die Richterin hält die Kontrakte wahrscheinlich für Wertpapier-Swaps, für die die SEC zuständig wäre. Coinbase hatte das Produkt erst am 15.12. gestartet.",
+      "quelle": "The Fly",
+      "url": "https://www.tipranks.com/news/the-fly/federal-judge-halts-cftc-approvals-for-coinbase-kalshi-bitnomial-thefly-news",
+      "zeit": "2026-12-29T18:58:00+01:00",
+      "stimmung": "negativ"
+    },
     {
       "isin": "US02079K3059",
       "name": "Alphabet",
@@ -13,6 +23,26 @@
       "url": "https://www.tribuneindia.com/news/business/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
       "zeit": "2026-12-29T15:20:00+01:00",
       "stimmung": "negativ"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "China fördert 2027 den Kauf neuer Elektroautos direkt",
+      "text": "Käufer erhalten 6 % des Preises, höchstens 13.000 Yuan, auch ohne altes Auto. Für neue Benziner zahlt der Zentralstaat nichts mehr. BYD baut keine reinen Benziner und dürfte profitieren.",
+      "quelle": "Eastmoney",
+      "url": "https://wap.eastmoney.com/a/202612293967154619.html",
+      "zeit": "2026-12-29T00:00:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "US62914V1061",
+      "name": "NIO",
+      "titel": "China fördert 2027 den Kauf neuer Elektroautos direkt",
+      "text": "Käufer erhalten 6 % des Preises, höchstens 13.000 Yuan, auch ohne altes Auto. Für neue Benziner zahlt der Zentralstaat nichts mehr. Bei teureren Modellen von NIO greift die Obergrenze.",
+      "quelle": "Eastmoney",
+      "url": "https://wap.eastmoney.com/a/202612293967154619.html",
+      "zeit": "2026-12-29T00:00:00+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "US02079K3059",
@@ -101,6 +131,12 @@
       "isin": "DE000ENER6Y0",
       "name": "Siemens Energy",
       "ereignis": "Frühester Beginn des neuen Aktienrückkaufs"
+    },
+    {
+      "datum": "2027-01-05",
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "ereignis": "Frist der CFTC zur Umsetzung des Gerichtsbeschlusses (laut Medien)"
     }
   ]
 }

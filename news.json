@@ -1,9 +1,19 @@
 {
   "v": 1,
   "datum": "2026-12-29",
-  "erstellt": "2026-12-29T12:19:36+01:00",
-  "zusammenfassung": "Zehnjährige US-Staatsanleihen bringen vor dem Fed-Protokoll am 30.12. rund 5,1 %, die Börsen haken den Angriff auf Kuba ab. Waymo darf in Pennsylvania 75 Autos ohne Fahrer einsetzen, IonQ rückt am 04.01. in den S&P MidCap 400 auf. Block erhält 150 Mio. $ aus einem Vergleich mit Aktionären.",
+  "erstellt": "2026-12-29T16:46:37+01:00",
+  "zusammenfassung": "Ein Angreifer hat bei Alphabet Code von zwei Gemini-Modellen kopiert, Kundendaten sind laut Google nicht betroffen. Zehnjährige US-Staatsanleihen bringen vor dem Fed-Protokoll am 30.12. rund 5,1 %. Waymo darf in Pennsylvania 75 Autos ohne Fahrer einsetzen, IonQ rückt am 04.01. in den S&P MidCap 400 auf.",
   "meldungen": [
+    {
+      "isin": "US02079K3059",
+      "name": "Alphabet",
+      "titel": "Angreifer kopiert Code von zwei Gemini-Modellen",
+      "text": "Der Einbruch in eine abgetrennte Testumgebung geschah am 24. und 25.12. über eine Schwachstelle rund um Zugangsdaten eines Mitarbeiters. Kunden- und Trainingsdaten sind laut Google nicht betroffen. Offen ist, wie viel Code abfloss und ob Modellgewichte dabei waren.",
+      "quelle": "The Tribune",
+      "url": "https://www.tribuneindia.com/news/business/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
+      "zeit": "2026-12-29T15:20:00+01:00",
+      "stimmung": "negativ"
+    },
     {
       "isin": "US02079K3059",
       "name": "Alphabet",

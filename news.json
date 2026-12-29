@@ -1,88 +1,58 @@
 {
   "v": 1,
-  "datum": "2026-12-28",
-  "erstellt": "2026-12-28T19:45:07+01:00",
-  "zusammenfassung": "Das US-Verteidigungsministerium streicht Microns chinesischen Rivalen CXMT von seiner Militärliste, die Micron-Aktie fällt. Trump lässt das Gesetz zu Chip-Exporten ohne Unterschrift in Kraft treten, das trifft ASML. Der Aufsichtsrat der Commerzbank lehnt seine Abwahl durch UniCredit ab.",
+  "datum": "2026-12-29",
+  "erstellt": "2026-12-29T12:19:36+01:00",
+  "zusammenfassung": "Zehnjährige US-Staatsanleihen bringen vor dem Fed-Protokoll am 30.12. rund 5,1 %, die Börsen haken den Angriff auf Kuba ab. Waymo darf in Pennsylvania 75 Autos ohne Fahrer einsetzen, IonQ rückt am 04.01. in den S&P MidCap 400 auf. Block erhält 150 Mio. $ aus einem Vergleich mit Aktionären.",
   "meldungen": [
     {
-      "isin": "NL0010273215",
-      "name": "ASML",
-      "titel": "Chipgesetz tritt ohne Trumps Unterschrift in Kraft",
-      "text": "Trump will das Gesetz weder unterschreiben noch stoppen, damit gilt es ab Anfang Januar. JPMorgan schätzt den Umsatzverlust für ASML 2028 im schlimmsten Fall auf 10 %.",
-      "quelle": "DutchNews",
-      "url": "https://www.dutchnews.nl/2026/12/trump-refuses-to-sign-chip-bill-hitting-asml-but-wont-block-it/",
-      "zeit": "2026-12-27T22:54:00+01:00",
-      "stimmung": "negativ"
+      "isin": "US02079K3059",
+      "name": "Alphabet",
+      "titel": "Waymo darf in Pennsylvania ohne Fahrer fahren",
+      "text": "Die Verkehrsbehörde genehmigte am 28.12. den Einsatz von 75 Fahrzeugen in Teilen von vier Bezirken. Für bezahlte Fahrten und Autobahnen fehlen weitere Genehmigungen.",
+      "quelle": "NBC Philadelphia",
+      "url": "https://www.nbcphiladelphia.com/news/transportation-and-transit/waymo-one-step-closer-to-operating-driverless-vehicles-in-pa/4518419/",
+      "zeit": "2026-12-28T00:00:00+01:00",
+      "stimmung": "positiv"
     },
     {
-      "isin": "DE000CBK1001",
-      "name": "Commerzbank",
-      "titel": "Aufsichtsrat wehrt sich gegen Abwahl durch UniCredit",
-      "text": "Das Gremium sieht keinen Grund für einen überhasteten Austausch und warnt vor einer Übermacht der Mailänder. UniCredit will auf der Hauptversammlung am 04.02.2027 neun der zehn Aktionärsvertreter ersetzen.",
-      "quelle": "Handelsblatt",
-      "url": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
-      "zeit": "2026-12-28T16:21:00+01:00",
-      "stimmung": "neutral"
+      "isin": "US46222L1089",
+      "name": "IonQ",
+      "titel": "Aufnahme in den S&P MidCap 400 am 04.01.",
+      "text": "IonQ ersetzt den Versicherer Equitable Holdings. Nachbörslich stieg die Aktie um rund 5 bis 6 %, nachdem sie im regulären Handel etwa 5 % verloren hatte.",
+      "quelle": "S&P Dow Jones Indices",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
+      "zeit": "2026-12-28T23:54:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "US8522341036",
+      "name": "Block",
+      "titel": "150 Mio. $ aus Vergleich mit Aktionären",
+      "text": "Ein Gericht hat den Vergleich zur Cash App vorläufig genehmigt. Das Geld kommt von den Versicherern der beklagten Manager, davon gehen Anwaltskosten ab.",
+      "quelle": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001512673/000162828026081268/xyz-20261228.htm",
+      "zeit": "2026-12-28T22:57:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "",
+      "name": "Markt (Zinsen)",
+      "titel": "US-Rendite über 5 % vor dem Fed-Protokoll",
+      "text": "Die Rendite zehnjähriger US-Staatsanleihen stieg auf rund 5,1 %. Schwache Auktionen und Sorgen um Haushalt und Inflation belasten. Das Protokoll der Dezember-Sitzung erscheint am 30.12. um 20 Uhr.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "zeit": "2026-12-29T10:23:00+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "US5951121038",
       "name": "Micron",
-      "titel": "USA streichen Rivalen CXMT von der Militärliste",
-      "text": "Das Verteidigungsministerium folgt damit nach eigenen Angaben einem Gerichtsurteil vom August. Die Exportkontrollen gegen China bleiben bestehen. Die Micron-Aktie fiel nach der Nachricht.",
-      "quelle": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/technology/micron-stock-drops-pentagon-lifts-china-cxmt-ban/",
-      "zeit": "2026-12-28T18:00:49+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US67066G1040",
-      "name": "Nvidia",
-      "titel": "Singapur klagt früheren Kunden Megaspeed an",
-      "text": "Es geht um 576 Server mit Nvidia-Chips im Wert von rund 162 Mio. $. Die Firma steht im Verdacht, beim Schmuggel nach China geholfen zu haben.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "zeit": "2026-12-28T05:04:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "",
-      "name": "Markt (Kuba)",
-      "titel": "USA greifen Militärziele in Havanna an",
-      "text": "Kuba bricht daraufhin die diplomatischen Beziehungen ab. Der Ölpreis reagierte nur kurz, Technologiewerte leiden stärker unter dem Chipgesetz. Die US-Börsen eröffneten im Minus.",
-      "quelle": "AP",
-      "url": "https://abcnews.com/US/wireStory/asian-shares-us-futures-slip-oil-prices-rise-139204695",
-      "zeit": "2026-12-28T08:23:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US19260Q1076",
-      "name": "Coinbase",
-      "titel": "Aktie startet 3,2 % schwächer",
-      "text": "Es ist der erste Handelstag seit dem Diebstahl von Firmengeld am 25.12. Auch der schwache Bitcoin belastet. Eine Schadenssumme nennt der Konzern weiter nicht.",
-      "quelle": "TokenPost",
-      "url": "https://www.tokenpost.com/news/investing/83054",
-      "zeit": "2026-12-28T15:35:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "Vizechefin fordert Öffnung des US-Markts",
-      "text": "Stella Li widerspricht Warnungen von Ford vor chinesischen Elektroautos. Zölle und Schutz machten die US-Hersteller nicht wettbewerbsfähiger.",
-      "quelle": "CBS News",
-      "url": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/",
-      "zeit": "2026-12-28T10:12:00+01:00",
-      "stimmung": "neutral"
-    },
-    {
-      "isin": "DE0007030009",
-      "name": "Rheinmetall",
-      "titel": "Deutsche Rüstungsexporte auf Rekordhöhe",
-      "text": "Deutschland hat 2026 Ausfuhren von Rüstungsgütern für mehr als 20 Mrd. € genehmigt. Wichtigstes Empfängerland ist die Ukraine.",
-      "quelle": "Handelsblatt",
+      "titel": "TrendForce erwartet langsameren Preisanstieg bei Speicher",
+      "text": "Die Preise für Arbeitsspeicher sollen im ersten Quartal langsamer steigen, die für Flash-Speicher fallen. Es handelt sich um eine Prognose.",
+      "quelle": "Seeking Alpha",
       "url": "",
-      "zeit": "2026-12-28T06:30:00+01:00",
-      "stimmung": "positiv"
+      "zeit": "2026-12-29T11:58:00+01:00",
+      "stimmung": "negativ"
     }
   ],
   "termine": [
@@ -109,6 +79,12 @@
       "isin": "NL0010273215",
       "name": "ASML",
       "ereignis": "US-Chipgesetz tritt in Kraft (voraussichtlich, je nach Quelle 01. oder 02.01.)"
+    },
+    {
+      "datum": "2027-01-04",
+      "isin": "US46222L1089",
+      "name": "IonQ",
+      "ereignis": "Aufnahme in den S&P MidCap 400"
     },
     {
       "datum": "2027-01-04",

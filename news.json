@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-30",
-  "erstellt": "2026-12-30T12:20:12+01:00",
-  "zusammenfassung": "Coinbase beziffert den Diebstahl vom 25.12. erstmals selbst auf 87,5 Mio. $. SK Hynix kauft für 6,53 Mrd. € Maschinen bei ASML. Der Dax gewinnt 2026 gut 8 %, US-Aktien brachten in Euro dank des starken Dollars deutlich mehr. Um 20 Uhr erscheint das Fed-Protokoll.",
+  "erstellt": "2026-12-30T19:45:32+01:00",
+  "zusammenfassung": "Coinbase beziffert den Diebstahl vom 25.12. auf 87,5 Mio. $. SK Hynix kauft für 6,53 Mrd. € bei ASML. Novo Nordisks Abnehmmittel Glemway ist in den USA gestartet, die Aktionäre von Christian Dior stimmen dem Umbau zu. Der Dax beendet 2026 mit 8,6 % Plus.",
   "meldungen": [
     {
       "isin": "US19260Q1076",
@@ -25,10 +25,30 @@
       "stimmung": "positiv"
     },
     {
+      "isin": "DK0060534915",
+      "name": "Novo Nordisk",
+      "titel": "Abnehmmittel Glemway startet in den USA",
+      "text": "Der Anbieter Ro verkauft das Mittel seit 30.12. landesweit, Apotheken sollen Anfang Januar folgen. Selbstzahler zahlen laut Medien 299 $ im Monat, weniger als für Wegovy.",
+      "quelle": "NewsBytes",
+      "url": "https://www.newsbytesapp.com/news/science/novo-nordisks-glemway-weight-loss-injection-reaches-us-pharmacies-in-january/tldr",
+      "zeit": "2026-12-30T16:17:00+01:00",
+      "stimmung": "positiv"
+    },
+    {
+      "isin": "FR0000121014",
+      "name": "LVMH",
+      "titel": "Dior-Aktionäre stimmen dem Umbau zu",
+      "text": "Die Holding der Familie Arnault verschmilzt mit Agache und wird Kommanditgesellschaft auf Aktien. Für Januar ist ein Angebot von 426 € je Dior-Aktie geplant. Am Geschäft von LVMH ändert das nichts.",
+      "quelle": "Boursorama",
+      "url": "https://www.boursorama.com/bourse/actualites/christian-dior-les-actionnaires-approuvent-la-fusion-avec-agache-275fe1ef4290b5779fccd60a32c78041",
+      "zeit": "2026-12-30T18:08:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
       "isin": "",
       "name": "Markt (Jahresbilanz)",
       "titel": "Starker Dollar macht US-Aktien zum Gewinner",
-      "text": "Der Dax liegt 2026 gut 8 % im Plus. Der S&P 500 brachte in Euro rund 19 %, in Dollar nur rund 8 %. Der Euro verlor so stark wie seit 2015 nicht mehr.",
+      "text": "Der Dax schließt 2026 mit 8,6 % Plus. Der S&P 500 brachte in Euro rund 19 %, in Dollar nur rund 8 %. Der Euro verlor so stark wie seit 2015 nicht mehr.",
       "quelle": "Börsen-Zeitung",
       "url": "https://www.boersen-zeitung.de/meinung-analyse/in-euro-beeindrucken-2026-us-aktien",
       "zeit": "2026-12-30T00:00:00+01:00",
@@ -66,12 +86,6 @@
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-30",
-      "isin": "FR0000121014",
-      "name": "LVMH",
-      "ereignis": "Aktionäre von Christian Dior SE stimmen über Umwandlung ab"
-    },
     {
       "datum": "2026-12-30",
       "isin": "",

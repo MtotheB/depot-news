@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-30",
-  "erstellt": "2026-12-30T19:45:32+01:00",
-  "zusammenfassung": "Coinbase beziffert den Diebstahl vom 25.12. auf 87,5 Mio. $. SK Hynix kauft für 6,53 Mrd. € bei ASML. Novo Nordisks Abnehmmittel Glemway ist in den USA gestartet, die Aktionäre von Christian Dior stimmen dem Umbau zu. Der Dax beendet 2026 mit 8,6 % Plus.",
+  "erstellt": "2026-12-30T22:45:35+01:00",
+  "zusammenfassung": "Das Fed-Protokoll zeigt, dass fast alle Mitglieder weitere Zinserhöhungen für nötig halten, die Wall Street schließt knapp 1 % tiefer. Coinbase beziffert den Diebstahl vom 25.12. auf 87,5 Mio. $. SK Hynix kauft für 6,53 Mrd. € bei ASML. LVMH legt den Streit mit dem Hermès-Erben Puech bei, Novo Nordisk startet Glemway in den USA.",
   "meldungen": [
     {
       "isin": "US19260Q1076",
@@ -37,22 +37,22 @@
     {
       "isin": "FR0000121014",
       "name": "LVMH",
-      "titel": "Dior-Aktionäre stimmen dem Umbau zu",
-      "text": "Die Holding der Familie Arnault verschmilzt mit Agache und wird Kommanditgesellschaft auf Aktien. Für Januar ist ein Angebot von 426 € je Dior-Aktie geplant. Am Geschäft von LVMH ändert das nichts.",
-      "quelle": "Boursorama",
-      "url": "https://www.boursorama.com/bourse/actualites/christian-dior-les-actionnaires-approuvent-la-fusion-avec-agache-275fe1ef4290b5779fccd60a32c78041",
+      "titel": "Streit mit Hermès-Erben beendet, Dior-Umbau gebilligt",
+      "text": "LVMH und Nicolas Puech haben ihren Rechtsstreit nach einer Mediation beigelegt, Bedingungen sind nicht bekannt. Puech hatte mehr als 14 Mrd. € verlangt. Zudem stimmten die Aktionäre von Christian Dior der Fusion mit Agache zu.",
+      "quelle": "Franceinfo",
+      "url": "https://franceinfo.fr/economie/entreprises/affaire-des-actions-hermes-lvmh-annonce-la-fin-des-procedures-judiciaires-avec-l-heritier-nicolas-puech_8350427.html",
       "zeit": "2026-12-30T18:08:00+01:00",
-      "stimmung": "neutral"
+      "stimmung": "positiv"
     },
     {
       "isin": "",
-      "name": "Markt (Jahresbilanz)",
-      "titel": "Starker Dollar macht US-Aktien zum Gewinner",
-      "text": "Der Dax schließt 2026 mit 8,6 % Plus. Der S&P 500 brachte in Euro rund 19 %, in Dollar nur rund 8 %. Der Euro verlor so stark wie seit 2015 nicht mehr.",
-      "quelle": "Börsen-Zeitung",
-      "url": "https://www.boersen-zeitung.de/meinung-analyse/in-euro-beeindrucken-2026-us-aktien",
-      "zeit": "2026-12-30T00:00:00+01:00",
-      "stimmung": "neutral"
+      "name": "Markt (Fed)",
+      "titel": "Fed-Protokoll deutet auf weitere Zinserhöhungen",
+      "text": "Alle Mitglieder unterstützten die Erhöhung im Dezember, fast alle halten weitere für nötig. Der S&P 500 verlor 0,8 %, der Dow Jones knapp 1 %. Für Januar rechnet der Terminmarkt zu 85 % mit einem Schritt.",
+      "quelle": "Federal Reserve",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "zeit": "2026-12-30T20:00:00+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "DE0006452907",
@@ -77,8 +77,8 @@
     {
       "isin": "US5951121038",
       "name": "Micron",
-      "titel": "Siebter Verlusttag in Folge",
-      "text": "Die Aktie gab am 29.12. um weitere 4,5 % nach. Genannt werden Konkurrenz aus China und nachlassende Speicherpreise.",
+      "titel": "Achter Verlusttag in Folge",
+      "text": "Die Aktie gab am 29.12. um 4,5 % nach und fiel auch am 30.12. Genannt werden Konkurrenz aus China und nachlassende Speicherpreise.",
       "quelle": "Economic Times",
       "url": "",
       "zeit": "2026-12-30T07:45:00+01:00",
@@ -86,12 +86,6 @@
     }
   ],
   "termine": [
-    {
-      "datum": "2026-12-30",
-      "isin": "",
-      "name": "Fed",
-      "ereignis": "Protokoll der Dezember-Sitzung, 20 Uhr"
-    },
     {
       "datum": "2027-01-01",
       "isin": "US62914V1061",

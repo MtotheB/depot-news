@@ -1,97 +1,67 @@
 {
   "v": 1,
-  "datum": "2026-12-29",
-  "erstellt": "2026-12-29T22:45:39+01:00",
-  "zusammenfassung": "Eine US-Richterin stoppt vorläufig die Aktien-Perpetuals von Coinbase und zwei Konkurrenten. Nach dem Diebstahl von Gemini-Code bei Alphabet ermittelt laut Financial Times das FBI. China fördert 2027 den Kauf neuer Elektroautos direkt, davon profitieren BYD und NIO. Die Wall Street schloss vor dem Fed-Protokoll am 30.12. leicht im Minus.",
+  "datum": "2026-12-30",
+  "erstellt": "2026-12-30T12:20:12+01:00",
+  "zusammenfassung": "Coinbase beziffert den Diebstahl vom 25.12. erstmals selbst auf 87,5 Mio. $. SK Hynix kauft für 6,53 Mrd. € Maschinen bei ASML. Der Dax gewinnt 2026 gut 8 %, US-Aktien brachten in Euro dank des starken Dollars deutlich mehr. Um 20 Uhr erscheint das Fed-Protokoll.",
   "meldungen": [
     {
       "isin": "US19260Q1076",
       "name": "Coinbase",
-      "titel": "Richterin stoppt Aktien-Perpetuals vorläufig",
-      "text": "Die Genehmigungen der CFTC für Coinbase, Kalshi und Bitnomial sind bis zum Urteil ausgesetzt. Die Richterin hält die Kontrakte wahrscheinlich für Wertpapier-Swaps, für die die SEC zuständig wäre. Coinbase hatte das Produkt erst am 15.12. gestartet.",
-      "quelle": "The Fly",
-      "url": "https://www.tipranks.com/news/the-fly/federal-judge-halts-cftc-approvals-for-coinbase-kalshi-bitnomial-thefly-news",
-      "zeit": "2026-12-29T18:58:00+01:00",
+      "titel": "Verlust durch Diebstahl beträgt 87,5 Mio. $",
+      "text": "Der Konzern beziffert den Schaden vom 25.12. erstmals selbst. Ursache war eine fehlerhafte Prüfung von Solana-Einzahlungen. Kundengelder sind nach Angaben von Coinbase nicht betroffen. Die Summe übersteigt den operativen Gewinn des dritten Quartals.",
+      "quelle": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+      "zeit": "2026-12-30T04:58:00+01:00",
       "stimmung": "negativ"
     },
     {
-      "isin": "US02079K3059",
-      "name": "Alphabet",
-      "titel": "Angreifer kopiert Code von zwei Gemini-Modellen",
-      "text": "Der Einbruch in eine Testumgebung geschah am 24. und 25.12. Laut Financial Times ermittelt das FBI. Alphabet meldete den Vorfall in der Rubrik für wesentliche Cybervorfälle, ein Abfluss der Modellgewichte ist nicht ausgeschlossen. Kunden- und Trainingsdaten sind laut Google nicht betroffen.",
-      "quelle": "The Tribune",
-      "url": "https://www.tribuneindia.com/news/business/google-confirms-theft-of-code-from-two-gemini-ai-models-in-cyberattack-no-customer-data-accessed",
-      "zeit": "2026-12-29T15:20:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "China fördert 2027 den Kauf neuer Elektroautos direkt",
-      "text": "Käufer erhalten 6 % des Preises, höchstens 13.000 Yuan, auch ohne altes Auto. Für neue Benziner zahlt der Zentralstaat nichts mehr. BYD baut keine reinen Benziner und dürfte profitieren.",
-      "quelle": "Eastmoney",
-      "url": "https://wap.eastmoney.com/a/202612293967154619.html",
-      "zeit": "2026-12-29T00:00:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US62914V1061",
-      "name": "NIO",
-      "titel": "China fördert 2027 den Kauf neuer Elektroautos direkt",
-      "text": "Käufer erhalten 6 % des Preises, höchstens 13.000 Yuan, auch ohne altes Auto. Für neue Benziner zahlt der Zentralstaat nichts mehr. Bei teureren Modellen von NIO greift die Obergrenze.",
-      "quelle": "Eastmoney",
-      "url": "https://wap.eastmoney.com/a/202612293967154619.html",
-      "zeit": "2026-12-29T00:00:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US02079K3059",
-      "name": "Alphabet",
-      "titel": "Waymo darf in Pennsylvania ohne Fahrer fahren",
-      "text": "Die Verkehrsbehörde genehmigte am 28.12. den Einsatz von 75 Fahrzeugen in Teilen von vier Bezirken. Für bezahlte Fahrten und Autobahnen fehlen weitere Genehmigungen.",
-      "quelle": "NBC Philadelphia",
-      "url": "https://www.nbcphiladelphia.com/news/transportation-and-transit/waymo-one-step-closer-to-operating-driverless-vehicles-in-pa/4518419/",
-      "zeit": "2026-12-28T00:00:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US46222L1089",
-      "name": "IonQ",
-      "titel": "Aufnahme in den S&P MidCap 400 am 04.01.",
-      "text": "IonQ ersetzt den Versicherer Equitable Holdings. Nachbörslich stieg die Aktie um rund 5 bis 6 %, nachdem sie im regulären Handel etwa 5 % verloren hatte.",
-      "quelle": "S&P Dow Jones Indices",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/flex-set-join-p-500-225400172.html",
-      "zeit": "2026-12-28T23:54:00+01:00",
-      "stimmung": "positiv"
-    },
-    {
-      "isin": "US8522341036",
-      "name": "Block",
-      "titel": "150 Mio. $ aus Vergleich mit Aktionären",
-      "text": "Ein Gericht hat den Vergleich zur Cash App vorläufig genehmigt. Das Geld kommt von den Versicherern der beklagten Manager, davon gehen Anwaltskosten ab.",
-      "quelle": "SEC",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001512673/000162828026081268/xyz-20261228.htm",
-      "zeit": "2026-12-28T22:57:00+01:00",
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "titel": "SK Hynix bestellt Maschinen für 6,53 Mrd. €",
+      "text": "Der koreanische Speicherhersteller kauft ältere Belichtungsanlagen (DUV). Die Lieferung läuft bis Ende 2028, bezahlt wird je Maschine. Das US-Chipgesetz erschwert ASML zugleich das Geschäft mit China.",
+      "quelle": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/sk-hynix-plans-to-spend-7-billion-on-asml-chipmaking-gear",
+      "zeit": "2026-12-30T10:31:00+01:00",
       "stimmung": "positiv"
     },
     {
       "isin": "",
-      "name": "Markt (Zinsen)",
-      "titel": "US-Rendite über 5 % vor dem Fed-Protokoll",
-      "text": "Die Rendite zehnjähriger US-Staatsanleihen stieg auf rund 5,1 %. Schwache Auktionen und Sorgen um Haushalt und Inflation belasten. Das Protokoll der Dezember-Sitzung erscheint am 30.12. um 20 Uhr.",
-      "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "zeit": "2026-12-29T10:23:00+01:00",
-      "stimmung": "negativ"
+      "name": "Markt (Jahresbilanz)",
+      "titel": "Starker Dollar macht US-Aktien zum Gewinner",
+      "text": "Der Dax liegt 2026 gut 8 % im Plus. Der S&P 500 brachte in Euro rund 19 %, in Dollar nur rund 8 %. Der Euro verlor so stark wie seit 2015 nicht mehr.",
+      "quelle": "Börsen-Zeitung",
+      "url": "https://www.boersen-zeitung.de/meinung-analyse/in-euro-beeindrucken-2026-us-aktien",
+      "zeit": "2026-12-30T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "DE0006452907",
+      "name": "Nemetschek",
+      "titel": "Aktienrückkauf für bis zu 27 Mio. €",
+      "text": "Vom 04.01. bis 31.03.2027 kauft der Konzern bis zu 540.000 eigene Aktien. Sie dienen der Vergütung von Führungskräften und werden nicht eingezogen.",
+      "quelle": "EQS",
+      "url": "https://www.finanzen.at/nachrichten/aktien/eqs-news-nemetschek-se-beschliesst-aktienrueckkaufprogramm-2026-zur-bedienung-eines-verguetungsprogramms-1036855947",
+      "zeit": "2026-12-30T00:00:00+01:00",
+      "stimmung": "neutral"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "Aktie steigt nach Chinas neuer Kaufprämie",
+      "text": "China fördert 2027 Elektroautos direkt, auch ohne Altauto. Die BYD-Aktie legte in Hongkong um 6,4 % zu.",
+      "quelle": "Longbridge",
+      "url": "https://longbridge.com/en/news/310054370",
+      "zeit": "2026-12-30T12:10:00+01:00",
+      "stimmung": "positiv"
     },
     {
       "isin": "US5951121038",
       "name": "Micron",
-      "titel": "TrendForce erwartet langsameren Preisanstieg bei Speicher",
-      "text": "Die Preise für Arbeitsspeicher sollen im ersten Quartal langsamer steigen, die für Flash-Speicher fallen. Es handelt sich um eine Prognose.",
-      "quelle": "Seeking Alpha",
+      "titel": "Siebter Verlusttag in Folge",
+      "text": "Die Aktie gab am 29.12. um weitere 4,5 % nach. Genannt werden Konkurrenz aus China und nachlassende Speicherpreise.",
+      "quelle": "Economic Times",
       "url": "",
-      "zeit": "2026-12-29T11:58:00+01:00",
+      "zeit": "2026-12-30T07:45:00+01:00",
       "stimmung": "negativ"
     }
   ],
@@ -106,7 +76,7 @@
       "datum": "2026-12-30",
       "isin": "",
       "name": "Fed",
-      "ereignis": "Protokoll der Dezember-Sitzung"
+      "ereignis": "Protokoll der Dezember-Sitzung, 20 Uhr"
     },
     {
       "datum": "2027-01-01",
@@ -131,6 +101,12 @@
       "isin": "DE000ENER6Y0",
       "name": "Siemens Energy",
       "ereignis": "Frühester Beginn des neuen Aktienrückkaufs"
+    },
+    {
+      "datum": "2027-01-04",
+      "isin": "DE0006452907",
+      "name": "Nemetschek",
+      "ereignis": "Beginn des Aktienrückkaufs"
     },
     {
       "datum": "2027-01-05",

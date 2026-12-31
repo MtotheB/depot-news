@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2026-12-31",
-  "erstellt": "2026-12-31T12:19:33+01:00",
-  "zusammenfassung": "Trump sperrt chinesische Autos bis mindestens 2042 vom US-Markt aus, für BYD und NIO ändert das kurzfristig wenig. Bitcoin steigt nach einem Kompromiss zum Quantenschutz über 50.000 $. Berichte über mögliche US-Angriffe auf Iran treiben Öl um gut 5 % und die US-Rendite auf 5,14 %.",
+  "erstellt": "2026-12-31T16:45:15+01:00",
+  "zusammenfassung": "Trump sperrt chinesische Autos bis mindestens 2042 vom US-Markt aus, für BYD und NIO ändert das kurzfristig wenig. Bitcoin steigt nach einem Kompromiss zum Quantenschutz über 50.000 $. Berichte über mögliche US-Angriffe auf Iran treiben Öl um gut 5 % und die US-Rendite auf 5,14 %. Ein Vorstandsmitglied der Tochter BYD Electronic ist in Gewahrsam.",
   "meldungen": [
     {
       "isin": "CNE100000296",
@@ -33,6 +33,16 @@
       "url": "https://www.theedgesingapore.com/news/cryptocurrency/bitcoin-tops-us51000-amid-signs-consensus-quantum-security",
       "zeit": "2026-12-31T07:25:00+01:00",
       "stimmung": "positiv"
+    },
+    {
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "titel": "Vorstandsmitglied der Tochter BYD Electronic in Gewahrsam",
+      "text": "Jiang Xiangrong ist im Zuge strafrechtlicher Ermittlungen in Gewahrsam und von seinen Aufgaben entbunden. Den Grund nennt das Unternehmen nicht, es sieht keinen Bezug zum Geschäft. BYD hält rund 66 % an der Tochter.",
+      "quelle": "Longbridge",
+      "url": "https://longbridge.com/en/news/310188070",
+      "zeit": "2026-12-31T16:12:00+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "",

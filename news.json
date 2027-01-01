@@ -1,8 +1,8 @@
 {
   "v": 1,
   "datum": "2027-01-01",
-  "erstellt": "2027-01-01T12:21:15+01:00",
-  "zusammenfassung": "BYD verkaufte 2026 nur 3.338 Autos mehr als im Vorjahr, weil der Einbruch in China das starke Auslandsgeschäft aufzehrt. NIO übertrifft sein Quartalsziel, liefert im Dezember aber 26 % weniger aus. Trump nennt Angriffe auf Iran nicht unmittelbar bevorstehend, nachdem Öl am 31.12. um 7 % gestiegen war.",
+  "erstellt": "2027-01-01T22:44:59+01:00",
+  "zusammenfassung": "BYD verkaufte 2026 nur 3.338 Autos mehr als im Vorjahr, weil der Einbruch in China das starke Auslandsgeschäft aufzehrt. NIO übertrifft sein Quartalsziel, liefert im Dezember aber 26 % weniger aus. Großbritannien zieht Botschaftspersonal aus Iran ab, obwohl Trump Angriffe nicht unmittelbar bevorstehen sieht. Öl war am 31.12. um 7 % gestiegen.",
   "meldungen": [
     {
       "isin": "CNE100000296",
@@ -27,12 +27,12 @@
     {
       "isin": "",
       "name": "Markt (Iran und Öl)",
-      "titel": "Trump: nichts steht unmittelbar bevor",
-      "text": "Brent schloss am 31.12. nach Berichten über mögliche Angriffe auf Iran 7,1 % höher bei 90,33 $. Nach Börsenschluss dämpfte Trump die Sorge. Der S&P 500 verlor am letzten Handelstag 0,9 % und gewann im Jahr 6,1 %.",
-      "quelle": "Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20270101/trump-says-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks",
-      "zeit": "2027-01-01T10:44:00+01:00",
-      "stimmung": "neutral"
+      "titel": "London zieht Botschaftspersonal aus Iran ab",
+      "text": "Großbritannien hat sein Botschaftspersonal vorübergehend aus Iran abgezogen. Trump hatte zuvor gesagt, es stehe nichts unmittelbar bevor, wollte sich laut Axios aber erneut mit seinem Sicherheitsteam beraten. Brent schloss am 31.12. 7,1 % höher bei 90,33 $, der S&P 500 verlor 0,9 %.",
+      "quelle": "CNBC",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "zeit": "2027-01-01T22:01:00+01:00",
+      "stimmung": "negativ"
     },
     {
       "isin": "CNE100000296",

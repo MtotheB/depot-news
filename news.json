@@ -1,57 +1,71 @@
 {
   "v": 1,
-  "datum": "2027-01-01",
-  "erstellt": "2027-01-01T22:44:59+01:00",
-  "zusammenfassung": "BYD verkaufte 2026 nur 3.338 Autos mehr als im Vorjahr, weil der Einbruch in China das starke Auslandsgeschäft aufzehrt. NIO übertrifft sein Quartalsziel, liefert im Dezember aber 26 % weniger aus. Großbritannien zieht Botschaftspersonal aus Iran ab, obwohl Trump Angriffe nicht unmittelbar bevorstehen sieht. Öl war am 31.12. um 7 % gestiegen.",
+  "datum": "2027-01-02",
+  "erstellt": "2027-01-02T12:20:00+01:00",
+  "zusammenfassung": "Die USA und Israel haben Iran in der Nacht zum 02.01. erneut massiv angegriffen, Öl stieg im Wochenendhandel um fast 8 %. Die Börsen öffnen erst am Montag wieder. Das US-Chipgesetz ist in Kraft, Verbündete wie die Niederlande haben 150 Tage zur Anpassung, das betrifft ASML.",
   "meldungen": [
     {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "Absatz stagniert 2026 bei 4,6 Millionen Autos",
-      "text": "Das Plus von 0,07 % ist das schwächste Wachstum seit sechs Jahren. Im Ausland verkaufte BYD rund 77 % mehr, der übrige Absatz fiel um etwa 23 %. Das Ziel von mindestens 5 Millionen Autos wurde verfehlt.",
-      "quelle": "Electric Vehicles",
-      "url": "https://eletric-vehicles.com/byd/byd-misses-5-million-sales-guidance-as-china-slump-erases-overseas-surge/",
-      "zeit": "2027-01-01T11:48:00+01:00",
-      "stimmung": "negativ"
-    },
-    {
-      "isin": "US62914V1061",
-      "name": "NIO",
-      "titel": "Dezember-Auslieferungen 26 % unter Vorjahr",
-      "text": "NIO lieferte im Dezember 35.581 Autos aus. Mit 104.150 Fahrzeugen lag das vierte Quartal knapp über dem eigenen Ziel, im Gesamtjahr wuchs NIO um 24 %. Die Stammmarke verlor im Dezember rund 46 %.",
-      "quelle": "NIO",
-      "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-provides-december-fourth-quarter-and-full-year-2026",
-      "zeit": "2027-01-01T05:30:00+01:00",
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "titel": "US-Chipgesetz gegen China ist in Kraft",
+      "text": "Trump hat das Gesetz weder unterschrieben noch gestoppt. Verbündete Staaten haben 150 Tage, um ihre Exportregeln für Chipmaschinen anzugleichen. China kündigt Gegenmaßnahmen an.",
+      "quelle": "Chip Dispatch",
+      "url": "https://chipdispatch.com/articles/china-vows-retaliation-as-us-chip-export-curbs-become-law",
+      "zeit": "2027-01-02T10:42:00+01:00",
       "stimmung": "negativ"
     },
     {
       "isin": "",
       "name": "Markt (Iran und Öl)",
-      "titel": "London zieht Botschaftspersonal aus Iran ab",
-      "text": "Großbritannien hat sein Botschaftspersonal vorübergehend aus Iran abgezogen. Trump hatte zuvor gesagt, es stehe nichts unmittelbar bevor, wollte sich laut Axios aber erneut mit seinem Sicherheitsteam beraten. Brent schloss am 31.12. 7,1 % höher bei 90,33 $, der S&P 500 verlor 0,9 %.",
+      "titel": "USA und Israel greifen Iran wieder an",
+      "text": "QatarEnergy hat den Betrieb seiner Häfen ausgesetzt, der Verkehr durch die Straße von Hormus stockt. WTI stieg im Wochenendhandel um fast 8 %, Analysten halten 100 $ je Barrel für möglich. Regulär gehandelt wird erst am 04.01.",
       "quelle": "CNBC",
-      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "zeit": "2027-01-01T22:01:00+01:00",
+      "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
+      "zeit": "2027-01-02T11:28:00+01:00",
       "stimmung": "negativ"
     },
     {
-      "isin": "CNE100000296",
-      "name": "BYD",
-      "titel": "China kündigt Antwort auf US-Autoverbot an",
-      "text": "Das Handelsministerium will Gegenmaßnahmen zu gegebener Zeit bekannt geben. Art und Zeitpunkt sind offen.",
-      "quelle": "Korea Times",
-      "url": "https://www.koreatimes.co.kr/world/20270101/china-vows-countermeasures-over-us-law-banning-chinese-cars",
-      "zeit": "2027-01-01T06:12:00+01:00",
+      "isin": "AN8068571086",
+      "name": "SLB",
+      "titel": "Korrektur: Krieg am Golf ist auch ein Risiko",
+      "text": "Frühere Ausgaben stuften SLB als Gewinner hoher Ölpreise ein. Der Iran-Krieg hatte den Umsatz in Nahost und Asien im ersten Quartal 2026 aber um 10 % gedrückt. Im dritten Quartal erholte sich das Geschäft.",
+      "quelle": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/business/2026/04/24/slb-quarterly-profit-slips-as-iran-war-dents-middle-east-oilfield-activity/",
+      "zeit": "2027-01-02T00:00:00+01:00",
       "stimmung": "neutral"
+    },
+    {
+      "isin": "",
+      "name": "Bitcoin",
+      "titel": "Kurs fällt nach Angriffen auf rund 47.000 $",
+      "text": "Bitcoin wird auch am Wochenende gehandelt und reagierte als einer der ersten Märkte auf die Angriffe. Am 31.12. hatte der Kurs noch über 50.000 $ gelegen.",
+      "quelle": "Kraken",
+      "url": "",
+      "zeit": "2027-01-02T12:10:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "US19260Q1076",
+      "name": "Coinbase",
+      "titel": "Diebstahl war größter Kryptofall im Dezember",
+      "text": "Das zeigt eine Auswertung der Sicherheitsfirma PeckShield. Die Schäden der gesamten Branche sanken im Dezember um 25 % auf 206 Mio. $.",
+      "quelle": "Cointelegraph",
+      "url": "",
+      "zeit": "2027-01-02T09:51:00+01:00",
+      "stimmung": "negativ"
+    },
+    {
+      "isin": "DE0005140008",
+      "name": "Deutsche Bank",
+      "titel": "Top 10 im Investmentbanking 2026 verpasst",
+      "text": "An der Spitze steht J.P. Morgan.",
+      "quelle": "FAZ",
+      "url": "",
+      "zeit": "2027-01-02T10:03:00+01:00",
+      "stimmung": "negativ"
     }
   ],
   "termine": [
-    {
-      "datum": "2027-01-02",
-      "isin": "NL0010273215",
-      "name": "ASML",
-      "ereignis": "US-Chipgesetz tritt in Kraft (voraussichtlich, je nach Quelle 01. oder 02.01.)"
-    },
     {
       "datum": "2027-01-04",
       "isin": "US46222L1089",
@@ -75,6 +89,30 @@
       "isin": "US19260Q1076",
       "name": "Coinbase",
       "ereignis": "Frist der CFTC zur Umsetzung des Gerichtsbeschlusses (laut Medien)"
+    },
+    {
+      "datum": "2027-01-06",
+      "isin": "US02079K3059",
+      "name": "Alphabet",
+      "ereignis": "Technikmesse CES in Las Vegas (bis 09.01.)"
+    },
+    {
+      "datum": "2027-01-10",
+      "isin": "NL0010273215",
+      "name": "ASML",
+      "ereignis": "Chinas Aufschub bei Seltenen Erden endet"
+    },
+    {
+      "datum": "2027-01-11",
+      "isin": "CNE100000296",
+      "name": "BYD",
+      "ereignis": "Geplanter Wiederanlauf im Werk Szeged (voraussichtlich)"
+    },
+    {
+      "datum": "2027-01-14",
+      "isin": "US5951121038",
+      "name": "Micron",
+      "ereignis": "Hauptversammlung"
     }
   ]
 }
